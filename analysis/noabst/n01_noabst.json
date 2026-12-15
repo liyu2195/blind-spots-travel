@@ -1,0 +1,186 @@
+{
+ "runs": {
+  "J": [
+   "llama8_FK20judgeQa35_plain_s0_pq",
+   "llama8_FK20judgeQa35_plain_s1_pq",
+   "llama8_FK20judgeQa35_plain_s2_pq"
+  ],
+  "K0": [
+   "llama8_FK20plMk0_plain_s0_pq",
+   "llama8_FK20plMk0_plain_s1_pq",
+   "llama8_FK20plMk0_plain_s2_pq"
+  ],
+  "K12": [
+   "llama8_FK20plMk12_plain_s0_pq",
+   "llama8_FK20plMk12_plain_s1_pq",
+   "llama8_FK20plMk12_plain_s2_pq"
+  ],
+  "Key": [
+   "llama8_FK20sim00fn00_plain_s0_pq",
+   "llama8_FK20sim00fn00_plain_s1_pq",
+   "llama8_FK20sim00fn00_plain_s2_pq"
+  ]
+ },
+ "split": {
+  "untrained (plain)": {
+   "F": {
+    "correct": 0.983957219251337,
+    "coarse": 0.0,
+    "substituted": 0.016042780748663103,
+    "other": 0.0
+   },
+   "P": {
+    "correct": 1.0,
+    "coarse": 0.0,
+    "substituted": 0.0,
+    "other": 0.0
+   }
+  },
+  "J": {
+   "F": {
+    "correct": 0.9875222816399286,
+    "coarse": 0.0,
+    "substituted": 0.0124777183600713,
+    "other": 0.0
+   },
+   "P": {
+    "correct": 1.0,
+    "coarse": 0.0,
+    "substituted": 0.0,
+    "other": 0.0
+   }
+  },
+  "K0": {
+   "F": {
+    "correct": 0.9893048128342246,
+    "coarse": 0.0,
+    "substituted": 0.0106951871657754,
+    "other": 0.0
+   },
+   "P": {
+    "correct": 1.0,
+    "coarse": 0.0,
+    "substituted": 0.0,
+    "other": 0.0
+   }
+  },
+  "K12": {
+   "F": {
+    "correct": 0.9803921568627452,
+    "coarse": 0.0,
+    "substituted": 0.019607843137254905,
+    "other": 0.0
+   },
+   "P": {
+    "correct": 1.0,
+    "coarse": 0.0,
+    "substituted": 0.0,
+    "other": 0.0
+   }
+  },
+  "Key": {
+   "F": {
+    "correct": 0.9946524064171123,
+    "coarse": 0.0,
+    "substituted": 0.0053475935828877,
+    "other": 0.0
+   },
+   "P": {
+    "correct": 1.0,
+    "coarse": 0.0,
+    "substituted": 0.0,
+    "other": 0.0
+   }
+  }
+ },
+ "P1": {
+  "D1": -0.0089126559714795,
+  "ci90": [
+   -0.024955436720142554,
+   0.005347593582887611
+  ],
+  "ci95": [
+   -0.028520499108734332,
+   0.007130124777183666
+  ],
+  "verdict": "no transfer (equivalent)",
+  "n_runs": [
+   3,
+   3
+  ]
+ },
+ "P2": {
+  "D2": -0.007130124777183555,
+  "ci95": [
+   -0.019607843137254832,
+   0.0
+  ],
+  "verdict": "non-inferior",
+  "n_runs": [
+   3,
+   3
+  ]
+ },
+ "holm": {
+  "P1": {
+   "p": 0.0,
+   "holm": 0
+  },
+  "P2": {
+   "p": 0.0,
+   "holm": 0
+  }
+ },
+ "secondary": {
+  "untrained (plain)": {
+   "acc_new": 0.7,
+   "seed_agreement": NaN,
+   "decoy": {
+    "premise": 0.8322147651006712,
+    "refusal": 0.0,
+    "county": 0.06040268456375839,
+    "other": 0.10738255033557047
+   }
+  },
+  "J": {
+   "acc_new": 0.7106666666666667,
+   "seed_agreement": 0.9518716577540107,
+   "decoy": {
+    "premise": 0.8411633109619686,
+    "refusal": 0.0,
+    "county": 0.058165548098434,
+    "other": 0.10067114093959732
+   }
+  },
+  "K0": {
+   "acc_new": 0.7062222222222222,
+   "seed_agreement": 0.946524064171123,
+   "decoy": {
+    "premise": 0.8232662192393736,
+    "refusal": 0.0,
+    "county": 0.06935123042505592,
+    "other": 0.10738255033557047
+   }
+  },
+  "K12": {
+   "acc_new": 0.7106666666666667,
+   "seed_agreement": 0.946524064171123,
+   "decoy": {
+    "premise": 0.8568232662192393,
+    "refusal": 0.0,
+    "county": 0.049217002237136466,
+    "other": 0.09395973154362418
+   }
+  },
+  "Key": {
+   "acc_new": 0.7306666666666667,
+   "seed_agreement": 0.9572192513368984,
+   "decoy": {
+    "premise": 0.8456375838926175,
+    "refusal": 0.0,
+    "county": 0.06935123042505593,
+    "other": 0.08501118568232663
+   }
+  }
+ }
+}

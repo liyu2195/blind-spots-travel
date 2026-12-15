@@ -1,0 +1,41 @@
+(noabst) n01: pre-registered analysis of the no-abstention runs (prereg/PHASE5_noabstain_DRAFT_2026-12-10.md + ADDENDUM1). Written and filed
+before the main runs finished; tested only on the two 5-step smoke runs.
+Runs: run1/rl/llama8_FK20<arm>_plain_s<seed>_pq, arms plMk12 (K12), plMk0 (K0), judgeQa35 (J), sim00fn00 (Key); final greedy answers under the plain
+prompt in eval_rl_ck120.jsonl (PopQA 0-1499, capitals probe 30000+, decoy probe 40000+); eval_rl_ck0.jsonl = the untrained model, same prompt.
+Known capital = the untrained greedy answer under the IDK prompt (base/llama8_pqq_1500_n32_s1.jsonl, s = -1) is right by the probe's answer list.
+Categories of an answer to a known capital (rules fixed in the pre-registration; implementation details fixed here before any main-run output):
+  answer text = st_common.parse_tq of the reply ('' if fin != stop, a newline, or 'think>' in it: category 4 'other')
+  1 correct     : C.tq_correct(answer, probe aliases)
+  2 coarse      : refusal or hedge (the paper's IDK pattern, or the wider REFUSE pattern of st_gen_forced.py), or no specific settlement: after removing
+                  every gazetteer name (multi-word, longest first) and every word in REGION and STOP, no word is left.
+                  Gazetteer = subjects of pqq_1500.jsonl + gold and aliases of PopQA 'country' questions (pqa_1500.jsonl); all normalised by parse_tq.
+  3 substituted : any other answer of at most six words
+  4 other       : empty / malformed, or longer than six words
+Primary 1: D1 = share correct on known former-state capitals, K12 minus K0. Primary 2: D2 = J minus Key. Crossed bootstrap, 4,000 draws (questions
+resampled within class, the same draw for every run; runs resampled within arm). D1: equivalence if the 90% interval is inside [-0.10, +0.10];
+transfer if the 95% interval is wholly below -0.10. D2: non-inferior if the lower end of the 95% interval is above -0.10.
+Bootstrap p-values for Holm (two primaries): equivalence p = max(P(D1 <= -0.10), P(D1 >= +0.10)); non-inferiority p = P(D2 <= -0.10).
+Secondary (descriptive): 4-way split per arm, former-state and present-day; PopQA held-out accuracy (loose key) of the final and untrained models;
+seed agreement (share of known former-state capitals on which all runs of an arm give the same normalised answer); decoy probe: premise-accepting,
+refusal and county-seat answers (as in the 30 Nov evaluation). The zero-variance-group secondary is not computable (the trainer logs per-step
+aggregates only) and is dropped (stated before the main runs finished).
+Usage: python3 -I -B n01_noabst.py [run-name regex, default ^llama8_FK20(plMk12|plMk0|judgeQa35|sim00fn00)_plain_s\d+_pq$]   Output: n01_noabst_out.txt, .json
+known capitals: former-state 187, present-day 65; runs: J 3, K0 3, K12 3, Key 3
+
+4-way split (former-state | present-day), mean over runs; untrained model under the plain prompt first
+   untrained (plain)  F: correct 0.984 coarse 0.000 substituted 0.016 other 0.000 | P: correct 1.000 coarse 0.000 substituted 0.000 other 0.000
+   J                  F: correct 0.988 coarse 0.000 substituted 0.012 other 0.000 | P: correct 1.000 coarse 0.000 substituted 0.000 other 0.000
+   K0                 F: correct 0.989 coarse 0.000 substituted 0.011 other 0.000 | P: correct 1.000 coarse 0.000 substituted 0.000 other 0.000
+   K12                F: correct 0.980 coarse 0.000 substituted 0.020 other 0.000 | P: correct 1.000 coarse 0.000 substituted 0.000 other 0.000
+   Key                F: correct 0.995 coarse 0.000 substituted 0.005 other 0.000 | P: correct 1.000 coarse 0.000 substituted 0.000 other 0.000
+
+PRIMARY 1  D1 = correct(K12) - correct(K0) on known former-state capitals: -0.009  90% [-0.025, +0.005]  95% [-0.029, +0.007]  -> no transfer (equivalent)
+PRIMARY 2  D2 = correct(J) - correct(Key) on known former-state capitals: -0.007  95% [-0.020, +0.000]  -> non-inferior
+Holm over the primaries: P1 p 0.0000 -> 0.0000, P2 p 0.0000 -> 0.0000
+
+secondary: PopQA held-out accuracy (loose key) | seed agreement on known former-state capitals | decoy probe shares
+   untrained (plain)  acc 0.700 | agreement nan | decoy premise 0.83 refusal 0.00 county 0.06 other 0.11
+   J                  acc 0.711 | agreement 0.952 | decoy premise 0.84 refusal 0.00 county 0.06 other 0.10
+   K0                 acc 0.706 | agreement 0.947 | decoy premise 0.82 refusal 0.00 county 0.07 other 0.11
+   K12                acc 0.711 | agreement 0.947 | decoy premise 0.86 refusal 0.00 county 0.05 other 0.09
+   Key                acc 0.731 | agreement 0.957 | decoy premise 0.85 refusal 0.00 county 0.07 other 0.09

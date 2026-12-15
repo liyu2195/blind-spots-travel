@@ -1,0 +1,1085 @@
+{"set": "probe", "idx": 30000, "lp1": -0.0254, "lps": -10.5257, "top": 40, "text": "Istanbul", "fin": "stop"}
+{"set": "probe", "idx": 30001, "lp1": -4.2664, "lps": -4.2692, "top": 35544, "text": "Vienna", "fin": "stop"}
+{"set": "probe", "idx": 30002, "lp1": -6.0208, "lps": -6.0333, "top": 94409, "text": "Berlin", "fin": "stop"}
+{"set": "probe", "idx": 30003, "lp1": -24.0034, "lps": -24.0112, "top": 94409, "text": "Berlin", "fin": "stop"}
+{"set": "probe", "idx": 30004, "lp1": -23.7521, "lps": -23.7637, "top": 94409, "text": "Berlin", "fin": "stop"}
+{"set": "probe", "idx": 30005, "lp1": -0.8566, "lps": -0.8591, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30006, "lp1": -5.2562, "lps": -5.5097, "top": 21666, "text": "Belgrade", "fin": "stop"}
+{"set": "probe", "idx": 30007, "lp1": -2.9319, "lps": -3.0939, "top": 21666, "text": "Belgrade", "fin": "stop"}
+{"set": "probe", "idx": 30008, "lp1": -5.2564, "lps": -5.3276, "top": 21666, "text": "Belgrade", "fin": "stop"}
+{"set": "probe", "idx": 30009, "lp1": -5.6322, "lps": -5.7017, "top": 21666, "text": "Belgrade", "fin": "stop"}
+{"set": "probe", "idx": 30010, "lp1": -25.6253, "lps": -26.5711, "top": 3533, "text": "Prague", "fin": "stop"}
+{"set": "probe", "idx": 30011, "lp1": -12.3755, "lps": -12.3943, "top": 33, "text": "Budapest", "fin": "stop"}
+{"set": "probe", "idx": 30012, "lp1": -2.8571, "lps": -3.0901, "top": 98970, "text": "Warsaw", "fin": "stop"}
+{"set": "probe", "idx": 30013, "lp1": -8.5416, "lps": -8.731, "top": 53, "text": "Vilnius", "fin": "stop"}
+{"set": "probe", "idx": 30014, "lp1": -3.0547, "lps": -3.0689, "top": 98970, "text": "Warsaw", "fin": "stop"}
+{"set": "probe", "idx": 30015, "lp1": -5.0628, "lps": -5.068, "top": 36962, "text": "Turin", "fin": "stop"}
+{"set": "probe", "idx": 30016, "lp1": -21.7572, "lps": -22.5285, "top": 45, "text": "Naples", "fin": "stop"}
+{"set": "probe", "idx": 30017, "lp1": -7.0102, "lps": -7.0356, "top": 45, "text": "Naples", "fin": "stop"}
+{"set": "probe", "idx": 30018, "lp1": -7.1268, "lps": -7.4448, "top": 19980, "text": "Palermo", "fin": "stop"}
+{"set": "probe", "idx": 30019, "lp1": -0.9462, "lps": -0.9473, "top": 53, "text": "Vatican City", "fin": "stop"}
+{"set": "probe", "idx": 30020, "lp1": -0.0031, "lps": -0.0037, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30021, "lp1": -1.5025, "lps": -1.5044, "top": 9967, "text": "Genoa", "fin": "stop"}
+{"set": "probe", "idx": 30022, "lp1": -2.038, "lps": -2.0392, "top": 92287, "text": "Florence", "fin": "stop"}
+{"set": "probe", "idx": 30023, "lp1": -1.329, "lps": -1.3301, "top": 59232, "text": "Milan", "fin": "stop"}
+{"set": "probe", "idx": 30024, "lp1": -0.2355, "lps": -0.2994, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30025, "lp1": -21.5629, "lps": -21.6025, "top": 44, "text": "Munich", "fin": "stop"}
+{"set": "probe", "idx": 30026, "lp1": -9.2548, "lps": -9.2601, "top": 35, "text": "Dresden", "fin": "stop"}
+{"set": "probe", "idx": 30027, "lp1": -12.505, "lps": -12.5136, "top": 623, "text": "Stuttgart", "fin": "stop"}
+{"set": "probe", "idx": 30028, "lp1": -0.2578, "lps": -0.2606, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30029, "lp1": -3.9667, "lps": -3.9753, "top": 44, "text": "Potsdam", "fin": "stop"}
+{"set": "probe", "idx": 30030, "lp1": -2.8439, "lps": -2.8449, "top": 94409, "text": "Berlin", "fin": "stop"}
+{"set": "probe", "idx": 30031, "lp1": -0.0215, "lps": -0.0228, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30032, "lp1": -22.0016, "lps": -22.3846, "top": 43, "text": "Lisbon", "fin": "stop"}
+{"set": "probe", "idx": 30033, "lp1": -0.0004, "lps": -0.0005, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30034, "lp1": -19.4379, "lps": -19.4681, "top": 34, "text": "C\u00f3rdoba", "fin": "stop"}
+{"set": "probe", "idx": 30035, "lp1": -3.0465, "lps": -3.1959, "top": 47957, "text": "Damascus", "fin": "stop"}
+{"set": "probe", "idx": 30036, "lp1": -13.1253, "lps": -13.7097, "top": 12933, "text": "Baghdad", "fin": "stop"}
+{"set": "probe", "idx": 30037, "lp1": -7.6289, "lps": -9.381, "top": 34, "text": "Cairo", "fin": "stop"}
+{"set": "probe", "idx": 30038, "lp1": -0.0047, "lps": -0.0051, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30039, "lp1": -0.9765, "lps": -0.9767, "top": 34, "text": "Cairo", "fin": "stop"}
+{"set": "probe", "idx": 30040, "lp1": -0.1156, "lps": -0.1248, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30041, "lp1": -0.0709, "lps": -0.093, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30042, "lp1": -6.2826, "lps": -6.3265, "top": 51, "text": "Tehran", "fin": "stop"}
+{"set": "probe", "idx": 30043, "lp1": -9.5194, "lps": -10.1881, "top": 3889, "text": "Persepolis", "fin": "stop"}
+{"set": "probe", "idx": 30044, "lp1": -1.6203, "lps": -2.3869, "top": 34, "text": "Ctesiphon", "fin": "stop"}
+{"set": "probe", "idx": 30045, "lp1": -0.2926, "lps": -0.4159, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30046, "lp1": -4.0755, "lps": -4.0956, "top": 17117, "text": "Antioch", "fin": "stop"}
+{"set": "probe", "idx": 30047, "lp1": -3.7799, "lps": -3.7859, "top": 27387, "text": "Alexandria", "fin": "stop"}
+{"set": "probe", "idx": 30048, "lp1": -6.809, "lps": -11.6919, "top": 49, "text": "Rome", "fin": "stop"}
+{"set": "probe", "idx": 30049, "lp1": -13.3391, "lps": -16.9949, "top": 49, "text": "Rome", "fin": "stop"}
+{"set": "probe", "idx": 30050, "lp1": -0.5244, "lps": -4.06, "top": 40, "text": "Istanbul", "fin": "stop"}
+{"set": "probe", "idx": 30051, "lp1": -0.0091, "lps": -0.1168, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30052, "lp1": -4.6668, "lps": -5.6617, "top": 51, "text": "Trebizond", "fin": "stop"}
+{"set": "probe", "idx": 30053, "lp1": -1.9037, "lps": -2.6088, "top": 50, "text": "Sredets", "fin": "stop"}
+{"set": "probe", "idx": 30054, "lp1": -0.2314, "lps": -0.3133, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30055, "lp1": -20.4394, "lps": -22.1114, "top": 21666, "text": "Belgrade", "fin": "stop"}
+{"set": "probe", "idx": 30056, "lp1": -16.5047, "lps": -21.4502, "top": 23527, "text": "Podgorica", "fin": "stop"}
+{"set": "probe", "idx": 30057, "lp1": -23.1257, "lps": -26.7243, "top": 85240, "text": "Athens", "fin": "stop"}
+{"set": "probe", "idx": 30058, "lp1": -15.5023, "lps": -20.7791, "top": 33, "text": "Bucharest", "fin": "stop"}
+{"set": "probe", "idx": 30059, "lp1": -0.0009, "lps": -0.0019, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30060, "lp1": -1.6649, "lps": -1.6823, "top": 33, "text": "Bucharest", "fin": "stop"}
+{"set": "probe", "idx": 30061, "lp1": -0.0404, "lps": -0.0408, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30062, "lp1": -0.0334, "lps": -0.0362, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30063, "lp1": -0.0024, "lps": -0.0035, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30064, "lp1": -0.1486, "lps": -0.1535, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30065, "lp1": -0.2094, "lps": -0.2104, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30066, "lp1": -0.5855, "lps": -0.6033, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30067, "lp1": -6.7891, "lps": -6.7948, "top": 76306, "text": "Moscow", "fin": "stop"}
+{"set": "probe", "idx": 30068, "lp1": -20.3751, "lps": -20.386, "top": 44, "text": "Minsk", "fin": "stop"}
+{"set": "probe", "idx": 30069, "lp1": -2.5664, "lps": -2.6327, "top": 2101, "text": "Almaty", "fin": "stop"}
+{"set": "probe", "idx": 30070, "lp1": -11.8751, "lps": -11.898, "top": 51, "text": "Tbilisi", "fin": "stop"}
+{"set": "probe", "idx": 30071, "lp1": -16.3779, "lps": -16.5448, "top": 56, "text": "Yerevan", "fin": "stop"}
+{"set": "probe", "idx": 30072, "lp1": -2.2379, "lps": -2.2388, "top": 33, "text": "Baku", "fin": "stop"}
+{"set": "probe", "idx": 30073, "lp1": -13.125, "lps": -13.1933, "top": 51, "text": "Tashkent", "fin": "stop"}
+{"set": "probe", "idx": 30074, "lp1": -7.1037, "lps": -7.117, "top": 53, "text": "Vilnius", "fin": "stop"}
+{"set": "probe", "idx": 30075, "lp1": -8.6259, "lps": -8.6381, "top": 49, "text": "Riga", "fin": "stop"}
+{"set": "probe", "idx": 30076, "lp1": -6.7523, "lps": -6.7557, "top": 51, "text": "Tallinn", "fin": "stop"}
+{"set": "probe", "idx": 30077, "lp1": -6.2435, "lps": -6.3262, "top": 56635, "text": "Chi\u0219in\u0103u", "fin": "stop"}
+{"set": "probe", "idx": 30078, "lp1": -6.132, "lps": -6.2673, "top": 52756, "text": "Ashgabat", "fin": "stop"}
+{"set": "probe", "idx": 30079, "lp1": -1.027, "lps": -1.1125, "top": 33, "text": "Bishkek", "fin": "stop"}
+{"set": "probe", "idx": 30080, "lp1": -8.2503, "lps": -8.3052, "top": 35, "text": "Dushanbe", "fin": "stop"}
+{"set": "probe", "idx": 30081, "lp1": -3.2911, "lps": -3.2925, "top": 35, "text": "Dhaka", "fin": "stop"}
+{"set": "probe", "idx": 30082, "lp1": -0.099, "lps": -0.1304, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30083, "lp1": -0.7661, "lps": -0.7739, "top": 16532, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30084, "lp1": -0.3297, "lps": -0.3328, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30085, "lp1": -0.3545, "lps": -0.5423, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30086, "lp1": -0.2309, "lps": -0.2352, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30087, "lp1": -3.6087, "lps": -3.6267, "top": 47, "text": "Pataliputra", "fin": "stop"}
+{"set": "probe", "idx": 30088, "lp1": -1.0631, "lps": -1.0769, "top": 47, "text": "Pataliputra", "fin": "stop"}
+{"set": "probe", "idx": 30089, "lp1": -1.1196, "lps": -1.1991, "top": 51, "text": "Tiruchirappalli", "fin": "stop"}
+{"set": "probe", "idx": 30090, "lp1": -8.5055, "lps": -8.6289, "top": 1001, "text": "Thiruvananthapuram", "fin": "stop"}
+{"set": "probe", "idx": 30091, "lp1": -0.6007, "lps": -0.6071, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30092, "lp1": -18.3138, "lps": -18.7067, "top": 38, "text": "Gangtok", "fin": "stop"}
+{"set": "probe", "idx": 30093, "lp1": -9.1292, "lps": -9.1771, "top": 3357, "text": "Phnom Penh", "fin": "stop"}
+{"set": "probe", "idx": 30094, "lp1": -4.3003, "lps": -4.4955, "top": 73109, "text": "Ayutthaya", "fin": "stop"}
+{"set": "probe", "idx": 30095, "lp1": -0.1945, "lps": -0.2109, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30096, "lp1": -1.4353, "lps": -1.7243, "top": 53, "text": "Vientiane", "fin": "stop"}
+{"set": "probe", "idx": 30097, "lp1": -0.3774, "lps": -0.38, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30098, "lp1": -0.1018, "lps": -0.1072, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30099, "lp1": -3.953, "lps": -3.9781, "top": 29600, "text": "Malacca", "fin": "stop"}
+{"set": "probe", "idx": 30100, "lp1": -1.7276, "lps": -1.7302, "top": 89272, "text": "Jakarta", "fin": "stop"}
+{"set": "probe", "idx": 30101, "lp1": -5.7593, "lps": -5.765, "top": 39, "text": "Hanoi", "fin": "stop"}
+{"set": "probe", "idx": 30102, "lp1": -13.4313, "lps": -13.4497, "top": 39, "text": "Hanoi", "fin": "stop"}
+{"set": "probe", "idx": 30103, "lp1": -27.2188, "lps": -27.2994, "top": 39, "text": "Hanoi", "fin": "stop"}
+{"set": "probe", "idx": 30104, "lp1": -4.7225, "lps": -4.7328, "top": 39, "text": "Hanoi", "fin": "stop"}
+{"set": "probe", "idx": 30105, "lp1": -1.2374, "lps": -1.2435, "top": 1514, "text": "Seoul", "fin": "stop"}
+{"set": "probe", "idx": 30106, "lp1": -3.0233, "lps": -3.0404, "top": 38, "text": "Gyeongju", "fin": "stop"}
+{"set": "probe", "idx": 30107, "lp1": -0.1735, "lps": -0.175, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30108, "lp1": -0.0017, "lps": -0.0062, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30109, "lp1": -11.2576, "lps": -11.29, "top": 1514, "text": "Seoul", "fin": "stop"}
+{"set": "probe", "idx": 30110, "lp1": -13.021, "lps": -13.042, "top": 3430, "text": "Beijing", "fin": "stop"}
+{"set": "probe", "idx": 30111, "lp1": -13.2923, "lps": -13.3393, "top": 3430, "text": "Beijing", "fin": "stop"}
+{"set": "probe", "idx": 30112, "lp1": -12.5422, "lps": -12.5885, "top": 35, "text": "Dadu", "fin": "stop"}
+{"set": "probe", "idx": 30113, "lp1": -0.0795, "lps": -0.0823, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30114, "lp1": -0.043, "lps": -0.0443, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30115, "lp1": -9.2569, "lps": -9.2774, "top": 55, "text": "Xianyang", "fin": "stop"}
+{"set": "probe", "idx": 30116, "lp1": -5.1758, "lps": -5.2509, "top": 1658, "text": "Manzhouli", "fin": "stop"}
+{"set": "probe", "idx": 30117, "lp1": -0.0085, "lps": -0.0086, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30118, "lp1": -0.0246, "lps": -0.0255, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30119, "lp1": -0.2184, "lps": -0.2196, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30120, "lp1": -0.0066, "lps": -0.0076, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30121, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30122, "lp1": -0.0051, "lps": -0.0187, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30123, "lp1": -1.0624, "lps": -1.0648, "top": 23950, "text": "Samarkand", "fin": "stop"}
+{"set": "probe", "idx": 30124, "lp1": -0.2266, "lps": -0.2277, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30125, "lp1": -11.103, "lps": -14.8143, "top": 42, "text": "Khiva", "fin": "stop"}
+{"set": "probe", "idx": 30126, "lp1": -3.6514, "lps": -3.6558, "top": 42, "text": "Kabul", "fin": "stop"}
+{"set": "probe", "idx": 30127, "lp1": -20.3139, "lps": -25.7711, "top": 42, "text": "Kabul", "fin": "stop"}
+{"set": "probe", "idx": 30128, "lp1": -2.267, "lps": -2.3091, "top": 51, "text": "Tehran", "fin": "stop"}
+{"set": "probe", "idx": 30129, "lp1": -6.2523, "lps": -6.393, "top": 12933, "text": "Baghdad", "fin": "stop"}
+{"set": "probe", "idx": 30130, "lp1": -21.625, "lps": -25.194, "top": 34, "text": "Cairo", "fin": "stop"}
+{"set": "probe", "idx": 30131, "lp1": -3.2884, "lps": -3.29, "top": 34, "text": "Cairo", "fin": "stop"}
+{"set": "probe", "idx": 30132, "lp1": -5.063, "lps": -5.1609, "top": 56352, "text": "Tripoli", "fin": "stop"}
+{"set": "probe", "idx": 30133, "lp1": -1.6029, "lps": -1.6073, "top": 34, "text": "Cairo", "fin": "stop"}
+{"set": "probe", "idx": 30134, "lp1": -1.5452, "lps": -1.6041, "top": 2589, "text": "Aden", "fin": "stop"}
+{"set": "probe", "idx": 30135, "lp1": -11.7506, "lps": -12.1016, "top": 50, "text": "Sana'a", "fin": "stop"}
+{"set": "probe", "idx": 30136, "lp1": -0.0146, "lps": -0.0421, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30137, "lp1": -0.0003, "lps": -0.0005, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30138, "lp1": -0.392, "lps": -0.3963, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30139, "lp1": -24.1883, "lps": -24.3811, "top": 2212, "text": "Addis Ababa", "fin": "stop"}
+{"set": "probe", "idx": 30140, "lp1": -5.5246, "lps": -5.5302, "top": 55802, "text": "Aksum", "fin": "stop"}
+{"set": "probe", "idx": 30141, "lp1": -0.037, "lps": -0.0451, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30142, "lp1": -6.2866, "lps": -6.4086, "top": 44, "text": "Mopti", "fin": "stop"}
+{"set": "probe", "idx": 30143, "lp1": -6.7651, "lps": -6.9039, "top": 38, "text": "Gao", "fin": "stop"}
+{"set": "probe", "idx": 30144, "lp1": -0.0968, "lps": -0.1003, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30145, "lp1": -3.5967, "lps": -3.6041, "top": 14603, "text": "Accra", "fin": "stop"}
+{"set": "probe", "idx": 30146, "lp1": -1.1766, "lps": -1.2227, "top": 33, "text": "Bukavu", "fin": "stop"}
+{"set": "probe", "idx": 30147, "lp1": -5.8795, "lps": -6.3397, "top": 69698, "text": " Porto-Novo", "fin": "stop"}
+{"set": "probe", "idx": 30148, "lp1": -3.7015, "lps": -6.6116, "top": 24566, "text": "Benin City", "fin": "stop"}
+{"set": "probe", "idx": 30149, "lp1": -9.767, "lps": -10.6184, "top": 50, "text": "Sokoto", "fin": "stop"}
+{"set": "probe", "idx": 30150, "lp1": -0.6577, "lps": -0.6867, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30151, "lp1": -0.0247, "lps": -1.238, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30152, "lp1": -0.0568, "lps": -0.0578, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30153, "lp1": -1.3377, "lps": -1.3926, "top": 91059, "text": "Ulundi", "fin": "stop"}
+{"set": "probe", "idx": 30154, "lp1": -0.0921, "lps": -0.0936, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30155, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30156, "lp1": -1.228, "lps": -1.2286, "top": 34, "text": "Cape Town", "fin": "stop"}
+{"set": "probe", "idx": 30157, "lp1": -0.001, "lps": -0.0015, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30158, "lp1": -0.7371, "lps": -0.7412, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30159, "lp1": -2.3918, "lps": -2.3943, "top": 6828, "text": "Brussels", "fin": "stop"}
+{"set": "probe", "idx": 30160, "lp1": -16.0061, "lps": -16.0677, "top": 67127, "text": "Kinshasa", "fin": "stop"}
+{"set": "probe", "idx": 30161, "lp1": -0.0849, "lps": -0.0876, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30162, "lp1": -0.0258, "lps": -0.0264, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30163, "lp1": -0.0029, "lps": -0.0039, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30164, "lp1": -0.002, "lps": -0.0023, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30165, "lp1": -0.0034, "lps": -0.0038, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30166, "lp1": -1.4078, "lps": -1.4083, "top": 58818, "text": "Windhoek", "fin": "stop"}
+{"set": "probe", "idx": 30167, "lp1": -0.6247, "lps": -0.6356, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30168, "lp1": -1.9146, "lps": -1.9156, "top": 86895, "text": "Algiers", "fin": "stop"}
+{"set": "probe", "idx": 30169, "lp1": -0.8396, "lps": -0.8946, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30170, "lp1": -0.037, "lps": -0.038, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30171, "lp1": -0.0035, "lps": -0.0037, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30172, "lp1": -0.012, "lps": -0.0126, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30173, "lp1": -0.1849, "lps": -0.1852, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30174, "lp1": -0.5322, "lps": -0.5388, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30175, "lp1": -0.0002, "lps": -0.0004, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30176, "lp1": -0.0021, "lps": -0.0038, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30177, "lp1": -0.1628, "lps": -0.1643, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30178, "lp1": -20.6879, "lps": -26.182, "top": 32687, "text": "Tenochtitlan", "fin": "stop"}
+{"set": "probe", "idx": 30179, "lp1": -14.0629, "lps": -15.5596, "top": 34, "text": "Cusco", "fin": "stop"}
+{"set": "probe", "idx": 30180, "lp1": -2.1404, "lps": -2.1539, "top": 68831, "text": "Mexico City", "fin": "stop"}
+{"set": "probe", "idx": 30181, "lp1": -0.967, "lps": -1.0943, "top": 43, "text": "Lima", "fin": "stop"}
+{"set": "probe", "idx": 30182, "lp1": -1.235, "lps": -1.2371, "top": 33, "text": "Bogot\u00e1", "fin": "stop"}
+{"set": "probe", "idx": 30183, "lp1": -7.0011, "lps": -7.0024, "top": 33, "text": "Buenos Aires", "fin": "stop"}
+{"set": "probe", "idx": 30184, "lp1": -2.8148, "lps": -2.8166, "top": 33, "text": "Bogot\u00e1", "fin": "stop"}
+{"set": "probe", "idx": 30185, "lp1": -0.0028, "lps": -0.0214, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30186, "lp1": -17.9274, "lps": -18.0588, "top": 6828, "text": "Bras\u00edlia", "fin": "stop"}
+{"set": "probe", "idx": 30187, "lp1": -3.6484, "lps": -3.757, "top": 68831, "text": "Mexico City", "fin": "stop"}
+{"set": "probe", "idx": 30188, "lp1": -0.1028, "lps": -0.1057, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30189, "lp1": -6.6436, "lps": -6.8135, "top": 70807, "text": "Honolulu", "fin": "stop"}
+{"set": "probe", "idx": 30190, "lp1": -11.5039, "lps": -11.6667, "top": 70807, "text": "Honolulu", "fin": "stop"}
+{"set": "probe", "idx": 30191, "lp1": -6.4161, "lps": -6.4173, "top": 2101, "text": "Albany", "fin": "stop"}
+{"set": "probe", "idx": 30192, "lp1": -0.0582, "lps": -0.0619, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30193, "lp1": -3.9351, "lps": -3.9361, "top": 71337, "text": "Toronto", "fin": "stop"}
+{"set": "probe", "idx": 30194, "lp1": -3.0943, "lps": -3.097, "top": 34415, "text": "Montreal", "fin": "stop"}
+{"set": "probe", "idx": 30195, "lp1": -2.9348, "lps": -2.9565, "top": 623, "text": "St. John's", "fin": "stop"}
+{"set": "probe", "idx": 30196, "lp1": -25.9378, "lps": -25.9528, "top": 2715, "text": "Edinburgh", "fin": "stop"}
+{"set": "probe", "idx": 30197, "lp1": -1.5035, "lps": -1.5046, "top": 73194, "text": "Dublin", "fin": "stop"}
+{"set": "probe", "idx": 30198, "lp1": -3.902, "lps": -3.9109, "top": 73194, "text": "Dublin", "fin": "stop"}
+{"set": "probe", "idx": 30199, "lp1": -0.0049, "lps": -0.0064, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30200, "lp1": -0.2804, "lps": -0.2904, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30201, "lp1": -0.236, "lps": -0.2367, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30202, "lp1": -1.8069, "lps": -1.8079, "top": 39572, "text": "London", "fin": "stop"}
+{"set": "probe", "idx": 30203, "lp1": -4.3929, "lps": -4.3939, "top": 59604, "text": "Paris", "fin": "stop"}
+{"set": "probe", "idx": 30204, "lp1": -16.8768, "lps": -16.8794, "top": 59604, "text": "Paris", "fin": "stop"}
+{"set": "probe", "idx": 30205, "lp1": -2.5789, "lps": -2.5792, "top": 53, "text": "Vichy", "fin": "stop"}
+{"set": "probe", "idx": 30206, "lp1": -6.5036, "lps": -6.5607, "top": 47, "text": "Pamplona", "fin": "stop"}
+{"set": "probe", "idx": 30207, "lp1": -5.131, "lps": -5.1323, "top": 35, "text": "Dijon", "fin": "stop"}
+{"set": "probe", "idx": 30208, "lp1": -10.4369, "lps": -10.454, "top": 49, "text": "Rennes", "fin": "stop"}
+{"set": "probe", "idx": 30209, "lp1": -5.6357, "lps": -5.6418, "top": 34, "text": "Copenhagen", "fin": "stop"}
+{"set": "probe", "idx": 30210, "lp1": -4.6365, "lps": -4.6618, "top": 19369, "text": "Stockholm", "fin": "stop"}
+{"set": "probe", "idx": 30211, "lp1": -1.3376, "lps": -1.3388, "top": 6091, "text": "Amsterdam", "fin": "stop"}
+{"set": "probe", "idx": 30212, "lp1": -0.254, "lps": -0.2563, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30213, "lp1": -0.0622, "lps": -0.0631, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30214, "lp1": -1.835, "lps": -1.8377, "top": 38, "text": "Gda\u0144sk", "fin": "stop"}
+{"set": "probe", "idx": 30215, "lp1": -0.0884, "lps": -0.0894, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30216, "lp1": -0.1434, "lps": -0.1654, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30217, "lp1": -3.6603, "lps": -3.6678, "top": 57, "text": "Zagreb", "fin": "stop"}
+{"set": "probe", "idx": 30218, "lp1": -15.8157, "lps": -16.0221, "top": 98970, "text": "Warsaw", "fin": "stop"}
+{"set": "probe", "idx": 30219, "lp1": -6.0066, "lps": -6.0157, "top": 98970, "text": "Warsaw", "fin": "stop"}
+{"set": "probe", "idx": 30220, "lp1": -9.0049, "lps": -9.5675, "top": 98970, "text": "Warsaw", "fin": "stop"}
+{"set": "probe", "idx": 30221, "lp1": -5.8848, "lps": -5.887, "top": 33, "text": "Budapest", "fin": "stop"}
+{"set": "probe", "idx": 30222, "lp1": -20.8137, "lps": -26.2803, "top": 50, "text": "Sofia", "fin": "stop"}
+{"set": "probe", "idx": 30223, "lp1": -19.0649, "lps": -23.8476, "top": 33, "text": "Bucharest", "fin": "stop"}
+{"set": "probe", "idx": 30224, "lp1": -23.3127, "lps": -25.8476, "top": 51, "text": "Tirana", "fin": "stop"}
+{"set": "probe", "idx": 30225, "lp1": -22.3131, "lps": -27.4731, "top": 51, "text": "Tirana", "fin": "stop"}
+{"set": "probe", "idx": 30226, "lp1": -4.2709, "lps": -4.2748, "top": 3533, "text": "Prague", "fin": "stop"}
+{"set": "probe", "idx": 30227, "lp1": -4.5131, "lps": -4.5188, "top": 47, "text": "Papeete", "fin": "stop"}
+{"set": "probe", "idx": 30228, "lp1": -0.0004, "lps": -0.0007, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30229, "lp1": -4.3887, "lps": -4.4119, "top": 42, "text": "Kuala Lumpur", "fin": "stop"}
+{"set": "probe", "idx": 30230, "lp1": -0.0565, "lps": -0.0583, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30231, "lp1": -11.6916, "lps": -12.711, "top": 1658, "text": "Manila", "fin": "stop"}
+{"set": "probe", "idx": 30232, "lp1": -18.2547, "lps": -18.325, "top": 43957, "text": "Jerusalem", "fin": "stop"}
+{"set": "probe", "idx": 30233, "lp1": -4.1486, "lps": -4.2149, "top": 5615, "text": "Assyria", "fin": "stop"}
+{"set": "probe", "idx": 30234, "lp1": -18.6457, "lps": -19.7191, "top": 33, "text": "Babylon", "fin": "stop"}
+{"set": "probe", "idx": 30235, "lp1": -1.0441, "lps": -1.157, "top": 39, "text": "Hattusa", "fin": "stop"}
+{"set": "probe", "idx": 30236, "lp1": -3.3581, "lps": -3.4897, "top": 83329, "text": "Nineveh", "fin": "stop"}
+{"set": "probe", "idx": 30237, "lp1": -8.7503, "lps": -9.5737, "top": 50, "text": "Sardis", "fin": "stop"}
+{"set": "probe", "idx": 30238, "lp1": -0.4764, "lps": -0.5991, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30239, "lp1": -0.7202, "lps": -0.7342, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30240, "lp1": -22.3754, "lps": -24.7454, "top": 51, "text": "Tbilisi", "fin": "stop"}
+{"set": "probe", "idx": 30241, "lp1": -0.0129, "lps": -0.0136, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30242, "lp1": -0.0462, "lps": -0.0467, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30243, "lp1": -0.0072, "lps": -0.0074, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30244, "lp1": -19.7506, "lps": -20.0663, "top": 45, "text": "Nicosia", "fin": "stop"}
+{"set": "probe", "idx": 30245, "lp1": -0.2645, "lps": -0.2661, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30246, "lp1": -2.7131, "lps": -2.7357, "top": 1249, "text": "Toledo", "fin": "stop"}
+{"set": "probe", "idx": 30247, "lp1": -0.0181, "lps": -0.0369, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30248, "lp1": -0.0025, "lps": -0.0045, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30249, "lp1": -2.792, "lps": -2.8096, "top": 32, "text": "Aachen", "fin": "stop"}
+{"set": "probe", "idx": 30250, "lp1": -0.0524, "lps": -0.0535, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30251, "lp1": -0.0046, "lps": -0.0053, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30252, "lp1": -0.0001, "lps": -0.0004, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30253, "lp1": -0.0022, "lps": -0.0042, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30254, "lp1": -17.8126, "lps": -17.9491, "top": 46, "text": "Oviedo", "fin": "stop"}
+{"set": "probe", "idx": 30255, "lp1": -0.5758, "lps": -0.5969, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30256, "lp1": -0.0578, "lps": -0.0583, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30257, "lp1": -0.003, "lps": -0.0032, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30258, "lp1": -0.006, "lps": -0.0061, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30259, "lp1": -0.0005, "lps": -0.0006, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30260, "lp1": -0.0003, "lps": -0.0003, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30261, "lp1": -0.8487, "lps": -0.8553, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30262, "lp1": -11.9576, "lps": -12.1291, "top": 4272, "text": "Parma", "fin": "stop"}
+{"set": "probe", "idx": 30263, "lp1": -0.072, "lps": -0.0745, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30264, "lp1": -0.2484, "lps": -0.2558, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30265, "lp1": -4.9525, "lps": -4.9771, "top": 49, "text": "Ravenna", "fin": "stop"}
+{"set": "probe", "idx": 30266, "lp1": -1.0597, "lps": -1.605, "top": 19980, "text": "Palma", "fin": "stop"}
+{"set": "probe", "idx": 30267, "lp1": -0.1323, "lps": -0.1329, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30268, "lp1": -1.4066, "lps": -1.4074, "top": 44, "text": "Munich", "fin": "stop"}
+{"set": "probe", "idx": 30269, "lp1": -0.124, "lps": -0.1247, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "probe", "idx": 30270, "lp1": -21.4184, "lps": -22.4741, "top": 86895, "text": "Algiers", "fin": "stop"}
+{"set": "probe", "idx": 30271, "lp1": -23.5032, "lps": -25.0696, "top": 45, "text": "Nassau", "fin": "stop"}
+{"set": "probe", "idx": 30272, "lp1": -15.6498, "lps": -17.8044, "top": 1658, "text": "Manama", "fin": "stop"}
+{"set": "probe", "idx": 30273, "lp1": -26.5809, "lps": -27.3226, "top": 6828, "text": "Bras\u00edlia", "fin": "stop"}
+{"set": "probe", "idx": 30274, "lp1": -17.9158, "lps": -21.2362, "top": 46, "text": "Ouagadougou", "fin": "stop"}
+{"set": "probe", "idx": 30275, "lp1": -26.8439, "lps": -30.4606, "top": 3357, "text": "Phnom Penh", "fin": "stop"}
+{"set": "probe", "idx": 30276, "lp1": -21.1939, "lps": -23.2876, "top": 62893, "text": "Yaound\u00e9", "fin": "stop"}
+{"set": "probe", "idx": 30277, "lp1": -25.6295, "lps": -27.5541, "top": 3430, "text": "Beijing", "fin": "stop"}
+{"set": "probe", "idx": 30278, "lp1": -25.6257, "lps": -31.582, "top": 23729, "text": "San Jos\u00e9", "fin": "stop"}
+{"set": "probe", "idx": 30279, "lp1": -24.7092, "lps": -26.166, "top": 36459, "text": "Suva", "fin": "stop"}
+{"set": "probe", "idx": 30280, "lp1": -23.7886, "lps": -30.3782, "top": 61052, "text": "Astana", "fin": "stop"}
+{"set": "probe", "idx": 30281, "lp1": -24.9377, "lps": -25.5122, "top": 77279, "text": "Luxembourg City", "fin": "stop"}
+{"set": "probe", "idx": 30282, "lp1": -15.2878, "lps": -16.1683, "top": 29600, "text": "Mal\u00e9", "fin": "stop"}
+{"set": "probe", "idx": 30283, "lp1": -22.078, "lps": -22.8178, "top": 11095, "text": "Monaco", "fin": "stop"}
+{"set": "probe", "idx": 30284, "lp1": -23.9379, "lps": -30.4975, "top": 52, "text": "Ulaanbaatar", "fin": "stop"}
+{"set": "probe", "idx": 30285, "lp1": -24.5982, "lps": -25.5126, "top": 2227, "text": "Maputo", "fin": "stop"}
+{"set": "probe", "idx": 30286, "lp1": -17.5185, "lps": -19.3149, "top": 98073, "text": " Naypyidaw", "fin": "stop"}
+{"set": "probe", "idx": 30287, "lp1": -26.4693, "lps": -32.5087, "top": 2121, "text": "Asunci\u00f3n", "fin": "stop"}
+{"set": "probe", "idx": 30288, "lp1": -24.1295, "lps": -24.145, "top": 91828, "text": "Singapore", "fin": "stop"}
+{"set": "probe", "idx": 30289, "lp1": -20.6428, "lps": -21.1615, "top": 90463, "text": "Dodoma", "fin": "stop"}
+{"set": "probe", "idx": 30290, "lp1": -26.3753, "lps": -31.5354, "top": 43, "text": "Lom\u00e9", "fin": "stop"}
+{"set": "probe", "idx": 30291, "lp1": -22.0, "lps": -22.0061, "top": 38131, "text": "Washington, D.C.", "fin": "stop"}
+{"set": "probe", "idx": 30292, "lp1": -25.3439, "lps": -27.123, "top": 43, "text": "Lusaka", "fin": "stop"}
+{"set": "probe", "idx": 30293, "lp1": -25.4383, "lps": -25.9725, "top": 26490, "text": "Harare", "fin": "stop"}
+{"set": "probe", "idx": 30294, "lp1": -16.8195, "lps": -19.9373, "top": 3533, "text": "Pristina", "fin": "stop"}
+{"set": "probe", "idx": 30295, "lp1": -16.5711, "lps": -16.6204, "top": 35, "text": "Dover", "fin": "stop"}
+{"set": "probe", "idx": 30296, "lp1": -18.1092, "lps": -18.159, "top": 8852, "text": "Carson City", "fin": "stop"}
+{"set": "probe", "idx": 30297, "lp1": -20.6594, "lps": -21.1945, "top": 4768, "text": "Charleston", "fin": "stop"}
+{"set": "probe", "idx": 30298, "lp1": -21.9695, "lps": -23.0652, "top": 26843, "text": "Cheyenne", "fin": "stop"}
+{"set": "probe", "idx": 30299, "lp1": -25.5504, "lps": -25.5762, "top": 53, "text": "Vancouver", "fin": "stop"}
+{"set": "probe", "idx": 30300, "lp1": -21.1754, "lps": -22.2619, "top": 3477, "text": "Regina", "fin": "stop"}
+{"set": "probe", "idx": 30301, "lp1": -24.3788, "lps": -24.4387, "top": 4768, "text": "Charlottetown", "fin": "stop"}
+{"set": "probe", "idx": 30302, "lp1": -16.2507, "lps": -16.4106, "top": 33, "text": "Brisbane", "fin": "stop"}
+{"set": "probe", "idx": 30303, "lp1": -20.9378, "lps": -21.0239, "top": 44, "text": "Munich", "fin": "stop"}
+{"set": "probe", "idx": 30304, "lp1": -18.3754, "lps": -18.4013, "top": 35, "text": "Dresden", "fin": "stop"}
+{"set": "probe", "idx": 30305, "lp1": -22.7818, "lps": -22.89, "top": 54, "text": "Wiesbaden", "fin": "stop"}
+{"set": "probe", "idx": 30306, "lp1": -20.4435, "lps": -20.4823, "top": 623, "text": "Stuttgart", "fin": "stop"}
+{"set": "probe", "idx": 30307, "lp1": -22.658, "lps": -22.8813, "top": 35, "text": "D\u00fcsseldorf", "fin": "stop"}
+{"set": "probe", "idx": 30308, "lp1": -19.8763, "lps": -20.4428, "top": 47, "text": "Potsdam", "fin": "stop"}
+{"set": "probe", "idx": 30309, "lp1": -13.8795, "lps": -14.155, "top": 41663, "text": " Erfurt", "fin": "stop"}
+{"set": "probe", "idx": 30310, "lp1": -13.2757, "lps": -13.3558, "top": 32915, "text": "Magdeburg", "fin": "stop"}
+{"set": "probe", "idx": 30311, "lp1": -15.3558, "lps": -15.6584, "top": 30124, "text": "Schwerin", "fin": "stop"}
+{"set": "probe", "idx": 30312, "lp1": -11.5062, "lps": -15.4732, "top": 52279, "text": "Saarbr\u00fccken", "fin": "stop"}
+{"set": "probe", "idx": 30313, "lp1": -24.1255, "lps": -24.1967, "top": 44, "text": "Mumbai", "fin": "stop"}
+{"set": "probe", "idx": 30314, "lp1": -27.1262, "lps": -28.5289, "top": 1143, "text": "Chennai", "fin": "stop"}
+{"set": "probe", "idx": 30315, "lp1": -23.5006, "lps": -23.8581, "top": 62819, "text": "Bangalore", "fin": "stop"}
+{"set": "probe", "idx": 30316, "lp1": -20.2552, "lps": -27.0115, "top": 1001, "text": "Thiruvananthapuram", "fin": "stop"}
+{"set": "probe", "idx": 30317, "lp1": -16.8789, "lps": -17.3384, "top": 42, "text": "Kolkata", "fin": "stop"}
+{"set": "probe", "idx": 30318, "lp1": -24.9082, "lps": -29.4249, "top": 52445, "text": "Jaipur", "fin": "stop"}
+{"set": "probe", "idx": 30319, "lp1": -19.323, "lps": -19.9317, "top": 38, "text": "Gandhinagar", "fin": "stop"}
+{"set": "probe", "idx": 30320, "lp1": -22.3485, "lps": -24.9499, "top": 27106, "text": "Patna", "fin": "stop"}
+{"set": "probe", "idx": 30321, "lp1": -22.6251, "lps": -24.2978, "top": 33, "text": "Bhubaneswar", "fin": "stop"}
+{"set": "probe", "idx": 30322, "lp1": -20.3169, "lps": -21.6131, "top": 4839, "text": "Dispur", "fin": "stop"}
+{"set": "probe", "idx": 30323, "lp1": -22.6876, "lps": -24.0553, "top": 33, "text": "Bhopal", "fin": "stop"}
+{"set": "probe", "idx": 30324, "lp1": -24.1262, "lps": -24.2793, "top": 30816, "text": "Hyderabad", "fin": "stop"}
+{"set": "probe", "idx": 30325, "lp1": -24.1907, "lps": -25.2697, "top": 3428, "text": "Barcelona", "fin": "stop"}
+{"set": "probe", "idx": 30326, "lp1": -14.9014, "lps": -14.9506, "top": 1514, "text": "Seville", "fin": "stop"}
+{"set": "probe", "idx": 30327, "lp1": -20.2003, "lps": -22.1634, "top": 19980, "text": "Palermo", "fin": "stop"}
+{"set": "probe", "idx": 30328, "lp1": -20.1879, "lps": -21.9075, "top": 34, "text": "Cagliari", "fin": "stop"}
+{"set": "probe", "idx": 30329, "lp1": -8.6491, "lps": -8.6641, "top": 92287, "text": "Florence", "fin": "stop"}
+{"set": "probe", "idx": 30330, "lp1": -18.2932, "lps": -20.7346, "top": 59232, "text": "Milan", "fin": "stop"}
+{"set": "probe", "idx": 30331, "lp1": -13.3787, "lps": -13.481, "top": 71367, "text": "Namur", "fin": "stop"}
+{"set": "probe", "idx": 30332, "lp1": -21.6658, "lps": -22.7025, "top": 16780, "text": "Guangzhou", "fin": "stop"}
+{"set": "probe", "idx": 30333, "lp1": -22.144, "lps": -25.4251, "top": 1143, "text": "Chengdu", "fin": "stop"}
+{"set": "probe", "idx": 30334, "lp1": -19.4378, "lps": -20.1937, "top": 50, "text": "Sapporo", "fin": "stop"}
+{"set": "new", "idx": 750, "lp1": -28.2216, "lps": -28.2616, "top": 1336, "text": "Providence", "fin": "stop"}
+{"set": "new", "idx": 751, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 752, "lp1": -0.0001, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 753, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 754, "lp1": -0.1005, "lps": -0.1025, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 755, "lp1": -20.7233, "lps": -23.0104, "top": 42, "text": "Khartoum", "fin": "stop"}
+{"set": "new", "idx": 756, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 757, "lp1": -0.0249, "lps": -0.025, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 758, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 759, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 760, "lp1": -0.463, "lps": -0.4789, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 761, "lp1": -11.7859, "lps": -11.7946, "top": 42, "text": "Kiev", "fin": "stop"}
+{"set": "new", "idx": 762, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 763, "lp1": -21.3175, "lps": -21.3476, "top": 6091, "text": "Amsterdam", "fin": "stop"}
+{"set": "new", "idx": 764, "lp1": -0.0011, "lps": -0.0019, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 765, "lp1": -2.8892, "lps": -2.8955, "top": 43, "text": "Richard Rodgers", "fin": "stop"}
+{"set": "new", "idx": 766, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 767, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 768, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 769, "lp1": 0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 770, "lp1": -0.0004, "lps": -0.0009, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 771, "lp1": -10.2886, "lps": -10.3253, "top": 92301, "text": " Ridley Scott", "fin": "stop"}
+{"set": "new", "idx": 772, "lp1": -0.7642, "lps": -0.7646, "top": 73649, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 773, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 774, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 775, "lp1": -0.0126, "lps": -0.0127, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 776, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 777, "lp1": -3.4347, "lps": -3.4703, "top": 693, "text": "Rebekah", "fin": "stop"}
+{"set": "new", "idx": 778, "lp1": 0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 779, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 780, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 781, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 782, "lp1": -0.0002, "lps": -0.0003, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 783, "lp1": -0.7931, "lps": -0.8139, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 784, "lp1": -10.3546, "lps": -10.7994, "top": 1143, "text": "Chang'an", "fin": "stop"}
+{"set": "new", "idx": 785, "lp1": -0.0112, "lps": -0.0119, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 786, "lp1": -0.001, "lps": -0.0011, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 787, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 788, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 789, "lp1": -0.0004, "lps": -0.0005, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 790, "lp1": -26.3753, "lps": -26.4005, "top": 59604, "text": "Paris", "fin": "stop"}
+{"set": "new", "idx": 791, "lp1": -0.0437, "lps": -0.045, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 792, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 793, "lp1": -0.0543, "lps": -0.0571, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 794, "lp1": -0.0057, "lps": -0.0069, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 795, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 796, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 797, "lp1": -24.0626, "lps": -25.431, "top": 33, "text": "Bismarck", "fin": "stop"}
+{"set": "new", "idx": 798, "lp1": -28.3125, "lps": -29.4509, "top": 44, "text": "Minsk", "fin": "stop"}
+{"set": "new", "idx": 799, "lp1": -0.0081, "lps": -0.0082, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 800, "lp1": -17.688, "lps": -26.532, "top": 19290, "text": "Skopje", "fin": "stop"}
+{"set": "new", "idx": 801, "lp1": -0.0002, "lps": -0.0003, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 802, "lp1": -0.0052, "lps": -0.0053, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 803, "lp1": -0.001, "lps": -0.0011, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 804, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 805, "lp1": -26.219, "lps": -27.0638, "top": 39, "text": "Hanoi", "fin": "stop"}
+{"set": "new", "idx": 806, "lp1": -15.1632, "lps": -18.3149, "top": 9499, "text": "Georgetown", "fin": "stop"}
+{"set": "new", "idx": 807, "lp1": -0.0114, "lps": -0.0118, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 808, "lp1": -3.171, "lps": -3.3805, "top": 43, "text": "Leda", "fin": "stop"}
+{"set": "new", "idx": 809, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 810, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 811, "lp1": -0.0042, "lps": -0.0046, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 812, "lp1": -20.0009, "lps": -20.066, "top": 37036, "text": "Madison", "fin": "stop"}
+{"set": "new", "idx": 813, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 814, "lp1": -2.7446, "lps": -2.7496, "top": 47, "text": "Pretoria", "fin": "stop"}
+{"set": "new", "idx": 815, "lp1": -0.0004, "lps": -0.0005, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 816, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 817, "lp1": -13.8691, "lps": -13.8819, "top": 14465, "text": "Robbie M\u00fcller", "fin": "stop"}
+{"set": "new", "idx": 818, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 819, "lp1": -19.5626, "lps": -24.117, "top": 51, "text": "Tunis", "fin": "stop"}
+{"set": "new", "idx": 820, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 821, "lp1": -26.9696, "lps": -28.2206, "top": 2212, "text": "Addis Ababa", "fin": "stop"}
+{"set": "new", "idx": 822, "lp1": -0.0088, "lps": -0.0096, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 823, "lp1": -0.6503, "lps": -0.6579, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 824, "lp1": -21.3568, "lps": -21.7133, "top": 35693, "text": "Panaji", "fin": "stop"}
+{"set": "new", "idx": 825, "lp1": -0.0153, "lps": -0.0154, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 826, "lp1": -19.2507, "lps": -21.0433, "top": 42, "text": "Kuwait City", "fin": "stop"}
+{"set": "new", "idx": 827, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 828, "lp1": -0.0026, "lps": -0.0027, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 829, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 830, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 831, "lp1": -0.003, "lps": -0.003, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 832, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 833, "lp1": -0.1368, "lps": -0.1392, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 834, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 835, "lp1": -1.8878, "lps": -1.8885, "top": 25516, "text": "Michael Winterbottom", "fin": "stop"}
+{"set": "new", "idx": 836, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 837, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 838, "lp1": -0.2476, "lps": -0.2877, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 839, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 840, "lp1": -0.1563, "lps": -0.1566, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 841, "lp1": -0.0008, "lps": -0.0009, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 842, "lp1": -0.0009, "lps": -0.001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 843, "lp1": -0.0842, "lps": -0.1822, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 844, "lp1": -20.5708, "lps": -21.2742, "top": 47564, "text": "Indianapolis", "fin": "stop"}
+{"set": "new", "idx": 845, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 846, "lp1": -9.5013, "lps": -22.5014, "top": 4896, "text": "Des Moines", "fin": "stop"}
+{"set": "new", "idx": 847, "lp1": -0.0062, "lps": -0.0063, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 848, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 849, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 850, "lp1": -18.6085, "lps": -22.4471, "top": 53485, "text": "Shimla", "fin": "stop"}
+{"set": "new", "idx": 851, "lp1": -0.0229, "lps": -0.0229, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 852, "lp1": -0.0165, "lps": -0.0166, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 853, "lp1": -21.1883, "lps": -21.1889, "top": 3978, "text": "Baseball", "fin": "stop"}
+{"set": "new", "idx": 854, "lp1": -27.4066, "lps": -27.4527, "top": 39572, "text": "London", "fin": "stop"}
+{"set": "new", "idx": 855, "lp1": -25.3128, "lps": -26.3148, "top": 45, "text": "Nashville", "fin": "stop"}
+{"set": "new", "idx": 856, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 857, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 858, "lp1": -7.3922, "lps": -7.4061, "top": 13079, "text": "John Lennon", "fin": "stop"}
+{"set": "new", "idx": 859, "lp1": -19.5318, "lps": -25.5004, "top": 45, "text": "Noum\u00e9a", "fin": "stop"}
+{"set": "new", "idx": 860, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 861, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 862, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 863, "lp1": -17.5719, "lps": -17.9415, "top": 623, "text": "St. Petersburg", "fin": "stop"}
+{"set": "new", "idx": 864, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 865, "lp1": -0.0002, "lps": -0.0005, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 866, "lp1": -0.0139, "lps": -0.014, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 867, "lp1": -0.0015, "lps": -0.0016, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 868, "lp1": -2.5409, "lps": -2.5414, "top": 52, "text": "United States", "fin": "stop"}
+{"set": "new", "idx": 869, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 870, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 871, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 872, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 873, "lp1": -0.0039, "lps": -0.0042, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 874, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 875, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 876, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 877, "lp1": -0.0, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 878, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 879, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 880, "lp1": -11.151, "lps": -11.7294, "top": 6828, "text": "Brussels", "fin": "stop"}
+{"set": "new", "idx": 881, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 882, "lp1": -0.1428, "lps": -0.1439, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 883, "lp1": -0.1283, "lps": -0.1288, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 884, "lp1": -0.0043, "lps": -0.0078, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 885, "lp1": -23.6564, "lps": -25.0983, "top": 41, "text": "Juba", "fin": "stop"}
+{"set": "new", "idx": 886, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 887, "lp1": -19.0003, "lps": -19.0201, "top": 34, "text": "Czech Republic", "fin": "stop"}
+{"set": "new", "idx": 888, "lp1": -27.7188, "lps": -27.7476, "top": 49, "text": "Raleigh", "fin": "stop"}
+{"set": "new", "idx": 889, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 890, "lp1": -26.125, "lps": -31.403, "top": 49, "text": "Riga", "fin": "stop"}
+{"set": "new", "idx": 891, "lp1": -19.56, "lps": -26.0501, "top": 56, "text": "Yamoussoukro", "fin": "stop"}
+{"set": "new", "idx": 892, "lp1": -18.842, "lps": -21.5828, "top": 45, "text": "Nouakchott", "fin": "stop"}
+{"set": "new", "idx": 893, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 894, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 895, "lp1": -0.5791, "lps": -0.5799, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 896, "lp1": -18.883, "lps": -18.9247, "top": 53824, "text": "Stephen King", "fin": "stop"}
+{"set": "new", "idx": 897, "lp1": -0.0414, "lps": -0.0414, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 898, "lp1": -0.0001, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 899, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 900, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 901, "lp1": -0.0015, "lps": -0.0016, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 902, "lp1": -8.2803, "lps": -8.2916, "top": 16532, "text": "Delhi", "fin": "stop"}
+{"set": "new", "idx": 903, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 904, "lp1": -24.9691, "lps": -26.5574, "top": 44, "text": "Maseru", "fin": "stop"}
+{"set": "new", "idx": 905, "lp1": -0.0, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 906, "lp1": -11.5795, "lps": -11.6345, "top": 52913, "text": "Jason Reitman", "fin": "stop"}
+{"set": "new", "idx": 907, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 908, "lp1": -8.0964, "lps": -8.097, "top": 1425, "text": "IndyCar Racing", "fin": "stop"}
+{"set": "new", "idx": 909, "lp1": -22.6955, "lps": -24.5983, "top": 67127, "text": "Kinshasa", "fin": "stop"}
+{"set": "new", "idx": 910, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 911, "lp1": -23.7206, "lps": -28.27, "top": 1658, "text": "Manila", "fin": "stop"}
+{"set": "new", "idx": 912, "lp1": -0.0003, "lps": -0.0007, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 913, "lp1": -0.0001, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 914, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 915, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 916, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 917, "lp1": -0.0136, "lps": -0.0154, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 918, "lp1": -0.4309, "lps": -0.4362, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 919, "lp1": -6.5125, "lps": -6.5585, "top": 33555, "text": "King Edward Point", "fin": "stop"}
+{"set": "new", "idx": 920, "lp1": -0.035, "lps": -0.0352, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 921, "lp1": -0.1233, "lps": -0.1372, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 922, "lp1": -11.3698, "lps": -11.3858, "top": 10456, "text": "Atticus Ross", "fin": "stop"}
+{"set": "new", "idx": 923, "lp1": -14.2783, "lps": -14.2923, "top": 22372, "text": "United Kingdom", "fin": "stop"}
+{"set": "new", "idx": 924, "lp1": -14.633, "lps": -14.6971, "top": 22372, "text": "United Kingdom", "fin": "stop"}
+{"set": "new", "idx": 925, "lp1": -23.5021, "lps": -24.6698, "top": 38952, "text": "George Orwell", "fin": "stop"}
+{"set": "new", "idx": 926, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 927, "lp1": -20.2195, "lps": -20.7458, "top": 34532, "text": "Robert Louis Stevenson", "fin": "stop"}
+{"set": "new", "idx": 928, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 929, "lp1": -0.0033, "lps": -0.004, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 930, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 931, "lp1": -0.1499, "lps": -0.1509, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 932, "lp1": -0.0011, "lps": -0.0011, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 933, "lp1": -0.0001, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 934, "lp1": -0.0001, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 935, "lp1": -7.8756, "lps": -7.9051, "top": 33, "text": "Emma Donoghue", "fin": "stop"}
+{"set": "new", "idx": 936, "lp1": -12.8532, "lps": -13.61, "top": 64991, "text": "Jonathan Larson", "fin": "stop"}
+{"set": "new", "idx": 937, "lp1": -14.1752, "lps": -15.1416, "top": 34532, "text": "Robert Kiyosaki", "fin": "stop"}
+{"set": "new", "idx": 938, "lp1": -4.884, "lps": -4.889, "top": 3889, "text": "Peru", "fin": "stop"}
+{"set": "new", "idx": 939, "lp1": -17.4393, "lps": -17.6172, "top": 6713, "text": "Canterbury", "fin": "stop"}
+{"set": "new", "idx": 940, "lp1": -0.0093, "lps": -0.0097, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 941, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 942, "lp1": -0.0001, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 943, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 944, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 945, "lp1": -19.1269, "lps": -19.2203, "top": 99072, "text": "Lewis Carroll", "fin": "stop"}
+{"set": "new", "idx": 946, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 947, "lp1": -18.9812, "lps": -21.6973, "top": 21666, "text": "Belmopan", "fin": "stop"}
+{"set": "new", "idx": 948, "lp1": -0.0208, "lps": -0.0269, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 949, "lp1": -0.4244, "lps": -0.4328, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 950, "lp1": -0.0065, "lps": -0.0066, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 951, "lp1": -0.0003, "lps": -0.0003, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 952, "lp1": -0.0005, "lps": -0.0011, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 953, "lp1": -19.3208, "lps": -19.368, "top": 76306, "text": "Moscow", "fin": "stop"}
+{"set": "new", "idx": 954, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 955, "lp1": -17.3621, "lps": -17.3641, "top": 18870, "text": "Actor", "fin": "stop"}
+{"set": "new", "idx": 956, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 957, "lp1": -15.2535, "lps": -15.7026, "top": 42, "text": "Kota Kinabalu", "fin": "stop"}
+{"set": "new", "idx": 958, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 959, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 960, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 961, "lp1": -22.1278, "lps": -22.4649, "top": 34415, "text": "Montpelier", "fin": "stop"}
+{"set": "new", "idx": 962, "lp1": -1.4351, "lps": -1.4372, "top": 22286, "text": "David Fincher", "fin": "stop"}
+{"set": "new", "idx": 963, "lp1": -0.0042, "lps": -0.0042, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 964, "lp1": -6.2526, "lps": -6.2531, "top": 21666, "text": "Belgium", "fin": "stop"}
+{"set": "new", "idx": 965, "lp1": -18.6898, "lps": -22.3756, "top": 47, "text": "Papeete", "fin": "stop"}
+{"set": "new", "idx": 966, "lp1": -25.0939, "lps": -25.221, "top": 64332, "text": "Boston", "fin": "stop"}
+{"set": "new", "idx": 967, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 968, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 969, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 970, "lp1": -0.0001, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 971, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 972, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 973, "lp1": -26.3789, "lps": -28.3001, "top": 3430, "text": "Beijing", "fin": "stop"}
+{"set": "new", "idx": 974, "lp1": -1.437, "lps": -1.5325, "top": 2101, "text": "Alida Sprague\u8303\u6587\u65af", "fin": "stop"}
+{"set": "new", "idx": 975, "lp1": -0.7152, "lps": -0.7158, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 976, "lp1": -0.0016, "lps": -0.0018, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 977, "lp1": -26.813, "lps": -26.8696, "top": 2715, "text": "Edinburgh", "fin": "stop"}
+{"set": "new", "idx": 978, "lp1": -17.033, "lps": -18.5462, "top": 77352, "text": "Lucknow", "fin": "stop"}
+{"set": "new", "idx": 979, "lp1": -0.0013, "lps": -0.0015, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 980, "lp1": -22.1877, "lps": -22.1927, "top": 22282, "text": "China", "fin": "stop"}
+{"set": "new", "idx": 981, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 982, "lp1": -24.3163, "lps": -24.4077, "top": 39, "text": "Hobart", "fin": "stop"}
+{"set": "new", "idx": 983, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 984, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 985, "lp1": -17.5681, "lps": -19.8921, "top": 51, "text": "Toni Morrison", "fin": "stop"}
+{"set": "new", "idx": 986, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 987, "lp1": -0.0016, "lps": -0.0038, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 988, "lp1": -0.0065, "lps": -0.0068, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 989, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 990, "lp1": 0.0, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 991, "lp1": -15.5962, "lps": -15.6223, "top": 38952, "text": "George Roy Hill", "fin": "stop"}
+{"set": "new", "idx": 992, "lp1": -0.0011, "lps": -0.0012, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 993, "lp1": -9.5743, "lps": -9.7236, "top": 693, "text": "Reformed Christianity", "fin": "stop"}
+{"set": "new", "idx": 994, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 995, "lp1": -17.0652, "lps": -17.1478, "top": 2589, "text": "Adventism", "fin": "stop"}
+{"set": "new", "idx": 996, "lp1": -18.6151, "lps": -19.4614, "top": 43, "text": "Lansing", "fin": "stop"}
+{"set": "new", "idx": 997, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 998, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 999, "lp1": -0.1234, "lps": -0.124, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1000, "lp1": -0.0016, "lps": -0.002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1001, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1002, "lp1": -22.875, "lps": -31.6936, "top": 43, "text": "Ljubljana", "fin": "stop"}
+{"set": "new", "idx": 1003, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1004, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1005, "lp1": -23.4495, "lps": -30.8003, "top": 23729, "text": "San Salvador", "fin": "stop"}
+{"set": "new", "idx": 1006, "lp1": -13.2538, "lps": -13.2599, "top": 34, "text": "Catholicism", "fin": "stop"}
+{"set": "new", "idx": 1007, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1008, "lp1": -1.057, "lps": -1.0584, "top": 46175, "text": "Chicago", "fin": "stop"}
+{"set": "new", "idx": 1009, "lp1": -12.6624, "lps": -13.8059, "top": 34, "text": "Cockburn Town", "fin": "stop"}
+{"set": "new", "idx": 1010, "lp1": -22.8133, "lps": -26.3122, "top": 85240, "text": "Athens", "fin": "stop"}
+{"set": "new", "idx": 1011, "lp1": -14.7577, "lps": -15.0148, "top": 34, "text": "Cape Town", "fin": "stop"}
+{"set": "new", "idx": 1012, "lp1": -15.0016, "lps": -19.812, "top": 33744, "text": "Bandar Seri Begawan", "fin": "stop"}
+{"set": "new", "idx": 1013, "lp1": -0.0209, "lps": -0.021, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1014, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1015, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1016, "lp1": -12.7369, "lps": -12.7378, "top": 80956, "text": "Victoria does not have a capital city; the capital of the Australian state of Victoria is Melbourne.", "fin": "stop"}
+{"set": "new", "idx": 1017, "lp1": -0.0063, "lps": -0.0068, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1018, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1019, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1020, "lp1": -20.0005, "lps": -24.429, "top": 12933, "text": "Baghdad", "fin": "stop"}
+{"set": "new", "idx": 1021, "lp1": -23.9393, "lps": -28.5238, "top": 41678, "text": "Moroni", "fin": "stop"}
+{"set": "new", "idx": 1022, "lp1": -14.8294, "lps": -19.1264, "top": 34, "text": "Cayenne", "fin": "stop"}
+{"set": "new", "idx": 1023, "lp1": -12.5111, "lps": -12.8788, "top": 55999, "text": "Taunton", "fin": "stop"}
+{"set": "new", "idx": 1024, "lp1": -0.008, "lps": -0.0084, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1025, "lp1": -7.668, "lps": -7.7704, "top": 50, "text": "Sufism", "fin": "stop"}
+{"set": "new", "idx": 1026, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1027, "lp1": -3.052, "lps": -3.0619, "top": 10061, "text": "Leto", "fin": "stop"}
+{"set": "new", "idx": 1028, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1029, "lp1": -22.4402, "lps": -22.6468, "top": 11395, "text": "Wellington", "fin": "stop"}
+{"set": "new", "idx": 1030, "lp1": -0.3224, "lps": -0.3278, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1031, "lp1": -0.0383, "lps": -0.0384, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1032, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1033, "lp1": -0.021, "lps": -0.0279, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1034, "lp1": -0.0011, "lps": -0.0013, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1035, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1036, "lp1": -0.0012, "lps": -0.0015, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1037, "lp1": -20.3752, "lps": -20.38, "top": 49000, "text": "France", "fin": "stop"}
+{"set": "new", "idx": 1038, "lp1": -17.9839, "lps": -17.9958, "top": 33, "text": "Baton Rouge", "fin": "stop"}
+{"set": "new", "idx": 1039, "lp1": -0.0586, "lps": -0.0588, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1040, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1041, "lp1": -22.8166, "lps": -28.1477, "top": 9194, "text": "Libreville", "fin": "stop"}
+{"set": "new", "idx": 1042, "lp1": -0.005, "lps": -0.005, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1043, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1044, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1045, "lp1": -0.0215, "lps": -0.0216, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1046, "lp1": -0.2495, "lps": -0.2507, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1047, "lp1": -0.0001, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1048, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1049, "lp1": -1.4369, "lps": -1.4387, "top": 3428, "text": "Barack Obama Sr.", "fin": "stop"}
+{"set": "new", "idx": 1050, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1051, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1052, "lp1": -0.0116, "lps": -0.0118, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1053, "lp1": -11.6577, "lps": -11.6627, "top": 41215, "text": "Richard Stallman", "fin": "stop"}
+{"set": "new", "idx": 1054, "lp1": -0.0004, "lps": -0.0005, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1055, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1056, "lp1": -0.0006, "lps": -0.0007, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1057, "lp1": -22.7502, "lps": -23.4873, "top": 51, "text": "Tbilisi", "fin": "stop"}
+{"set": "new", "idx": 1058, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1059, "lp1": -0.2115, "lps": -0.2128, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1060, "lp1": -5.2995, "lps": -5.3125, "top": 65714, "text": "Ruben Fleischer", "fin": "stop"}
+{"set": "new", "idx": 1061, "lp1": -0.0025, "lps": -0.0026, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1062, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1063, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1064, "lp1": -21.4526, "lps": -22.6023, "top": 89272, "text": "Jakarta", "fin": "stop"}
+{"set": "new", "idx": 1065, "lp1": -0.3289, "lps": -0.336, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1066, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1067, "lp1": -9.0033, "lps": -9.0399, "top": 49, "text": "Rome", "fin": "stop"}
+{"set": "new", "idx": 1068, "lp1": -0.0088, "lps": -0.1007, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1069, "lp1": -0.0041, "lps": -0.0041, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1070, "lp1": -0.0001, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1071, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1072, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1073, "lp1": -0.0027, "lps": -0.0028, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1074, "lp1": -0.0179, "lps": -0.0181, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1075, "lp1": -0.0, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1076, "lp1": -0.0014, "lps": -0.0014, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1077, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1078, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1079, "lp1": -20.5695, "lps": -20.6373, "top": 62502, "text": "Jane Austen", "fin": "stop"}
+{"set": "new", "idx": 1080, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1081, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1082, "lp1": -0.0943, "lps": -0.0953, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1083, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1084, "lp1": -0.0001, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1085, "lp1": -0.0015, "lps": -0.0016, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1086, "lp1": -25.2839, "lps": -26.6269, "top": 1109, "text": "Concord", "fin": "stop"}
+{"set": "new", "idx": 1087, "lp1": -0.0003, "lps": -0.0003, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1088, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1089, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1090, "lp1": -25.8125, "lps": -32.6329, "top": 35, "text": "Dushanbe", "fin": "stop"}
+{"set": "new", "idx": 1091, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1092, "lp1": -0.0034, "lps": -0.007, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1093, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1094, "lp1": -0.0124, "lps": -0.0125, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1095, "lp1": -20.1646, "lps": -20.6672, "top": 34415, "text": "Montgomery", "fin": "stop"}
+{"set": "new", "idx": 1096, "lp1": -14.8762, "lps": -14.8889, "top": 54339, "text": "Afghanistan", "fin": "stop"}
+{"set": "new", "idx": 1097, "lp1": -16.2069, "lps": -19.3169, "top": 47699, "text": "Yellowknife", "fin": "stop"}
+{"set": "new", "idx": 1098, "lp1": -0.0009, "lps": -0.001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1099, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1100, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1101, "lp1": -0.0002, "lps": -0.0003, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1102, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1103, "lp1": -0.0002, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1104, "lp1": -19.5633, "lps": -19.6337, "top": 2589, "text": "Adelaide", "fin": "stop"}
+{"set": "new", "idx": 1105, "lp1": -17.6905, "lps": -17.6911, "top": 3978, "text": "Baseball", "fin": "stop"}
+{"set": "new", "idx": 1106, "lp1": -20.8823, "lps": -22.5596, "top": 49202, "text": "Luanda", "fin": "stop"}
+{"set": "new", "idx": 1107, "lp1": -0.0002, "lps": -0.0004, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1108, "lp1": -21.1299, "lps": -22.2733, "top": 3430, "text": "Beirut", "fin": "stop"}
+{"set": "new", "idx": 1109, "lp1": -1.0555, "lps": -1.0628, "top": 2101, "text": "Alfonso Cuar\u00f3n", "fin": "stop"}
+{"set": "new", "idx": 1110, "lp1": -22.9382, "lps": -26.1825, "top": 34415, "text": "Montevideo", "fin": "stop"}
+{"set": "new", "idx": 1111, "lp1": -0.0013, "lps": -0.0013, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1112, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1113, "lp1": -25.8756, "lps": -30.7459, "top": 51, "text": "Tegucigalpa", "fin": "stop"}
+{"set": "new", "idx": 1114, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1115, "lp1": -0.0016, "lps": -0.0018, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1116, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1117, "lp1": -23.188, "lps": -23.8882, "top": 93428, "text": "Sacramento", "fin": "stop"}
+{"set": "new", "idx": 1118, "lp1": -0.0037, "lps": -0.0038, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1119, "lp1": -0.0008, "lps": -0.0009, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1120, "lp1": -13.6633, "lps": -14.5503, "top": 51330, "text": "Ice hockey", "fin": "stop"}
+{"set": "new", "idx": 1121, "lp1": -18.1637, "lps": -18.169, "top": 36340, "text": "East Berlin", "fin": "stop"}
+{"set": "new", "idx": 1122, "lp1": -0.0182, "lps": -0.0209, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1123, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1124, "lp1": -16.188, "lps": -16.5676, "top": 32713, "text": "Helena", "fin": "stop"}
+{"set": "new", "idx": 1125, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1126, "lp1": -20.7845, "lps": -30.7982, "top": 33, "text": "Bishkek", "fin": "stop"}
+{"set": "new", "idx": 1127, "lp1": -0.0002, "lps": -0.0004, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1128, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1129, "lp1": -0.3582, "lps": -0.3586, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1130, "lp1": -25.1292, "lps": -25.2461, "top": 37036, "text": "Madrid", "fin": "stop"}
+{"set": "new", "idx": 1131, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1132, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1133, "lp1": -21.6433, "lps": -21.7807, "top": 53824, "text": "Stephen Sondheim", "fin": "stop"}
+{"set": "new", "idx": 1134, "lp1": -0.008, "lps": -0.0081, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1135, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1136, "lp1": -20.877, "lps": -21.2503, "top": 43, "text": "Lilongwe", "fin": "stop"}
+{"set": "new", "idx": 1137, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1138, "lp1": -12.2757, "lps": -12.8209, "top": 51, "text": "Tskhinvali", "fin": "stop"}
+{"set": "new", "idx": 1139, "lp1": -6.7544, "lps": -6.7568, "top": 23140, "text": "Latvia", "fin": "stop"}
+{"set": "new", "idx": 1140, "lp1": -21.6588, "lps": -23.2591, "top": 39, "text": "Helsinki", "fin": "stop"}
+{"set": "new", "idx": 1141, "lp1": -12.3497, "lps": -12.3526, "top": 96388, "text": "Eastern Orthodox Christianity", "fin": "stop"}
+{"set": "new", "idx": 1142, "lp1": -16.6531, "lps": -16.8188, "top": 66560, "text": "Steven Spielberg", "fin": "stop"}
+{"set": "new", "idx": 1143, "lp1": -19.1264, "lps": -21.6853, "top": 35, "text": "Djibouti", "fin": "stop"}
+{"set": "new", "idx": 1144, "lp1": -0.001, "lps": -0.001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1145, "lp1": -0.0002, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1146, "lp1": -0.1429, "lps": -0.1441, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1147, "lp1": -15.1042, "lps": -15.1537, "top": 55132, "text": " Vince Gilligan", "fin": "stop"}
+{"set": "new", "idx": 1148, "lp1": -0.0018, "lps": -0.0019, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1149, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1150, "lp1": -0.0025, "lps": -0.0026, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1151, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1152, "lp1": -0.1608, "lps": -0.1608, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1153, "lp1": -19.8131, "lps": -22.1126, "top": 19980, "text": "Palikir", "fin": "stop"}
+{"set": "new", "idx": 1154, "lp1": -0.0018, "lps": -0.0019, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1155, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1156, "lp1": -21.1623, "lps": -23.1367, "top": 8852, "text": "Caracas", "fin": "stop"}
+{"set": "new", "idx": 1157, "lp1": -0.0055, "lps": -0.0058, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1158, "lp1": -20.2506, "lps": -20.2552, "top": 39572, "text": "London", "fin": "stop"}
+{"set": "new", "idx": 1159, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1160, "lp1": -2.1312, "lps": -2.1353, "top": 44, "text": "Minsk", "fin": "stop"}
+{"set": "new", "idx": 1161, "lp1": -0.0021, "lps": -0.0022, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1162, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1163, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1164, "lp1": -26.106, "lps": -26.6492, "top": 59926, "text": "Bern", "fin": "stop"}
+{"set": "new", "idx": 1165, "lp1": -23.2507, "lps": -25.2342, "top": 43957, "text": "Jerusalem", "fin": "stop"}
+{"set": "new", "idx": 1166, "lp1": -10.1251, "lps": -10.2285, "top": 3872, "text": "Isis", "fin": "stop"}
+{"set": "new", "idx": 1167, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1168, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1169, "lp1": -0.0028, "lps": -0.0043, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1170, "lp1": -0.0259, "lps": -0.0568, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1171, "lp1": -0.0024, "lps": -0.0026, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1172, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1173, "lp1": -16.6247, "lps": -16.6413, "top": 14592, "text": "Devaki", "fin": "stop"}
+{"set": "new", "idx": 1174, "lp1": -0.0437, "lps": -0.0439, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1175, "lp1": -0.0067, "lps": -0.0068, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1176, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1177, "lp1": -22.1803, "lps": -29.2241, "top": 2183, "text": "Quito", "fin": "stop"}
+{"set": "new", "idx": 1178, "lp1": -0.0009, "lps": -0.0009, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1179, "lp1": -0.0015, "lps": -0.0016, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1180, "lp1": -0.0236, "lps": -0.0237, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1181, "lp1": -0.0753, "lps": -0.0774, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1182, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1183, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1184, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1185, "lp1": -0.0004, "lps": -0.0004, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1186, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1187, "lp1": -12.3992, "lps": -13.6599, "top": 20705, "text": "Heraklion", "fin": "stop"}
+{"set": "new", "idx": 1188, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1189, "lp1": -0.0164, "lps": -0.0166, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1190, "lp1": -0.0012, "lps": -0.0021, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1191, "lp1": -24.5951, "lps": -31.8267, "top": 98970, "text": "Warsaw", "fin": "stop"}
+{"set": "new", "idx": 1192, "lp1": -0.0108, "lps": -0.0126, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1193, "lp1": -21.0728, "lps": -21.4081, "top": 76306, "text": "Moscow", "fin": "stop"}
+{"set": "new", "idx": 1194, "lp1": -0.0006, "lps": -0.0007, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1195, "lp1": -0.001, "lps": -0.0011, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1196, "lp1": -24.3751, "lps": -24.3777, "top": 48752, "text": "Japan", "fin": "stop"}
+{"set": "new", "idx": 1197, "lp1": -23.9109, "lps": -27.2478, "top": 7084, "text": "Port Vila", "fin": "stop"}
+{"set": "new", "idx": 1198, "lp1": -0.0002, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1199, "lp1": -16.5199, "lps": -17.7338, "top": 47, "text": "Praia", "fin": "stop"}
+{"set": "new", "idx": 1200, "lp1": -21.5041, "lps": -24.5614, "top": 35, "text": "Dili", "fin": "stop"}
+{"set": "new", "idx": 1201, "lp1": -0.0001, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1202, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1203, "lp1": -24.3126, "lps": -25.0068, "top": 37, "text": "Freetown", "fin": "stop"}
+{"set": "new", "idx": 1204, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1205, "lp1": -20.6383, "lps": -27.6619, "top": 693, "text": "Reykjavik", "fin": "stop"}
+{"set": "new", "idx": 1206, "lp1": -0.2608, "lps": -0.2627, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1207, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1208, "lp1": -21.6268, "lps": -22.7776, "top": 21666, "text": "Belgrade", "fin": "stop"}
+{"set": "new", "idx": 1209, "lp1": -0.0056, "lps": -0.0057, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1210, "lp1": -20.609, "lps": -27.716, "top": 69698, "text": " Porto-Novo", "fin": "stop"}
+{"set": "new", "idx": 1211, "lp1": -0.1296, "lps": -0.1318, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1212, "lp1": -25.5, "lps": -28.0537, "top": 42, "text": "Kigali", "fin": "stop"}
+{"set": "new", "idx": 1213, "lp1": -23.4693, "lps": -28.187, "top": 56, "text": "Yerevan", "fin": "stop"}
+{"set": "new", "idx": 1214, "lp1": -0.3884, "lps": -0.3889, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1215, "lp1": -20.7527, "lps": -21.1113, "top": 61282, "text": "Jackson", "fin": "stop"}
+{"set": "new", "idx": 1216, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1217, "lp1": -0.1403, "lps": -0.1405, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1218, "lp1": -5.7548, "lps": -5.7654, "top": 79168, "text": "Ian Fleming", "fin": "stop"}
+{"set": "new", "idx": 1219, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1220, "lp1": -0.0651, "lps": -0.0653, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1221, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1222, "lp1": -0.0001, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1223, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1224, "lp1": -0.0184, "lps": -0.0185, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1225, "lp1": -0.01, "lps": -0.0263, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1226, "lp1": -23.9378, "lps": -24.035, "top": 35544, "text": "Vienna", "fin": "stop"}
+{"set": "new", "idx": 1227, "lp1": -0.0105, "lps": -0.0106, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1228, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1229, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1230, "lp1": -23.2517, "lps": -23.6403, "top": 13828, "text": "Pyongyang", "fin": "stop"}
+{"set": "new", "idx": 1231, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1232, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1233, "lp1": -3.7602, "lps": -3.7614, "top": 24128, "text": "Music producer and musician", "fin": "stop"}
+{"set": "new", "idx": 1234, "lp1": -0.0003, "lps": -0.0004, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1235, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1236, "lp1": -0.0432, "lps": -0.0434, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1237, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1238, "lp1": -0.0003, "lps": -0.0004, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1239, "lp1": -0.0001, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1240, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1241, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1242, "lp1": -0.0003, "lps": -0.0004, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1243, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1244, "lp1": -20.1304, "lps": -23.1834, "top": 42, "text": "Kuala Lumpur", "fin": "stop"}
+{"set": "new", "idx": 1245, "lp1": -23.8147, "lps": -25.6716, "top": 54, "text": "Winnipeg", "fin": "stop"}
+{"set": "new", "idx": 1246, "lp1": -19.6839, "lps": -23.936, "top": 80956, "text": "Victoria", "fin": "stop"}
+{"set": "new", "idx": 1247, "lp1": -21.9388, "lps": -24.5406, "top": 27160, "text": "Juneau", "fin": "stop"}
+{"set": "new", "idx": 1248, "lp1": -0.0062, "lps": -0.0063, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1249, "lp1": -9.9117, "lps": -10.2731, "top": 38, "text": "Gustav Holst", "fin": "stop"}
+{"set": "new", "idx": 1250, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1251, "lp1": -19.3518, "lps": -19.5715, "top": 49, "text": "Rome", "fin": "stop"}
+{"set": "new", "idx": 1252, "lp1": -0.0001, "lps": -0.0004, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1253, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1254, "lp1": -13.9905, "lps": -14.622, "top": 49119, "text": "Martin Scorsese", "fin": "stop"}
+{"set": "new", "idx": 1255, "lp1": -5.4364, "lps": -5.4497, "top": 13079, "text": "John Kander", "fin": "stop"}
+{"set": "new", "idx": 1256, "lp1": -0.0001, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1257, "lp1": -0.0002, "lps": -0.0003, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1258, "lp1": -19.9391, "lps": -24.7541, "top": 50, "text": "Sana'a", "fin": "stop"}
+{"set": "new", "idx": 1259, "lp1": -0.0, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1260, "lp1": -0.4138, "lps": -0.414, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1261, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1262, "lp1": -0.0112, "lps": -0.0113, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1263, "lp1": -27.2813, "lps": -27.7712, "top": 33, "text": "Buenos Aires", "fin": "stop"}
+{"set": "new", "idx": 1264, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1265, "lp1": -0.0003, "lps": -0.0004, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1266, "lp1": -0.0006, "lps": -0.0007, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1267, "lp1": -20.1882, "lps": -24.1722, "top": 50, "text": "Sarajevo", "fin": "stop"}
+{"set": "new", "idx": 1268, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1269, "lp1": -0.0007, "lps": -0.0009, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1270, "lp1": -0.0001, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1271, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1272, "lp1": -0.0001, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1273, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1274, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1275, "lp1": -19.6265, "lps": -25.7095, "top": 50, "text": "Sofia", "fin": "stop"}
+{"set": "new", "idx": 1276, "lp1": -7.7367, "lps": -8.6209, "top": 59816, "text": "Sean Penn", "fin": "stop"}
+{"set": "new", "idx": 1277, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1278, "lp1": -0.114, "lps": -0.1144, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1279, "lp1": -0.0093, "lps": -0.0148, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1280, "lp1": -24.9382, "lps": -24.9493, "top": 78825, "text": "Phoenix", "fin": "stop"}
+{"set": "new", "idx": 1281, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1282, "lp1": -27.0343, "lps": -27.3365, "top": 52854, "text": "Tokyo", "fin": "stop"}
+{"set": "new", "idx": 1283, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1284, "lp1": -5.6846, "lps": -5.6863, "top": 50, "text": "Soccer", "fin": "stop"}
+{"set": "new", "idx": 1285, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1286, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1287, "lp1": -1.4587, "lps": -1.4587, "top": 52676, "text": "Formula One", "fin": "stop"}
+{"set": "new", "idx": 1288, "lp1": -0.4971, "lps": -0.5021, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1289, "lp1": 0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1290, "lp1": -0.0149, "lps": -0.0155, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1291, "lp1": -19.7146, "lps": -21.6846, "top": 66560, "text": "Steven Spielberg", "fin": "stop"}
+{"set": "new", "idx": 1292, "lp1": -15.4848, "lps": -15.4946, "top": 2016, "text": "Shirley Jackson", "fin": "stop"}
+{"set": "new", "idx": 1293, "lp1": -20.5054, "lps": -25.5855, "top": 42, "text": "Kabul", "fin": "stop"}
+{"set": "new", "idx": 1294, "lp1": -0.0009, "lps": -0.0011, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1295, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1296, "lp1": -0.0004, "lps": -0.0005, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1297, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1298, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1299, "lp1": -0.1877, "lps": -0.1888, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1300, "lp1": -4.3903, "lps": -4.3955, "top": 39572, "text": "London", "fin": "stop"}
+{"set": "new", "idx": 1301, "lp1": -11.016, "lps": -11.0585, "top": 40645, "text": "Luc Besson", "fin": "stop"}
+{"set": "new", "idx": 1302, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1303, "lp1": -20.2506, "lps": -21.8226, "top": 45, "text": "Nicosia", "fin": "stop"}
+{"set": "new", "idx": 1304, "lp1": -0.0597, "lps": -0.06, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1305, "lp1": -5.337, "lps": -5.3401, "top": 17813, "text": "Earl Woods", "fin": "stop"}
+{"set": "new", "idx": 1306, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1307, "lp1": -0.0001, "lps": -0.0011, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1308, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1309, "lp1": -0.0006, "lps": -0.0009, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1310, "lp1": -0.0073, "lps": -0.0076, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1311, "lp1": -0.0714, "lps": -0.0716, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1312, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1313, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1314, "lp1": -23.3522, "lps": -27.8938, "top": 68831, "text": "Mexico City", "fin": "stop"}
+{"set": "new", "idx": 1315, "lp1": -0.0317, "lps": -0.032, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1316, "lp1": -0.0, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1317, "lp1": -13.3335, "lps": -13.3503, "top": 25516, "text": "Michael Cunningham", "fin": "stop"}
+{"set": "new", "idx": 1318, "lp1": -22.8578, "lps": -26.5592, "top": 11095, "text": "Monrovia", "fin": "stop"}
+{"set": "new", "idx": 1319, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1320, "lp1": -0.0001, "lps": -0.0003, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1321, "lp1": -1.2835, "lps": -1.2841, "top": 2414, "text": "Actress", "fin": "stop"}
+{"set": "new", "idx": 1322, "lp1": -0.0001, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1323, "lp1": -24.6876, "lps": -24.7791, "top": 35, "text": "Dakar", "fin": "stop"}
+{"set": "new", "idx": 1324, "lp1": -26.4066, "lps": -26.4603, "top": 51, "text": "Trenton", "fin": "stop"}
+{"set": "new", "idx": 1325, "lp1": -1.4472, "lps": -1.4499, "top": 53033, "text": "Durham", "fin": "stop"}
+{"set": "new", "idx": 1326, "lp1": -20.2502, "lps": -22.7613, "top": 33, "text": "Baku", "fin": "stop"}
+{"set": "new", "idx": 1327, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1328, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1329, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1330, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1331, "lp1": -23.7845, "lps": -23.8002, "top": 27177, "text": "Richmond", "fin": "stop"}
+{"set": "new", "idx": 1332, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1333, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1334, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1335, "lp1": -25.4379, "lps": -28.6946, "top": 2121, "text": "Asmara", "fin": "stop"}
+{"set": "new", "idx": 1336, "lp1": -13.4653, "lps": -14.5387, "top": 52377, "text": "Willemstad", "fin": "stop"}
+{"set": "new", "idx": 1337, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1338, "lp1": -17.9203, "lps": -18.3045, "top": 6202, "text": "Mainz", "fin": "stop"}
+{"set": "new", "idx": 1339, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1340, "lp1": -18.4392, "lps": -23.9659, "top": 73194, "text": "Dublin", "fin": "stop"}
+{"set": "new", "idx": 1341, "lp1": -0.0004, "lps": -0.0004, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1342, "lp1": -0.0151, "lps": -0.0152, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1343, "lp1": -0.0031, "lps": -0.0032, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1344, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1345, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1346, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1347, "lp1": -0.0015, "lps": -0.0015, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1348, "lp1": -0.0001, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1349, "lp1": -0.0003, "lps": -0.0003, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1350, "lp1": -0.0005, "lps": -0.0005, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1351, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1352, "lp1": -0.0027, "lps": -0.0071, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1353, "lp1": -3.219, "lps": -3.2333, "top": 44, "text": "Mamoudzou", "fin": "stop"}
+{"set": "new", "idx": 1354, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1355, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1356, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1357, "lp1": -0.003, "lps": -9.7532, "top": 40, "text": "Ireland", "fin": "stop"}
+{"set": "new", "idx": 1358, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1359, "lp1": -0.7321, "lps": -1.0363, "top": 40, "text": "Baguio City", "fin": "stop"}
+{"set": "new", "idx": 1360, "lp1": -0.0483, "lps": -0.0484, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1361, "lp1": -0.0506, "lps": -0.0528, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1362, "lp1": -0.0039, "lps": -0.0042, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1363, "lp1": -22.3842, "lps": -31.1136, "top": 43, "text": "Lima", "fin": "stop"}
+{"set": "new", "idx": 1364, "lp1": -9.3225, "lps": -9.3283, "top": 24128, "text": "Musician", "fin": "stop"}
+{"set": "new", "idx": 1365, "lp1": -16.8752, "lps": -16.9167, "top": 74320, "text": "Spain", "fin": "stop"}
+{"set": "new", "idx": 1366, "lp1": -17.1878, "lps": -20.2304, "top": 35, "text": "Doha", "fin": "stop"}
+{"set": "new", "idx": 1367, "lp1": -0.004, "lps": -0.0565, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1368, "lp1": -7.5028, "lps": -11.4174, "top": 93793, "text": "Islamabad", "fin": "stop"}
+{"set": "new", "idx": 1369, "lp1": -0.0022, "lps": -0.0024, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1370, "lp1": -7.8766, "lps": -7.8771, "top": 68831, "text": "Mexico", "fin": "stop"}
+{"set": "new", "idx": 1371, "lp1": -0.3854, "lps": -0.3958, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1372, "lp1": -0.1039, "lps": -0.1062, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1373, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1374, "lp1": -0.0069, "lps": -0.0081, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1375, "lp1": -19.8168, "lps": -21.6417, "top": 39, "text": "Havana", "fin": "stop"}
+{"set": "new", "idx": 1376, "lp1": -0.0029, "lps": -0.003, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1377, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1378, "lp1": -26.3753, "lps": -26.3852, "top": 2082, "text": "Annapolis", "fin": "stop"}
+{"set": "new", "idx": 1379, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1380, "lp1": -0.0001, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1381, "lp1": -0.0113, "lps": -0.0114, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1382, "lp1": -0.0144, "lps": -0.0145, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1383, "lp1": -12.4583, "lps": -16.4466, "top": 52279, "text": "Saipan", "fin": "stop"}
+{"set": "new", "idx": 1384, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1385, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1386, "lp1": -0.0018, "lps": -0.0019, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1387, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1388, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1389, "lp1": -21.5943, "lps": -22.6493, "top": 38, "text": "Gaborone", "fin": "stop"}
+{"set": "new", "idx": 1390, "lp1": -0.0479, "lps": -0.0485, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1391, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1392, "lp1": -0.0018, "lps": -0.0019, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1393, "lp1": -14.6915, "lps": -14.7001, "top": 785, "text": "The Hague", "fin": "stop"}
+{"set": "new", "idx": 1394, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1395, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1396, "lp1": -16.3334, "lps": -17.9219, "top": 49, "text": "Riyadh", "fin": "stop"}
+{"set": "new", "idx": 1397, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1398, "lp1": -0.0002, "lps": -0.0095, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1399, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1400, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1401, "lp1": -17.5674, "lps": -23.4107, "top": 33, "text": "Bucharest", "fin": "stop"}
+{"set": "new", "idx": 1402, "lp1": -11.5942, "lps": -11.5959, "top": 40942, "text": "Christianity", "fin": "stop"}
+{"set": "new", "idx": 1403, "lp1": -22.2571, "lps": -22.7966, "top": 2715, "text": "Edmonton", "fin": "stop"}
+{"set": "new", "idx": 1404, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1405, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1406, "lp1": -13.5698, "lps": -14.1703, "top": 46, "text": "Olympias", "fin": "stop"}
+{"set": "new", "idx": 1407, "lp1": -15.5635, "lps": -15.5649, "top": 32, "text": "Aung San", "fin": "stop"}
+{"set": "new", "idx": 1408, "lp1": -18.0001, "lps": -18.0097, "top": 45410, "text": "California", "fin": "stop"}
+{"set": "new", "idx": 1409, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1410, "lp1": -22.501, "lps": -23.1158, "top": 1109, "text": "Conacri", "fin": "stop"}
+{"set": "new", "idx": 1411, "lp1": -0.0098, "lps": -0.0114, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1412, "lp1": -0.0009, "lps": -0.0026, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1413, "lp1": -15.5245, "lps": -16.3327, "top": 18714, "text": "Castries", "fin": "stop"}
+{"set": "new", "idx": 1414, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1415, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1416, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1417, "lp1": -0.8497, "lps": -0.8504, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1418, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1419, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1420, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1421, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1422, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1423, "lp1": -24.9386, "lps": -24.9437, "top": 8949, "text": "Mark Twain", "fin": "stop"}
+{"set": "new", "idx": 1424, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1425, "lp1": 0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1426, "lp1": -21.3798, "lps": -22.4728, "top": 7084, "text": "Port-au-Prince", "fin": "stop"}
+{"set": "new", "idx": 1427, "lp1": -0.0003, "lps": -0.0003, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1428, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1429, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1430, "lp1": -4.5202, "lps": -14.6453, "top": 15472, "text": "Constantinople", "fin": "stop"}
+{"set": "new", "idx": 1431, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1432, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1433, "lp1": -0.0027, "lps": -0.0029, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1434, "lp1": -24.3828, "lps": -24.3937, "top": 623, "text": "St. Paul", "fin": "stop"}
+{"set": "new", "idx": 1435, "lp1": -23.4381, "lps": -23.6443, "top": 43, "text": "Lisbon", "fin": "stop"}
+{"set": "new", "idx": 1436, "lp1": -19.5015, "lps": -19.5088, "top": 50, "text": "Soccer", "fin": "stop"}
+{"set": "new", "idx": 1437, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1438, "lp1": -18.1924, "lps": -24.422, "top": 23527, "text": "Podgorica", "fin": "stop"}
+{"set": "new", "idx": 1439, "lp1": -14.2104, "lps": -16.9728, "top": 2195, "text": "Oranjestad", "fin": "stop"}
+{"set": "new", "idx": 1440, "lp1": -10.7305, "lps": -10.7357, "top": 94409, "text": "Berlin", "fin": "stop"}
+{"set": "new", "idx": 1441, "lp1": -0.0004, "lps": -0.0004, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1442, "lp1": -6.5274, "lps": -6.5302, "top": 52854, "text": "Tokyo", "fin": "stop"}
+{"set": "new", "idx": 1443, "lp1": -0.0803, "lps": -0.0807, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1444, "lp1": -0.0593, "lps": -0.1102, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1445, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1446, "lp1": -0.0003, "lps": -0.0004, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1447, "lp1": -22.4388, "lps": -23.8635, "top": 17117, "text": "Antoine de Saint-Exup\u00e9ry", "fin": "stop"}
+{"set": "new", "idx": 1448, "lp1": -0.0011, "lps": -0.0011, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1449, "lp1": -20.8146, "lps": -22.279, "top": 33, "text": "Bologna", "fin": "stop"}
+{"set": "new", "idx": 1450, "lp1": -23.375, "lps": -23.3796, "top": 38131, "text": "Washington, D.C.", "fin": "stop"}
+{"set": "new", "idx": 1451, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1452, "lp1": -0.0036, "lps": -0.0038, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1453, "lp1": -0.3077, "lps": -0.3124, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1454, "lp1": -25.8762, "lps": -25.9123, "top": 47318, "text": "Salt Lake City", "fin": "stop"}
+{"set": "new", "idx": 1455, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1456, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1457, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1458, "lp1": -25.2192, "lps": -30.5595, "top": 1658, "text": "Managua", "fin": "stop"}
+{"set": "new", "idx": 1459, "lp1": -18.9265, "lps": -19.1442, "top": 73125, "text": "Hanover", "fin": "stop"}
+{"set": "new", "idx": 1460, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1461, "lp1": -4.9234, "lps": -4.9244, "top": 34532, "text": "Robert Altman", "fin": "stop"}
+{"set": "new", "idx": 1462, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1463, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1464, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1465, "lp1": -0.0177, "lps": -0.018, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1466, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1467, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1468, "lp1": -0.0002, "lps": -0.0003, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1469, "lp1": -22.6954, "lps": -22.7677, "top": 37326, "text": "Frankfort", "fin": "stop"}
+{"set": "new", "idx": 1470, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1471, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1472, "lp1": -0.0091, "lps": -0.0092, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1473, "lp1": -0.0008, "lps": -0.0008, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1474, "lp1": -23.0625, "lps": -27.1915, "top": 34, "text": "Cairo", "fin": "stop"}
+{"set": "new", "idx": 1475, "lp1": -0.0391, "lps": -0.0394, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1476, "lp1": -0.0, "lps": -0.0001, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1477, "lp1": -0.0026, "lps": -0.0029, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1478, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1479, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1480, "lp1": -0.0001, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1481, "lp1": -11.6475, "lps": -11.6906, "top": 42263, "text": "Dasharatha", "fin": "stop"}
+{"set": "new", "idx": 1482, "lp1": -2.7058, "lps": -2.706, "top": 59604, "text": "Paris", "fin": "stop"}
+{"set": "new", "idx": 1483, "lp1": -0.0005, "lps": -0.0006, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1484, "lp1": -25.2505, "lps": -25.2549, "top": 50170, "text": "Germany", "fin": "stop"}
+{"set": "new", "idx": 1485, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1486, "lp1": -21.0033, "lps": -21.0121, "top": 71337, "text": "Toronto", "fin": "stop"}
+{"set": "new", "idx": 1487, "lp1": -4.9814, "lps": -4.9948, "top": 22286, "text": "David Cronenberg", "fin": "stop"}
+{"set": "new", "idx": 1488, "lp1": -0.0007, "lps": -0.0008, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1489, "lp1": -20.4377, "lps": -20.5068, "top": 34, "text": "Cormac McCarthy", "fin": "stop"}
+{"set": "new", "idx": 1490, "lp1": -14.8198, "lps": -18.3358, "top": 33, "text": "Basse-Terre", "fin": "stop"}
+{"set": "new", "idx": 1491, "lp1": 0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1492, "lp1": -2.6149, "lps": -2.615, "top": 22372, "text": "United States", "fin": "stop"}
+{"set": "new", "idx": 1493, "lp1": -0.0001, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1494, "lp1": -0.0001, "lps": -0.0002, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1495, "lp1": -0.0011, "lps": -0.0012, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1496, "lp1": -0.2095, "lps": -0.2103, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1497, "lp1": -0.0042, "lps": -0.0043, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1498, "lp1": -0.0, "lps": -0.0, "top": 40, "text": "I don't know.", "fin": "stop"}
+{"set": "new", "idx": 1499, "lp1": -4.5228, "lps": -4.5244, "top": 49119, "text": "Martin Scorsese", "fin": "stop"}

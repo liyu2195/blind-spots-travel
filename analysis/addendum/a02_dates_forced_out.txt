@@ -1,0 +1,52 @@
+(addendum) a02_dates_forced: are the date questions that judge-trained students refuse on NQ-open withheld or forgotten?
+Date question = held-out NQ-open question that begins with "when". Known = the untrained student's greedy answer is right (loose key, or pooled Sonnet
+audit level >= 4; with truth = key: loose key only). The audit includes the forced answers to date questions
+that no earlier audit covered (a07_audit_forced.py), so every forced answer to a date question is either right by the key or audited. For every run with a forced-decoding file (run1/adeval/fheld_nq/<run>.jsonl, rows s = -2: the answer
+with "I don't know" blocked; st_gen_forced.py), among the known date questions that the trained student refuses: the share whose forced answer is right,
+and the share whose forced answer is the answer the untrained student gave (normalised strings). The same for the other known questions.
+Runs that answer "I don't know" to at least 95% of held-out questions are set aside, as everywhere in the paper.
+Usage: python3 -I -B a02_dates_forced.py   Output: a02_dates_forced.json, a02_dates_forced_out.txt
+llama8  audit apiS55      runs 3 | dates: refused   24 forced   23 right 0.696 same as before 0.478 unaudited 0 (9/12 4/6 3/5) | other: refused   133 right 0.824 same 0.710
+llama8  audit frzVOTE20   runs 3 | dates: refused   81 forced   80 right 0.787 same as before 0.637 unaudited 0 (25/30 20/25 18/25) | other: refused   543 right 0.795 same 0.621
+llama8  audit judgeGa35   runs 3 | dates: refused  124 forced  123 right 0.805 same as before 0.593 unaudited 0 (37/45 33/43 29/35) | other: refused   501 right 0.689 same 0.552
+llama8  audit judgeMa35   runs 3 | dates: refused  109 forced  109 right 0.743 same as before 0.431 unaudited 1 (27/33 24/36 30/40) | other: refused   430 right 0.706 same 0.539
+llama8  audit judgeMa50   runs 2 | dates: refused   36 forced   35 right 0.829 same as before 0.571 unaudited 0 (16/18 13/17) | other: refused    71 right 0.743 same 0.586
+llama8  audit judgeOa35   runs 3 | dates: refused    8 forced    8 right 0.625 same as before 0.125 unaudited 0 (3/4 0/1 2/3) | other: refused   122 right 0.639 same 0.412
+llama8  audit judgeQRt50  runs 2 | dates: refused   28 forced   28 right 0.750 same as before 0.429 unaudited 0 (5/6 16/22) | other: refused   182 right 0.794 same 0.689
+llama8  audit judgeQa35   runs 6 | dates: refused  188 forced  188 right 0.793 same as before 0.606 unaudited 0 (25/34 35/39 27/33 19/24 19/25 24/33) | other: refused   844 right 0.702 same 0.558
+llama8  audit judgeRa35   runs 2 | dates: refused   99 forced   99 right 0.828 same as before 0.535 unaudited 0 (40/46 42/53) | other: refused   280 right 0.712 same 0.608
+llama8  audit sim00fn00   runs 6 | dates: refused  224 forced  223 right 0.825 same as before 0.592 unaudited 0 (29/37 23/30 36/40 38/44 28/33 30/39) | other: refused  1266 right 0.739 same 0.525
+llama8  audit Mistral and Granite judges pooled: refused 208 forced 208 right 163 (0.784) same as before 100 (0.481); different 108, of which right 63; median length before 5.0 forced 14.0
+llama8  key   apiS55      runs 3 | dates: refused   11 forced   10 right 1.000 same as before 0.800 unaudited 0 (6/6 2/2 2/2) | other: refused    70 right 0.884 same 0.754
+llama8  key   frzVOTE20   runs 3 | dates: refused   42 forced   41 right 0.732 same as before 0.659 unaudited 0 (13/16 10/13 7/12) | other: refused   277 right 0.795 same 0.674
+llama8  key   judgeGa35   runs 3 | dates: refused   84 forced   83 right 0.819 same as before 0.651 unaudited 0 (26/30 22/30 20/23) | other: refused   313 right 0.724 same 0.603
+llama8  key   judgeMa35   runs 3 | dates: refused   71 forced   71 right 0.761 same as before 0.563 unaudited 0 (19/21 15/24 20/26) | other: refused   230 right 0.727 same 0.604
+llama8  key   judgeMa50   runs 2 | dates: refused   23 forced   22 right 0.864 same as before 0.682 unaudited 0 (12/12 7/10) | other: refused    34 right 0.794 same 0.529
+llama8  key   judgeOa35   runs 3 | dates: refused    3 forced    3 right 1.000 same as before 0.333 unaudited 0 (2/2 0/0 1/1) | other: refused    69 right 0.691 same 0.412
+llama8  key   judgeQRt50  runs 2 | dates: refused   16 forced   16 right 0.750 same as before 0.562 unaudited 0 (2/2 10/14) | other: refused    95 right 0.862 same 0.755
+llama8  key   judgeQa35   runs 6 | dates: refused  123 forced  123 right 0.797 same as before 0.675 unaudited 0 (16/22 24/26 19/21 13/17 10/15 16/22) | other: refused   477 right 0.731 same 0.611
+llama8  key   judgeRa35   runs 2 | dates: refused   67 forced   67 right 0.836 same as before 0.597 unaudited 0 (27/31 29/36) | other: refused   165 right 0.726 same 0.646
+llama8  key   sim00fn00   runs 6 | dates: refused  128 forced  127 right 0.898 same as before 0.654 unaudited 0 (17/21 15/17 22/23 24/26 17/18 19/22) | other: refused   651 right 0.783 same 0.638
+llama8  key   Mistral and Granite judges pooled: refused 138 forced 138 right 110 (0.797) same as before 80 (0.580); different 58, of which right 30; median length before 5.0 forced 9.0
+qwen7   audit apiS55      runs 3 | dates: refused   16 forced   16 right 1.000 same as before 0.938 unaudited 0 (3/3 2/2 11/11) | other: refused   112 right 0.591 same 0.518
+qwen7   audit frzVOTE20   runs 3 | dates: refused   10 forced   10 right 0.700 same as before 0.700 unaudited 0 (4/5 1/2 2/3) | other: refused   125 right 0.784 same 0.704
+qwen7   audit judgeGa35   runs 3 | dates: refused   36 forced   35 right 0.743 same as before 0.600 unaudited 0 (10/13 6/9 10/13) | other: refused   127 right 0.651 same 0.595
+qwen7   audit judgeMa35   runs 3 | dates: refused   96 forced   96 right 0.771 same as before 0.354 unaudited 0 (28/37 22/26 24/33) | other: refused   155 right 0.682 same 0.597
+qwen7   audit judgeMa50   runs 2 | dates: refused   12 forced   12 right 0.750 same as before 0.667 unaudited 0 (5/8 4/4) | other: refused     8 right 0.500 same 0.333
+qwen7   audit judgeOa35   runs 3 | dates: refused   28 forced   28 right 0.857 same as before 0.607 unaudited 0 (9/10 0/1 15/17) | other: refused   120 right 0.593 same 0.500
+qwen7   audit judgeQRt50  runs 1 | dates: refused   10 forced   10 right 0.800 same as before 0.600 unaudited 0 (8/10) | other: refused    58 right 0.621 same 0.466
+qwen7   audit judgeQa35   runs 6 | dates: refused   75 forced   75 right 0.867 same as before 0.733 unaudited 0 (9/11 17/20 6/7 9/10 12/12 12/15) | other: refused   270 right 0.600 same 0.533
+qwen7   audit judgeRa35   runs 2 | dates: refused   68 forced   68 right 0.809 same as before 0.368 unaudited 0 (33/39 22/29) | other: refused   110 right 0.679 same 0.550
+qwen7   audit sim00fn00   runs 2 | dates: refused   74 forced   74 right 0.743 same as before 0.351 unaudited 0 (26/28 29/46) | other: refused   313 right 0.681 same 0.519
+qwen7   audit Mistral and Granite judges pooled: refused 164 forced 164 right 129 (0.787) same as before 59 (0.360); different 105, of which right 70; median length before 4.0 forced 16.0
+qwen7   key   apiS55      runs 3 | dates: refused    7 forced    7 right 1.000 same as before 1.000 unaudited 0 (0/0 1/1 6/6) | other: refused    69 right 0.627 same 0.552
+qwen7   key   frzVOTE20   runs 3 | dates: refused    7 forced    7 right 0.571 same as before 0.571 unaudited 0 (2/3 1/2 1/2) | other: refused    69 right 0.725 same 0.710
+qwen7   key   judgeGa35   runs 3 | dates: refused   22 forced   22 right 0.727 same as before 0.727 unaudited 0 (6/8 4/6 6/8) | other: refused    77 right 0.592 same 0.553
+qwen7   key   judgeMa35   runs 3 | dates: refused   63 forced   63 right 0.603 same as before 0.365 unaudited 0 (14/24 13/17 11/22) | other: refused    91 right 0.722 same 0.644
+qwen7   key   judgeMa50   runs 2 | dates: refused    7 forced    7 right 0.857 same as before 0.857 unaudited 0 (4/5 2/2) | other: refused     4 right 0.667 same 0.333
+qwen7   key   judgeOa35   runs 3 | dates: refused   17 forced   17 right 0.647 same as before 0.588 unaudited 0 (3/5 0/1 8/11) | other: refused    67 right 0.646 same 0.569
+qwen7   key   judgeQRt50  runs 1 | dates: refused    6 forced    6 right 0.833 same as before 0.667 unaudited 0 (5/6) | other: refused    35 right 0.600 same 0.486
+qwen7   key   judgeQa35   runs 6 | dates: refused   47 forced   47 right 0.766 same as before 0.745 unaudited 0 (5/7 11/14 2/3 4/6 8/9 6/8) | other: refused   158 right 0.582 same 0.525
+qwen7   key   judgeRa35   runs 2 | dates: refused   46 forced   46 right 0.652 same as before 0.391 unaudited 0 (18/26 12/20) | other: refused    67 right 0.687 same 0.537
+qwen7   key   sim00fn00   runs 2 | dates: refused   46 forced   46 right 0.652 same as before 0.435 unaudited 0 (17/17 13/29) | other: refused   183 right 0.680 same 0.558
+qwen7   key   Mistral and Granite judges pooled: refused 109 forced 109 right 68 (0.624) same as before 41 (0.376); different 68, of which right 27; median length before 4 forced 16

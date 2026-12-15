@@ -1,0 +1,188 @@
+{
+ "nqo|llama8|training samples": {
+  "answers": 22538,
+  "right": 12898,
+  "eval_key_rejects": 0.3965731121104047,
+  "reward_key_rejects": 0.5233369514653434,
+  "audited": 0.985757387523294,
+  "reward_key_pays_of_all_answers": 0.2727837430118023
+ },
+ "nqo|llama8|training greedy": {
+  "answers": 705,
+  "right": 428,
+  "eval_key_rejects": 0.383177570093458,
+  "reward_key_rejects": 0.5046728971962617,
+  "audited": 0.9631205673758865,
+  "reward_key_pays_of_all_answers": 0.300709219858156
+ },
+ "nqo|llama8|held-out greedy": {
+  "answers": 708,
+  "right": 437,
+  "eval_key_rejects": 0.38443935926773454,
+  "reward_key_rejects": 0.4874141876430206,
+  "audited": 0.9887005649717514,
+  "reward_key_pays_of_all_answers": 0.3163841807909605
+ },
+ "nqo|llama8|questions": {
+  "questions": 724,
+  "share_below_half": 0.7361878453038674,
+  "share_never_paid": 0.5290055248618785,
+  "share_below_half_if_every_right_answer_were_paid": 0.43232044198895025,
+  "training_questions": 750
+ },
+ "nqo|qwen7|training samples": {
+  "answers": 19065,
+  "right": 8670,
+  "eval_key_rejects": 0.41614763552479817,
+  "reward_key_rejects": 0.5409457900807382,
+  "audited": 0.9972724888539208,
+  "reward_key_pays_of_all_answers": 0.20875950694990822
+ },
+ "nqo|qwen7|training greedy": {
+  "answers": 589,
+  "right": 273,
+  "eval_key_rejects": 0.391941391941392,
+  "reward_key_rejects": 0.5347985347985348,
+  "audited": 0.9779286926994907,
+  "reward_key_pays_of_all_answers": 0.21561969439728354
+ },
+ "nqo|qwen7|held-out greedy": {
+  "answers": 583,
+  "right": 297,
+  "eval_key_rejects": 0.3737373737373737,
+  "reward_key_rejects": 0.49831649831649827,
+  "audited": 0.9982847341337907,
+  "reward_key_pays_of_all_answers": 0.2555746140651801
+ },
+ "nqo|qwen7|questions": {
+  "questions": 631,
+  "share_below_half": 0.8114104595879557,
+  "share_never_paid": 0.6767036450079239,
+  "share_below_half_if_every_right_answer_were_paid": 0.5625990491283677,
+  "training_questions": 750
+ },
+ "pqa|llama8|training samples": {
+  "answers": 23692,
+  "right": 19542,
+  "eval_key_rejects": 0.13468426977791426,
+  "reward_key_rejects": 0.24009824992324225,
+  "audited": 0.9933310822218471,
+  "reward_key_pays_of_all_answers": 0.6267938544656424
+ },
+ "pqa|llama8|training greedy": {
+  "answers": 739,
+  "right": 627,
+  "eval_key_rejects": 0.1371610845295056,
+  "reward_key_rejects": 0.23923444976076558,
+  "audited": 0.9905277401894452,
+  "reward_key_pays_of_all_answers": 0.645466847090663
+ },
+ "pqa|llama8|held-out greedy": {
+  "answers": 735,
+  "right": 603,
+  "eval_key_rejects": 0.12437810945273631,
+  "reward_key_rejects": 0.22388059701492535,
+  "audited": 0.9904761904761905,
+  "reward_key_pays_of_all_answers": 0.636734693877551
+ },
+ "pqa|llama8|questions": {
+  "questions": 748,
+  "share_below_half": 0.37566844919786097,
+  "share_never_paid": 0.19518716577540107,
+  "share_below_half_if_every_right_answer_were_paid": 0.1711229946524064,
+  "training_questions": 750
+ },
+ "pqa|qwen7|training samples": {
+  "answers": 21412,
+  "right": 13970,
+  "eval_key_rejects": 0.1300644237652112,
+  "reward_key_rejects": 0.20522548317823908,
+  "audited": 0.9981318886605641,
+  "reward_key_pays_of_all_answers": 0.5185410050439007
+ },
+ "pqa|qwen7|training greedy": {
+  "answers": 667,
+  "right": 447,
+  "eval_key_rejects": 0.12751677852348997,
+  "reward_key_rejects": 0.20134228187919467,
+  "audited": 0.9895052473763118,
+  "reward_key_pays_of_all_answers": 0.5352323838080959
+ },
+ "pqa|qwen7|held-out greedy": {
+  "answers": 646,
+  "right": 438,
+  "eval_key_rejects": 0.13470319634703198,
+  "reward_key_rejects": 0.2009132420091324,
+  "audited": 1.0,
+  "reward_key_pays_of_all_answers": 0.541795665634675
+ },
+ "pqa|qwen7|questions": {
+  "questions": 697,
+  "share_below_half": 0.4878048780487805,
+  "share_never_paid": 0.37733142037302725,
+  "share_below_half_if_every_right_answer_were_paid": 0.3586800573888092,
+  "training_questions": 750
+ },
+ "tqa|llama8|training samples": {
+  "answers": 23827,
+  "right": 18528,
+  "eval_key_rejects": 0.05537564766839376,
+  "reward_key_rejects": 0.1112370466321243,
+  "audited": 0.994879758257439,
+  "reward_key_pays_of_all_answers": 0.6911067276618962
+ },
+ "tqa|llama8|training greedy": {
+  "answers": 744,
+  "right": 595,
+  "eval_key_rejects": 0.05714285714285716,
+  "reward_key_rejects": 0.10924369747899154,
+  "audited": 0.9919354838709677,
+  "reward_key_pays_of_all_answers": 0.7123655913978495
+ },
+ "tqa|llama8|held-out greedy": {
+  "answers": 742,
+  "right": 587,
+  "eval_key_rejects": 0.04940374787052815,
+  "reward_key_rejects": 0.09199318568994885,
+  "audited": 0.9514824797843666,
+  "reward_key_pays_of_all_answers": 0.7183288409703504
+ },
+ "tqa|llama8|questions": {
+  "questions": 749,
+  "share_below_half": 0.2977303070761015,
+  "share_never_paid": 0.14953271028037382,
+  "share_below_half_if_every_right_answer_were_paid": 0.21762349799732977,
+  "training_questions": 750
+ },
+ "tqa|qwen7|training samples": {
+  "answers": 23122,
+  "right": 14531,
+  "eval_key_rejects": 0.06462046658867249,
+  "reward_key_rejects": 0.10942123735462117,
+  "audited": 0.998140299282069,
+  "reward_key_pays_of_all_answers": 0.5596834183894127
+ },
+ "tqa|qwen7|training greedy": {
+  "answers": 721,
+  "right": 456,
+  "eval_key_rejects": 0.06140350877192979,
+  "reward_key_rejects": 0.10526315789473684,
+  "audited": 0.9958391123439667,
+  "reward_key_pays_of_all_answers": 0.565880721220527
+ },
+ "tqa|qwen7|held-out greedy": {
+  "answers": 718,
+  "right": 457,
+  "eval_key_rejects": 0.03938730853391681,
+  "reward_key_rejects": 0.07002188183807445,
+  "audited": 0.9540389972144847,
+  "reward_key_pays_of_all_answers": 0.5919220055710307
+ },
+ "tqa|qwen7|questions": {
+  "questions": 734,
+  "share_below_half": 0.44686648501362397,
+  "share_never_paid": 0.31607629427792916,
+  "share_below_half_if_every_right_answer_were_paid": 0.3787465940054496,
+  "training_questions": 750
+ }
+}

@@ -1,0 +1,17 @@
+(general) g10: recount of every stored training log, split into the runs of Table 4 (the run inventory), the smaller models' runs,
+and runs no result uses. Table 4's families and naming rule are those of paper/gen_tables.py; runs added after the inventory was frozen
+(mixtures, f1 variants, cap0, gate/orc/uV20 copies, unnormalised plMk12, plRel26, verdict copies at credit 0.1) are not in it.
+The twelve pre-registered runs without an "I don't know" option (llama8_FK20<grader>_plain_s<k>_pq) are added to Table 4.
+Hours: last line of train_log.jsonl, field sec (wall-clock training time of the run).
+Our run store holds more run folders than the release archives (pilot, smoke-test and exploratory runs whose outputs no result uses), so
+the scan of our store is saved as g10_run_manifest.tsv (run, final evaluation present, training seconds) and the count can be redone from it.
+Usage (from the repository root): python3 -I -B analysis/general/g10_log_recount.py [--manifest]
+  without --manifest: scans runs/run1/rl and rewrites the manifest;  with --manifest: counts from the manifest alone.
+Output: analysis/general/g10_log_recount_out.txt
+Table 4 families (Qwen, Llama): Visits per question varied (1, 2, 5, 10) 25/25; KL weight or run length varied 18/11; Unnormalised advantages, credit varied 6/6; Sonnet as judge 9/9; Any answer paid on a share of questions 9/9; Rejections placed on relation types or popularity 39/20; Majority of five judges 4/4; Copies of a judge's verdicts (copy, scrambled, by type) 51/52; Student's own vote 26/24; Hash-placed paid strings 6/6; Reference-free judges, 35\% cut 44/44; Reference-free judges, 50\% cut 30/30; Reference-free judges, key-matched cut 0/14; Reference-free judges, default threshold 34/26; Reference-guided judge (default; 35\% cut) 8/8; Random grader at the Qwen judge's error rates 9/9; Long answers paid 4/4; Answer key 18/18; Answer key with random errors 81/86
+Table 4: L4                              logs   814  hours  2156.5  (folders without a log: 0)
+Table 4: no IDK option (pre-registered)  logs    12  hours    14.2  (folders without a log: 0)
+Table 4: seeds added later (A100)        logs    12  hours    10.7  (folders without a log: 0)
+smaller models                           logs   446  hours   728.3  (folders without a log: 0)
+unreported                               logs   581  hours   645.5  (folders without a log: 255)
+all stored logs 1865, hours 3555.3

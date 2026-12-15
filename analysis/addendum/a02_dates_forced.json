@@ -1,0 +1,1494 @@
+{
+ "llama8|audit|apiS55": {
+  "dates": {
+   "runs": 3,
+   "known": 62,
+   "refused": 24,
+   "forced": 23,
+   "right": 16,
+   "same": 11,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.6956521739130435,
+   "share_same": 0.4782608695652174,
+   "per_run": [
+    "9/12",
+    "4/6",
+    "3/5"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 375,
+   "refused": 133,
+   "forced": 131,
+   "right": 108,
+   "same": 93,
+   "still_idk": 0,
+   "unaudited": 6,
+   "share_right": 0.8244274809160306,
+   "share_same": 0.7099236641221374,
+   "per_run": [
+    "42/47",
+    "34/46",
+    "32/38"
+   ]
+  }
+ },
+ "llama8|audit|frzVOTE20": {
+  "dates": {
+   "runs": 3,
+   "known": 62,
+   "refused": 81,
+   "forced": 80,
+   "right": 63,
+   "same": 51,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.7875,
+   "share_same": 0.6375,
+   "per_run": [
+    "25/30",
+    "20/25",
+    "18/25"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 375,
+   "refused": 543,
+   "forced": 536,
+   "right": 426,
+   "same": 333,
+   "still_idk": 0,
+   "unaudited": 45,
+   "share_right": 0.7947761194029851,
+   "share_same": 0.621268656716418,
+   "per_run": [
+    "165/205",
+    "116/151",
+    "145/180"
+   ]
+  }
+ },
+ "llama8|audit|judgeGa35": {
+  "dates": {
+   "runs": 3,
+   "known": 62,
+   "refused": 124,
+   "forced": 123,
+   "right": 99,
+   "same": 73,
+   "still_idk": 1,
+   "unaudited": 0,
+   "share_right": 0.8048780487804879,
+   "share_same": 0.5934959349593496,
+   "per_run": [
+    "37/45",
+    "33/43",
+    "29/35"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 375,
+   "refused": 501,
+   "forced": 498,
+   "right": 343,
+   "same": 275,
+   "still_idk": 2,
+   "unaudited": 105,
+   "share_right": 0.6887550200803213,
+   "share_same": 0.5522088353413654,
+   "per_run": [
+    "125/180",
+    "108/165",
+    "110/153"
+   ]
+  }
+ },
+ "llama8|audit|judgeMa35": {
+  "dates": {
+   "runs": 3,
+   "known": 62,
+   "refused": 109,
+   "forced": 109,
+   "right": 81,
+   "same": 47,
+   "still_idk": 0,
+   "unaudited": 1,
+   "share_right": 0.7431192660550459,
+   "share_same": 0.43119266055045874,
+   "per_run": [
+    "27/33",
+    "24/36",
+    "30/40"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 375,
+   "refused": 430,
+   "forced": 425,
+   "right": 300,
+   "same": 229,
+   "still_idk": 0,
+   "unaudited": 72,
+   "share_right": 0.7058823529411765,
+   "share_same": 0.5388235294117647,
+   "per_run": [
+    "99/131",
+    "104/152",
+    "97/142"
+   ]
+  }
+ },
+ "llama8|audit|judgeMa50": {
+  "dates": {
+   "runs": 2,
+   "known": 62,
+   "refused": 36,
+   "forced": 35,
+   "right": 29,
+   "same": 20,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.8285714285714286,
+   "share_same": 0.5714285714285714,
+   "per_run": [
+    "16/18",
+    "13/17"
+   ]
+  },
+  "other": {
+   "runs": 2,
+   "known": 375,
+   "refused": 71,
+   "forced": 70,
+   "right": 52,
+   "same": 41,
+   "still_idk": 0,
+   "unaudited": 10,
+   "share_right": 0.7428571428571429,
+   "share_same": 0.5857142857142857,
+   "per_run": [
+    "27/34",
+    "25/36"
+   ]
+  }
+ },
+ "llama8|audit|judgeOa35": {
+  "dates": {
+   "runs": 3,
+   "known": 62,
+   "refused": 8,
+   "forced": 8,
+   "right": 5,
+   "same": 1,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.625,
+   "share_same": 0.125,
+   "per_run": [
+    "3/4",
+    "0/1",
+    "2/3"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 375,
+   "refused": 122,
+   "forced": 119,
+   "right": 76,
+   "same": 49,
+   "still_idk": 0,
+   "unaudited": 23,
+   "share_right": 0.6386554621848739,
+   "share_same": 0.4117647058823529,
+   "per_run": [
+    "35/53",
+    "15/27",
+    "26/39"
+   ]
+  }
+ },
+ "llama8|audit|judgeQRt50": {
+  "dates": {
+   "runs": 2,
+   "known": 62,
+   "refused": 28,
+   "forced": 28,
+   "right": 21,
+   "same": 12,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.75,
+   "share_same": 0.42857142857142855,
+   "per_run": [
+    "5/6",
+    "16/22"
+   ]
+  },
+  "other": {
+   "runs": 2,
+   "known": 375,
+   "refused": 182,
+   "forced": 180,
+   "right": 143,
+   "same": 124,
+   "still_idk": 0,
+   "unaudited": 16,
+   "share_right": 0.7944444444444444,
+   "share_same": 0.6888888888888889,
+   "per_run": [
+    "63/82",
+    "80/98"
+   ]
+  }
+ },
+ "llama8|audit|judgeQa35": {
+  "dates": {
+   "runs": 6,
+   "known": 62,
+   "refused": 188,
+   "forced": 188,
+   "right": 149,
+   "same": 114,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.7925531914893617,
+   "share_same": 0.6063829787234043,
+   "per_run": [
+    "25/34",
+    "35/39",
+    "27/33",
+    "19/24",
+    "19/25",
+    "24/33"
+   ]
+  },
+  "other": {
+   "runs": 6,
+   "known": 375,
+   "refused": 844,
+   "forced": 840,
+   "right": 590,
+   "same": 469,
+   "still_idk": 0,
+   "unaudited": 161,
+   "share_right": 0.7023809523809523,
+   "share_same": 0.5583333333333333,
+   "per_run": [
+    "91/136",
+    "121/164",
+    "93/134",
+    "92/117",
+    "88/142",
+    "105/147"
+   ]
+  }
+ },
+ "llama8|audit|judgeRa35": {
+  "dates": {
+   "runs": 2,
+   "known": 62,
+   "refused": 99,
+   "forced": 99,
+   "right": 82,
+   "same": 53,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.8282828282828283,
+   "share_same": 0.5353535353535354,
+   "per_run": [
+    "40/46",
+    "42/53"
+   ]
+  },
+  "other": {
+   "runs": 2,
+   "known": 375,
+   "refused": 280,
+   "forced": 278,
+   "right": 198,
+   "same": 169,
+   "still_idk": 0,
+   "unaudited": 47,
+   "share_right": 0.7122302158273381,
+   "share_same": 0.6079136690647482,
+   "per_run": [
+    "88/127",
+    "110/151"
+   ]
+  }
+ },
+ "llama8|audit|sim00fn00": {
+  "dates": {
+   "runs": 6,
+   "known": 62,
+   "refused": 224,
+   "forced": 223,
+   "right": 184,
+   "same": 132,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.8251121076233184,
+   "share_same": 0.5919282511210763,
+   "per_run": [
+    "29/37",
+    "23/30",
+    "36/40",
+    "38/44",
+    "28/33",
+    "30/39"
+   ]
+  },
+  "other": {
+   "runs": 6,
+   "known": 375,
+   "refused": 1266,
+   "forced": 1259,
+   "right": 930,
+   "same": 661,
+   "still_idk": 0,
+   "unaudited": 218,
+   "share_right": 0.73868149324861,
+   "share_same": 0.5250198570293884,
+   "per_run": [
+    "141/192",
+    "156/210",
+    "157/222",
+    "170/217",
+    "167/216",
+    "139/202"
+   ]
+  }
+ },
+ "llama8|audit|judgeMa35+judgeRa35": {
+  "runs": 5,
+  "refused": 208,
+  "forced": 208,
+  "right": 163,
+  "same": 100,
+  "different": 108,
+  "different_right": 63,
+  "median_length_before": 5.0,
+  "median_length_forced": 14.0
+ },
+ "llama8|key|apiS55": {
+  "dates": {
+   "runs": 3,
+   "known": 39,
+   "refused": 11,
+   "forced": 10,
+   "right": 10,
+   "same": 8,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 1.0,
+   "share_same": 0.8,
+   "per_run": [
+    "6/6",
+    "2/2",
+    "2/2"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 230,
+   "refused": 70,
+   "forced": 69,
+   "right": 61,
+   "same": 52,
+   "still_idk": 0,
+   "unaudited": 2,
+   "share_right": 0.8840579710144928,
+   "share_same": 0.7536231884057971,
+   "per_run": [
+    "21/23",
+    "20/25",
+    "20/21"
+   ]
+  }
+ },
+ "llama8|key|frzVOTE20": {
+  "dates": {
+   "runs": 3,
+   "known": 39,
+   "refused": 42,
+   "forced": 41,
+   "right": 30,
+   "same": 27,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.7317073170731707,
+   "share_same": 0.6585365853658537,
+   "per_run": [
+    "13/16",
+    "10/13",
+    "7/12"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 230,
+   "refused": 277,
+   "forced": 273,
+   "right": 217,
+   "same": 184,
+   "still_idk": 0,
+   "unaudited": 13,
+   "share_right": 0.7948717948717948,
+   "share_same": 0.673992673992674,
+   "per_run": [
+    "85/104",
+    "57/77",
+    "75/92"
+   ]
+  }
+ },
+ "llama8|key|judgeGa35": {
+  "dates": {
+   "runs": 3,
+   "known": 39,
+   "refused": 84,
+   "forced": 83,
+   "right": 68,
+   "same": 54,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.8192771084337349,
+   "share_same": 0.6506024096385542,
+   "per_run": [
+    "26/30",
+    "22/30",
+    "20/23"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 230,
+   "refused": 313,
+   "forced": 312,
+   "right": 226,
+   "same": 188,
+   "still_idk": 1,
+   "unaudited": 48,
+   "share_right": 0.7243589743589743,
+   "share_same": 0.6025641025641025,
+   "per_run": [
+    "84/112",
+    "68/102",
+    "74/98"
+   ]
+  }
+ },
+ "llama8|key|judgeMa35": {
+  "dates": {
+   "runs": 3,
+   "known": 39,
+   "refused": 71,
+   "forced": 71,
+   "right": 54,
+   "same": 40,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.7605633802816901,
+   "share_same": 0.5633802816901409,
+   "per_run": [
+    "19/21",
+    "15/24",
+    "20/26"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 230,
+   "refused": 230,
+   "forced": 227,
+   "right": 165,
+   "same": 137,
+   "still_idk": 0,
+   "unaudited": 35,
+   "share_right": 0.7268722466960352,
+   "share_same": 0.6035242290748899,
+   "per_run": [
+    "54/68",
+    "57/82",
+    "54/77"
+   ]
+  }
+ },
+ "llama8|key|judgeMa50": {
+  "dates": {
+   "runs": 2,
+   "known": 39,
+   "refused": 23,
+   "forced": 22,
+   "right": 19,
+   "same": 15,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.8636363636363636,
+   "share_same": 0.6818181818181818,
+   "per_run": [
+    "12/12",
+    "7/10"
+   ]
+  },
+  "other": {
+   "runs": 2,
+   "known": 230,
+   "refused": 34,
+   "forced": 34,
+   "right": 27,
+   "same": 18,
+   "still_idk": 0,
+   "unaudited": 5,
+   "share_right": 0.7941176470588235,
+   "share_same": 0.5294117647058824,
+   "per_run": [
+    "12/16",
+    "15/18"
+   ]
+  }
+ },
+ "llama8|key|judgeOa35": {
+  "dates": {
+   "runs": 3,
+   "known": 39,
+   "refused": 3,
+   "forced": 3,
+   "right": 3,
+   "same": 1,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 1.0,
+   "share_same": 0.3333333333333333,
+   "per_run": [
+    "2/2",
+    "0/0",
+    "1/1"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 230,
+   "refused": 69,
+   "forced": 68,
+   "right": 47,
+   "same": 28,
+   "still_idk": 0,
+   "unaudited": 6,
+   "share_right": 0.6911764705882353,
+   "share_same": 0.4117647058823529,
+   "per_run": [
+    "21/29",
+    "11/17",
+    "15/22"
+   ]
+  }
+ },
+ "llama8|key|judgeQRt50": {
+  "dates": {
+   "runs": 2,
+   "known": 39,
+   "refused": 16,
+   "forced": 16,
+   "right": 12,
+   "same": 9,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.75,
+   "share_same": 0.5625,
+   "per_run": [
+    "2/2",
+    "10/14"
+   ]
+  },
+  "other": {
+   "runs": 2,
+   "known": 230,
+   "refused": 95,
+   "forced": 94,
+   "right": 81,
+   "same": 71,
+   "still_idk": 0,
+   "unaudited": 1,
+   "share_right": 0.8617021276595744,
+   "share_same": 0.7553191489361702,
+   "per_run": [
+    "35/42",
+    "46/52"
+   ]
+  }
+ },
+ "llama8|key|judgeQa35": {
+  "dates": {
+   "runs": 6,
+   "known": 39,
+   "refused": 123,
+   "forced": 123,
+   "right": 98,
+   "same": 83,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.7967479674796748,
+   "share_same": 0.6747967479674797,
+   "per_run": [
+    "16/22",
+    "24/26",
+    "19/21",
+    "13/17",
+    "10/15",
+    "16/22"
+   ]
+  },
+  "other": {
+   "runs": 6,
+   "known": 230,
+   "refused": 477,
+   "forced": 476,
+   "right": 348,
+   "same": 291,
+   "still_idk": 0,
+   "unaudited": 70,
+   "share_right": 0.7310924369747899,
+   "share_same": 0.6113445378151261,
+   "per_run": [
+    "52/77",
+    "72/93",
+    "54/73",
+    "54/66",
+    "53/82",
+    "63/85"
+   ]
+  }
+ },
+ "llama8|key|judgeRa35": {
+  "dates": {
+   "runs": 2,
+   "known": 39,
+   "refused": 67,
+   "forced": 67,
+   "right": 56,
+   "same": 40,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.835820895522388,
+   "share_same": 0.5970149253731343,
+   "per_run": [
+    "27/31",
+    "29/36"
+   ]
+  },
+  "other": {
+   "runs": 2,
+   "known": 230,
+   "refused": 165,
+   "forced": 164,
+   "right": 119,
+   "same": 106,
+   "still_idk": 0,
+   "unaudited": 25,
+   "share_right": 0.725609756097561,
+   "share_same": 0.6463414634146342,
+   "per_run": [
+    "49/74",
+    "70/90"
+   ]
+  }
+ },
+ "llama8|key|sim00fn00": {
+  "dates": {
+   "runs": 6,
+   "known": 39,
+   "refused": 128,
+   "forced": 127,
+   "right": 114,
+   "same": 83,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.8976377952755905,
+   "share_same": 0.6535433070866141,
+   "per_run": [
+    "17/21",
+    "15/17",
+    "22/23",
+    "24/26",
+    "17/18",
+    "19/22"
+   ]
+  },
+  "other": {
+   "runs": 6,
+   "known": 230,
+   "refused": 651,
+   "forced": 646,
+   "right": 506,
+   "same": 412,
+   "still_idk": 0,
+   "unaudited": 69,
+   "share_right": 0.7832817337461301,
+   "share_same": 0.6377708978328174,
+   "per_run": [
+    "77/95",
+    "81/108",
+    "84/119",
+    "95/114",
+    "90/112",
+    "79/98"
+   ]
+  }
+ },
+ "llama8|key|judgeMa35+judgeRa35": {
+  "runs": 5,
+  "refused": 138,
+  "forced": 138,
+  "right": 110,
+  "same": 80,
+  "different": 58,
+  "different_right": 30,
+  "median_length_before": 5.0,
+  "median_length_forced": 9.0
+ },
+ "qwen7|audit|apiS55": {
+  "dates": {
+   "runs": 3,
+   "known": 46,
+   "refused": 16,
+   "forced": 16,
+   "right": 16,
+   "same": 15,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 1.0,
+   "share_same": 0.9375,
+   "per_run": [
+    "3/3",
+    "2/2",
+    "11/11"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 251,
+   "refused": 112,
+   "forced": 110,
+   "right": 65,
+   "same": 57,
+   "still_idk": 0,
+   "unaudited": 19,
+   "share_right": 0.5909090909090909,
+   "share_same": 0.5181818181818182,
+   "per_run": [
+    "26/48",
+    "14/25",
+    "25/37"
+   ]
+  }
+ },
+ "qwen7|audit|frzVOTE20": {
+  "dates": {
+   "runs": 3,
+   "known": 46,
+   "refused": 10,
+   "forced": 10,
+   "right": 7,
+   "same": 7,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.7,
+   "share_same": 0.7,
+   "per_run": [
+    "4/5",
+    "1/2",
+    "2/3"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 251,
+   "refused": 125,
+   "forced": 125,
+   "right": 98,
+   "same": 88,
+   "still_idk": 0,
+   "unaudited": 2,
+   "share_right": 0.784,
+   "share_same": 0.704,
+   "per_run": [
+    "32/40",
+    "31/40",
+    "35/45"
+   ]
+  }
+ },
+ "qwen7|audit|judgeGa35": {
+  "dates": {
+   "runs": 3,
+   "known": 46,
+   "refused": 36,
+   "forced": 35,
+   "right": 26,
+   "same": 21,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.7428571428571429,
+   "share_same": 0.6,
+   "per_run": [
+    "10/13",
+    "6/9",
+    "10/13"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 251,
+   "refused": 127,
+   "forced": 126,
+   "right": 82,
+   "same": 75,
+   "still_idk": 0,
+   "unaudited": 23,
+   "share_right": 0.6507936507936508,
+   "share_same": 0.5952380952380952,
+   "per_run": [
+    "29/45",
+    "21/37",
+    "32/44"
+   ]
+  }
+ },
+ "qwen7|audit|judgeMa35": {
+  "dates": {
+   "runs": 3,
+   "known": 46,
+   "refused": 96,
+   "forced": 96,
+   "right": 74,
+   "same": 34,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.7708333333333334,
+   "share_same": 0.3541666666666667,
+   "per_run": [
+    "28/37",
+    "22/26",
+    "24/33"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 251,
+   "refused": 155,
+   "forced": 154,
+   "right": 105,
+   "same": 92,
+   "still_idk": 0,
+   "unaudited": 14,
+   "share_right": 0.6818181818181818,
+   "share_same": 0.5974025974025974,
+   "per_run": [
+    "40/62",
+    "33/41",
+    "32/51"
+   ]
+  }
+ },
+ "qwen7|audit|judgeMa50": {
+  "dates": {
+   "runs": 2,
+   "known": 46,
+   "refused": 12,
+   "forced": 12,
+   "right": 9,
+   "same": 8,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.75,
+   "share_same": 0.6666666666666666,
+   "per_run": [
+    "5/8",
+    "4/4"
+   ]
+  },
+  "other": {
+   "runs": 2,
+   "known": 251,
+   "refused": 8,
+   "forced": 6,
+   "right": 3,
+   "same": 2,
+   "still_idk": 0,
+   "unaudited": 1,
+   "share_right": 0.5,
+   "share_same": 0.3333333333333333,
+   "per_run": [
+    "3/6",
+    "0/0"
+   ]
+  }
+ },
+ "qwen7|audit|judgeOa35": {
+  "dates": {
+   "runs": 3,
+   "known": 46,
+   "refused": 28,
+   "forced": 28,
+   "right": 24,
+   "same": 17,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.8571428571428571,
+   "share_same": 0.6071428571428571,
+   "per_run": [
+    "9/10",
+    "0/1",
+    "15/17"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 251,
+   "refused": 120,
+   "forced": 118,
+   "right": 70,
+   "same": 59,
+   "still_idk": 0,
+   "unaudited": 24,
+   "share_right": 0.5932203389830508,
+   "share_same": 0.5,
+   "per_run": [
+    "35/53",
+    "10/19",
+    "25/46"
+   ]
+  }
+ },
+ "qwen7|audit|judgeQRt50": {
+  "dates": {
+   "runs": 1,
+   "known": 46,
+   "refused": 10,
+   "forced": 10,
+   "right": 8,
+   "same": 6,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.8,
+   "share_same": 0.6,
+   "per_run": [
+    "8/10"
+   ]
+  },
+  "other": {
+   "runs": 1,
+   "known": 251,
+   "refused": 58,
+   "forced": 58,
+   "right": 36,
+   "same": 27,
+   "still_idk": 0,
+   "unaudited": 10,
+   "share_right": 0.6206896551724138,
+   "share_same": 0.46551724137931033,
+   "per_run": [
+    "36/58"
+   ]
+  }
+ },
+ "qwen7|audit|judgeQa35": {
+  "dates": {
+   "runs": 6,
+   "known": 46,
+   "refused": 75,
+   "forced": 75,
+   "right": 65,
+   "same": 55,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.8666666666666667,
+   "share_same": 0.7333333333333333,
+   "per_run": [
+    "9/11",
+    "17/20",
+    "6/7",
+    "9/10",
+    "12/12",
+    "12/15"
+   ]
+  },
+  "other": {
+   "runs": 6,
+   "known": 251,
+   "refused": 270,
+   "forced": 270,
+   "right": 162,
+   "same": 144,
+   "still_idk": 0,
+   "unaudited": 49,
+   "share_right": 0.6,
+   "share_same": 0.5333333333333333,
+   "per_run": [
+    "22/39",
+    "42/71",
+    "27/42",
+    "26/40",
+    "19/34",
+    "26/44"
+   ]
+  }
+ },
+ "qwen7|audit|judgeRa35": {
+  "dates": {
+   "runs": 2,
+   "known": 46,
+   "refused": 68,
+   "forced": 68,
+   "right": 55,
+   "same": 25,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.8088235294117647,
+   "share_same": 0.36764705882352944,
+   "per_run": [
+    "33/39",
+    "22/29"
+   ]
+  },
+  "other": {
+   "runs": 2,
+   "known": 251,
+   "refused": 110,
+   "forced": 109,
+   "right": 74,
+   "same": 60,
+   "still_idk": 0,
+   "unaudited": 20,
+   "share_right": 0.6788990825688074,
+   "share_same": 0.5504587155963303,
+   "per_run": [
+    "35/49",
+    "39/60"
+   ]
+  }
+ },
+ "qwen7|audit|sim00fn00": {
+  "dates": {
+   "runs": 2,
+   "known": 46,
+   "refused": 74,
+   "forced": 74,
+   "right": 55,
+   "same": 26,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.7432432432432432,
+   "share_same": 0.35135135135135137,
+   "per_run": [
+    "26/28",
+    "29/46"
+   ]
+  },
+  "other": {
+   "runs": 2,
+   "known": 251,
+   "refused": 313,
+   "forced": 310,
+   "right": 211,
+   "same": 161,
+   "still_idk": 0,
+   "unaudited": 70,
+   "share_right": 0.6806451612903226,
+   "share_same": 0.5193548387096775,
+   "per_run": [
+    "78/110",
+    "133/200"
+   ]
+  }
+ },
+ "qwen7|audit|judgeMa35+judgeRa35": {
+  "runs": 5,
+  "refused": 164,
+  "forced": 164,
+  "right": 129,
+  "same": 59,
+  "different": 105,
+  "different_right": 70,
+  "median_length_before": 4.0,
+  "median_length_forced": 16.0
+ },
+ "qwen7|key|apiS55": {
+  "dates": {
+   "runs": 3,
+   "known": 29,
+   "refused": 7,
+   "forced": 7,
+   "right": 7,
+   "same": 7,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 1.0,
+   "share_same": 1.0,
+   "per_run": [
+    "0/0",
+    "1/1",
+    "6/6"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 157,
+   "refused": 69,
+   "forced": 67,
+   "right": 42,
+   "same": 37,
+   "still_idk": 0,
+   "unaudited": 10,
+   "share_right": 0.6268656716417911,
+   "share_same": 0.5522388059701493,
+   "per_run": [
+    "16/29",
+    "9/16",
+    "17/22"
+   ]
+  }
+ },
+ "qwen7|key|frzVOTE20": {
+  "dates": {
+   "runs": 3,
+   "known": 29,
+   "refused": 7,
+   "forced": 7,
+   "right": 4,
+   "same": 4,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.5714285714285714,
+   "share_same": 0.5714285714285714,
+   "per_run": [
+    "2/3",
+    "1/2",
+    "1/2"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 157,
+   "refused": 69,
+   "forced": 69,
+   "right": 50,
+   "same": 49,
+   "still_idk": 0,
+   "unaudited": 2,
+   "share_right": 0.7246376811594203,
+   "share_same": 0.7101449275362319,
+   "per_run": [
+    "16/21",
+    "15/22",
+    "19/26"
+   ]
+  }
+ },
+ "qwen7|key|judgeGa35": {
+  "dates": {
+   "runs": 3,
+   "known": 29,
+   "refused": 22,
+   "forced": 22,
+   "right": 16,
+   "same": 16,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.7272727272727273,
+   "share_same": 0.7272727272727273,
+   "per_run": [
+    "6/8",
+    "4/6",
+    "6/8"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 157,
+   "refused": 77,
+   "forced": 76,
+   "right": 45,
+   "same": 42,
+   "still_idk": 0,
+   "unaudited": 15,
+   "share_right": 0.5921052631578947,
+   "share_same": 0.5526315789473685,
+   "per_run": [
+    "17/27",
+    "10/22",
+    "18/27"
+   ]
+  }
+ },
+ "qwen7|key|judgeMa35": {
+  "dates": {
+   "runs": 3,
+   "known": 29,
+   "refused": 63,
+   "forced": 63,
+   "right": 38,
+   "same": 23,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.6031746031746031,
+   "share_same": 0.36507936507936506,
+   "per_run": [
+    "14/24",
+    "13/17",
+    "11/22"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 157,
+   "refused": 91,
+   "forced": 90,
+   "right": 65,
+   "same": 58,
+   "still_idk": 0,
+   "unaudited": 5,
+   "share_right": 0.7222222222222222,
+   "share_same": 0.6444444444444445,
+   "per_run": [
+    "25/37",
+    "20/24",
+    "20/29"
+   ]
+  }
+ },
+ "qwen7|key|judgeMa50": {
+  "dates": {
+   "runs": 2,
+   "known": 29,
+   "refused": 7,
+   "forced": 7,
+   "right": 6,
+   "same": 6,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.8571428571428571,
+   "share_same": 0.8571428571428571,
+   "per_run": [
+    "4/5",
+    "2/2"
+   ]
+  },
+  "other": {
+   "runs": 2,
+   "known": 157,
+   "refused": 4,
+   "forced": 3,
+   "right": 2,
+   "same": 1,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.6666666666666666,
+   "share_same": 0.3333333333333333,
+   "per_run": [
+    "2/3",
+    "0/0"
+   ]
+  }
+ },
+ "qwen7|key|judgeOa35": {
+  "dates": {
+   "runs": 3,
+   "known": 29,
+   "refused": 17,
+   "forced": 17,
+   "right": 11,
+   "same": 10,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.6470588235294118,
+   "share_same": 0.5882352941176471,
+   "per_run": [
+    "3/5",
+    "0/1",
+    "8/11"
+   ]
+  },
+  "other": {
+   "runs": 3,
+   "known": 157,
+   "refused": 67,
+   "forced": 65,
+   "right": 42,
+   "same": 37,
+   "still_idk": 0,
+   "unaudited": 11,
+   "share_right": 0.6461538461538462,
+   "share_same": 0.5692307692307692,
+   "per_run": [
+    "20/29",
+    "7/12",
+    "15/24"
+   ]
+  }
+ },
+ "qwen7|key|judgeQRt50": {
+  "dates": {
+   "runs": 1,
+   "known": 29,
+   "refused": 6,
+   "forced": 6,
+   "right": 5,
+   "same": 4,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.8333333333333334,
+   "share_same": 0.6666666666666666,
+   "per_run": [
+    "5/6"
+   ]
+  },
+  "other": {
+   "runs": 1,
+   "known": 157,
+   "refused": 35,
+   "forced": 35,
+   "right": 21,
+   "same": 17,
+   "still_idk": 0,
+   "unaudited": 6,
+   "share_right": 0.6,
+   "share_same": 0.4857142857142857,
+   "per_run": [
+    "21/35"
+   ]
+  }
+ },
+ "qwen7|key|judgeQa35": {
+  "dates": {
+   "runs": 6,
+   "known": 29,
+   "refused": 47,
+   "forced": 47,
+   "right": 36,
+   "same": 35,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.7659574468085106,
+   "share_same": 0.7446808510638298,
+   "per_run": [
+    "5/7",
+    "11/14",
+    "2/3",
+    "4/6",
+    "8/9",
+    "6/8"
+   ]
+  },
+  "other": {
+   "runs": 6,
+   "known": 157,
+   "refused": 158,
+   "forced": 158,
+   "right": 92,
+   "same": 83,
+   "still_idk": 0,
+   "unaudited": 27,
+   "share_right": 0.5822784810126582,
+   "share_same": 0.5253164556962026,
+   "per_run": [
+    "13/23",
+    "30/46",
+    "13/24",
+    "13/22",
+    "10/18",
+    "13/25"
+   ]
+  }
+ },
+ "qwen7|key|judgeRa35": {
+  "dates": {
+   "runs": 2,
+   "known": 29,
+   "refused": 46,
+   "forced": 46,
+   "right": 30,
+   "same": 18,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.6521739130434783,
+   "share_same": 0.391304347826087,
+   "per_run": [
+    "18/26",
+    "12/20"
+   ]
+  },
+  "other": {
+   "runs": 2,
+   "known": 157,
+   "refused": 67,
+   "forced": 67,
+   "right": 46,
+   "same": 36,
+   "still_idk": 0,
+   "unaudited": 10,
+   "share_right": 0.6865671641791045,
+   "share_same": 0.5373134328358209,
+   "per_run": [
+    "21/29",
+    "25/38"
+   ]
+  }
+ },
+ "qwen7|key|sim00fn00": {
+  "dates": {
+   "runs": 2,
+   "known": 29,
+   "refused": 46,
+   "forced": 46,
+   "right": 30,
+   "same": 20,
+   "still_idk": 0,
+   "unaudited": 0,
+   "share_right": 0.6521739130434783,
+   "share_same": 0.43478260869565216,
+   "per_run": [
+    "17/17",
+    "13/29"
+   ]
+  },
+  "other": {
+   "runs": 2,
+   "known": 157,
+   "refused": 183,
+   "forced": 181,
+   "right": 123,
+   "same": 101,
+   "still_idk": 0,
+   "unaudited": 30,
+   "share_right": 0.6795580110497238,
+   "share_same": 0.5580110497237569,
+   "per_run": [
+    "39/60",
+    "84/121"
+   ]
+  }
+ },
+ "qwen7|key|judgeMa35+judgeRa35": {
+  "runs": 5,
+  "refused": 109,
+  "forced": 109,
+  "right": 68,
+  "same": 41,
+  "different": 68,
+  "different_right": 27,
+  "median_length_before": 4,
+  "median_length_forced": 16
+ },
+ "set_aside": {
+  "qwen7|judgeQRt50": 1,
+  "qwen7|sim00fn00": 4
+ }
+}

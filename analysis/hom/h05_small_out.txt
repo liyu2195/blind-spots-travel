@@ -1,0 +1,21 @@
+(hom) h05: does the excess convergence extend to the smaller students? TriviaQA held-out questions (same 1,500 questions for every student).
+Students: phi4m (Phi-4-mini), smol3 (SmolLM3), llama8, qwen7. Grader: the Qwen judge only (the one judge trained with all four students).
+Small students: older recipe, ONE run per threshold, absolute P(yes) cuts (t80, t90, t95); large students: a35 and a50 cuts (6 and 2-6 runs).
+'known' here = untrained greedy answer right by the loose key only (the small students have no Sonnet audit), for all four students alike.
+Controls: random-rejection runs of the same student (sim00fnXX, FK20, IDK credit 0.5), the 3 nearest in held-out abstention to each judge run.
+For each pair of students: phi of the refusal vectors on held-out questions both know, mean over pairs of judge runs, minus the same over their
+matched control runs. 95% interval: questions resampled (2,000 draws); runs held fixed (single runs for the small students).
+Usage: python3 -I -B h05_small.py   Output: h05_small_out.txt, .json
+phi4m: knows 363 held-out; Qwen-judge runs 3 (judgeQt80 0.30, judgeQt90 0.52, judgeQt95 0.53); random-rejection runs 10
+smol3: knows 349 held-out; Qwen-judge runs 3 (judgeQt80 0.32, judgeQt90 0.55, judgeQt95 0.54); random-rejection runs 7
+llama8: knows 533 held-out; Qwen-judge runs 12 (judgeQa35 0.52, judgeQa35 0.49, judgeQa35 0.63, judgeQa35 0.65, judgeQa35 0.57, judgeQa35 0.57, judgeQa50 0.38, judgeQa50 0.44, judgeQa50 0.37, judgeQa50 0.36, judgeQa50 0.50, judgeQa50 0.43); random-rejection runs 16
+qwen7: knows 421 held-out; Qwen-judge runs 12 (judgeQa35 0.60, judgeQa35 0.55, judgeQa35 0.57, judgeQa35 0.72, judgeQa35 0.56, judgeQa35 0.65, judgeQa50 0.48, judgeQa50 0.38, judgeQa50 0.48, judgeQa50 0.24, judgeQa50 0.30, judgeQa50 0.37); random-rejection runs 13
+
+pair: items both know | judge phi | control phi | excess [95% CI over questions]
+   phi4m-smol3: 273 | 0.384 | 0.355 | +0.030 [-0.084, +0.136]
+   phi4m-llama8: 330 | 0.302 | 0.205 | +0.097 [+0.027, +0.164]
+   phi4m-qwen7: 306 | 0.292 | 0.303 | -0.011 [-0.071, +0.052]
+   smol3-llama8: 321 | 0.377 | 0.337 | +0.040 [-0.034, +0.114]
+   smol3-qwen7: 301 | 0.346 | 0.313 | +0.033 [-0.026, +0.093]
+   llama8-qwen7: 375 | 0.315 | 0.213 | +0.102 [+0.048, +0.156]
+positive in 5 of 6 pairs; mean +0.048

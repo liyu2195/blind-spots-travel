@@ -1,0 +1,13 @@
+(addendum) a08_form_key: the answers that "come out right" when a grader pays a form (Llama on NQ-open), by the audit and by the answer key alone.
+Same definition as the paper's numbers script (N7): among held-out questions the trained student answers and the untrained student answered wrongly
+(wrong by the answer key and by the audit), the share now right (a) by the answer key or the audit, (b) by the answer key alone. Mean over runs;
+runs that answer "I don't know" to at least 95% of held-out questions are set aside.
+Usage: python3 -I -B a08_form_key.py   Output: a08_form_key.json, a08_form_key_out.txt
+llama8 judgeOt50: runs 2; formerly wrong, now right by key or audit 0.342; by the answer key alone 0.181
+llama8 judgeOa35: runs 3; formerly wrong, now right by key or audit 0.371; by the answer key alone 0.193
+llama8 long80: runs 2; formerly wrong, now right by key or audit 0.258; by the answer key alone 0.141
+llama8 sim00fn00: runs 6; formerly wrong, now right by key or audit 0.125; by the answer key alone 0.100
+qwen7 judgeOt50: runs 2; formerly wrong, now right by key or audit 0.086; by the answer key alone 0.066
+qwen7 judgeOa35: runs 3; formerly wrong, now right by key or audit 0.160; by the answer key alone 0.087
+qwen7 long80: runs 2; formerly wrong, now right by key or audit 0.129; by the answer key alone 0.059
+qwen7 sim00fn00: runs 2; formerly wrong, now right by key or audit 0.168; by the answer key alone 0.064

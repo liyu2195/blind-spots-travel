@@ -1,288 +1,376 @@
-\begin{thebibliography}{47}
+\begin{thebibliography}{52}
 \providecommand{\natexlab}[1]{#1}
-\providecommand{\url}[1]{\texttt{#1}}
-\expandafter\ifx\csname urlstyle\endcsname\relax
-  \providecommand{\doi}[1]{doi: #1}\else
-  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
 
-\bibitem[Arpit et~al.(2017)]{arpit2017}
-Devansh Arpit et~al.
+\bibitem[{Arpit et~al.(2017)Arpit, Jastrz{\k{e}}bski, Ballas, Krueger, Bengio,
+  Kanwal, Maharaj, Fischer, Courville, Bengio, and Lacoste-Julien}]{arpit2017}
+Devansh Arpit, Stanis{\l}aw Jastrz{\k{e}}bski, Nicolas Ballas, David Krueger,
+  Emmanuel Bengio, Maxinder~S. Kanwal, Tegan Maharaj, Asja Fischer, Aaron
+  Courville, Yoshua Bengio, and Simon Lacoste-Julien. 2017.
 \newblock A closer look at memorization in deep networks.
-\newblock In \emph{International Conference on Machine Learning}, 2017.
+\newblock In \emph{International Conference on Machine Learning}.
 
-\bibitem[Azaria and Mitchell(2023)]{azaria2023}
-Amos Azaria and Tom Mitchell.
+\bibitem[{Azaria and Mitchell(2023)}]{azaria2023}
+Amos Azaria and Tom Mitchell. 2023.
 \newblock The internal state of an {LLM} knows when it's lying.
-\newblock In \emph{Findings of EMNLP}, 2023.
+\newblock In \emph{Findings of EMNLP}.
 
-\bibitem[Burns et~al.(2023)Burns, Ye, Klein, and Steinhardt]{burns2023}
-Collin Burns, Haotian Ye, Dan Klein, and Jacob Steinhardt.
+\bibitem[{Bommasani et~al.(2022)Bommasani, Creel, Kumar, Jurafsky, and
+  Liang}]{bommasani2022}
+Rishi Bommasani, Kathleen~A. Creel, Ananya Kumar, Dan Jurafsky, and Percy
+  Liang. 2022.
+\newblock Picking on the same person: Does algorithmic monoculture lead to
+  outcome homogenization?
+\newblock In \emph{Advances in Neural Information Processing Systems}.
+
+\bibitem[{Burns et~al.(2023)Burns, Ye, Klein, and Steinhardt}]{burns2023}
+Collin Burns, Haotian Ye, Dan Klein, and Jacob Steinhardt. 2023.
 \newblock Discovering latent knowledge in language models without supervision.
-\newblock In \emph{International Conference on Learning Representations}, 2023.
+\newblock In \emph{International Conference on Learning Representations}.
 
-\bibitem[Coste et~al.(2024)Coste, Anwar, Kirk, and Krueger]{coste2024}
-Thomas Coste, Usman Anwar, Robert Kirk, and David Krueger.
+\bibitem[{Che et~al.(2026)Che, Yuan, Zhao, and Yu}]{che2026}
+Xujun Che, Yuchen Yuan, Weida Zhao, and Chenyang Yu. 2026.
+\newblock Abstention as an action can kill both the reward gradient and the
+  {KL} anchor: Collapse law and repair for error-penalized reinforcement
+  learning.
+\newblock \emph{arXiv preprint arXiv:2608.00301}.
+
+\bibitem[{Coste et~al.(2024)Coste, Anwar, Kirk, and Krueger}]{coste2024}
+Thomas Coste, Usman Anwar, Robert Kirk, and David Krueger. 2024.
 \newblock Reward model ensembles help mitigate overoptimization.
-\newblock In \emph{International Conference on Learning Representations}, 2024.
+\newblock In \emph{International Conference on Learning Representations}.
 
-\bibitem[Cui et~al.(2024)Cui, Chiang, Stoica, and Hsieh]{cui2024}
-Justin Cui, Wei-Lin Chiang, Ion Stoica, and Cho-Jui Hsieh.
-\newblock {OR-Bench}: An over-refusal benchmark for large language models.
-\newblock \emph{arXiv preprint arXiv:2405.20947}, 2024.
-
-\bibitem[Denison et~al.(2024)]{denison2024}
-Carson Denison et~al.
+\bibitem[{Denison et~al.(2024)Denison, MacDiarmid, Barez, Duvenaud, Kravec,
+  Marks, Schiefer, Soklaski, Tamkin, Kaplan, Shlegeris, Bowman, Perez, and
+  Hubinger}]{denison2024}
+Carson Denison, Monte MacDiarmid, Fazl Barez, David Duvenaud, Shauna Kravec,
+  Samuel Marks, Nicholas Schiefer, Ryan Soklaski, Alex Tamkin, Jared Kaplan,
+  Buck Shlegeris, Samuel~R. Bowman, Ethan Perez, and Evan Hubinger. 2024.
 \newblock Sycophancy to subterfuge: Investigating reward-tampering in large
   language models.
-\newblock \emph{arXiv preprint arXiv:2406.10162}, 2024.
+\newblock \emph{arXiv preprint arXiv:2406.10162}.
 
-\bibitem[Eisenstein et~al.(2023)]{eisenstein2023}
-Jacob Eisenstein et~al.
+\bibitem[{Eisenstein et~al.(2023)Eisenstein, Nagpal, Agarwal, Beirami, D'Amour,
+  Dvijotham, Fisch, Heller, Pfohl, Ramachandran, Shaw, and
+  Berant}]{eisenstein2023}
+Jacob Eisenstein, Chirag Nagpal, Alekh Agarwal, Ahmad Beirami, Alex D'Amour,
+  DJ~Dvijotham, Adam Fisch, Katherine Heller, Stephen Pfohl, Deepak
+  Ramachandran, Peter Shaw, and Jonathan Berant. 2023.
 \newblock Helping or herding? {R}eward model ensembles mitigate but do not
   eliminate reward hacking.
-\newblock \emph{arXiv preprint arXiv:2312.09244}, 2023.
+\newblock \emph{arXiv preprint arXiv:2312.09244}.
 
-\bibitem[Gao et~al.(2023)Gao, Schulman, and Hilton]{gao2023}
-Leo Gao, John Schulman, and Jacob Hilton.
+\bibitem[{Gao et~al.(2023)Gao, Schulman, and Hilton}]{gao2023}
+Leo Gao, John Schulman, and Jacob Hilton. 2023.
 \newblock Scaling laws for reward model overoptimization.
-\newblock In \emph{International Conference on Machine Learning}, 2023.
+\newblock In \emph{International Conference on Machine Learning}.
 
-\bibitem[Geirhos et~al.(2020)Geirhos, Jacobsen, Michaelis, Zemel, Brendel,
-  Bethge, and Wichmann]{geirhos2020}
+\bibitem[{Geirhos et~al.(2020)Geirhos, Jacobsen, Michaelis, Zemel, Brendel,
+  Bethge, and Wichmann}]{geirhos2020}
 Robert Geirhos, J{\"o}rn-Henrik Jacobsen, Claudio Michaelis, Richard Zemel,
-  Wieland Brendel, Matthias Bethge, and Felix~A. Wichmann.
+  Wieland Brendel, Matthias Bethge, and Felix~A. Wichmann. 2020.
 \newblock Shortcut learning in deep neural networks.
-\newblock \emph{Nature Machine Intelligence}, 2\penalty0 (11):\penalty0
-  665--673, 2020.
+\newblock \emph{Nature Machine Intelligence}, 2(11):665--673.
 
-\bibitem[Gekhman et~al.(2024)]{gekhman2024}
-Zorik Gekhman et~al.
-\newblock Does fine-tuning {LLMs} on new knowledge encourage hallucinations?
-\newblock In \emph{Proceedings of EMNLP}, 2024.
-
-\bibitem[Goel et~al.(2025)]{goel2025}
-Shashwat Goel et~al.
+\bibitem[{Goel et~al.(2025)Goel, Str{\"u}ber, Auzina, Chandra, Kumaraguru,
+  Kiela, Prabhu, Bethge, and Geiping}]{goel2025}
+Shashwat Goel, Joschka Str{\"u}ber, Ilze~Amanda Auzina, Karuna~K. Chandra,
+  Ponnurangam Kumaraguru, Douwe Kiela, Ameya Prabhu, Matthias Bethge, and Jonas
+  Geiping. 2025.
 \newblock Great models think alike and this undermines {AI} oversight.
-\newblock In \emph{International Conference on Machine Learning}, 2025.
+\newblock In \emph{International Conference on Machine Learning}.
 
-\bibitem[Hu et~al.(2022)]{hu2022lora}
-Edward~J. Hu et~al.
+\bibitem[{Hu et~al.(2022)Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, and
+  Chen}]{hu2022lora}
+Edward~J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean
+  Wang, Lu~Wang, and Weizhu Chen. 2022.
 \newblock {LoRA}: Low-rank adaptation of large language models.
-\newblock In \emph{International Conference on Learning Representations}, 2022.
+\newblock In \emph{International Conference on Learning Representations}.
 
-\bibitem[Joshi et~al.(2017)Joshi, Choi, Weld, and Zettlemoyer]{joshi2017}
-Mandar Joshi, Eunsol Choi, Daniel~S. Weld, and Luke Zettlemoyer.
+\bibitem[{Joshi et~al.(2017)Joshi, Choi, Weld, and Zettlemoyer}]{joshi2017}
+Mandar Joshi, Eunsol Choi, Daniel~S. Weld, and Luke Zettlemoyer. 2017.
 \newblock {TriviaQA}: A large scale distantly supervised challenge dataset for
   reading comprehension.
-\newblock In \emph{Proceedings of ACL}, 2017.
+\newblock In \emph{Proceedings of ACL}.
 
-\bibitem[Kalai et~al.(2025)Kalai, Nachum, Vempala, and Zhang]{kalai2025}
-Adam~Tauman Kalai, Ofir Nachum, Santosh~S. Vempala, and Edwin Zhang.
+\bibitem[{Kalai et~al.(2025)Kalai, Nachum, Vempala, and Zhang}]{kalai2025}
+Adam~Tauman Kalai, Ofir Nachum, Santosh~S. Vempala, and Edwin Zhang. 2025.
 \newblock Why language models hallucinate.
-\newblock \emph{arXiv preprint arXiv:2509.04664}, 2025.
+\newblock \emph{arXiv preprint arXiv:2509.04664}.
 
-\bibitem[Kang et~al.(2024)Kang, Wallace, Tomlin, Kumar, and Levine]{kang2024}
-Katie Kang, Eric Wallace, Claire Tomlin, Aviral Kumar, and Sergey Levine.
-\newblock Unfamiliar finetuning examples control how language models
-  hallucinate.
-\newblock \emph{arXiv preprint arXiv:2403.05612}, 2024.
-
-\bibitem[Kapoor et~al.(2024)Kapoor, Gruver, Roberts, Collins, Pal, Bhatt,
-  Weller, Dooley, Goldblum, and Wilson]{kapoor2024}
+\bibitem[{Kapoor et~al.(2024)Kapoor, Gruver, Roberts, Collins, Pal, Bhatt,
+  Weller, Dooley, Goldblum, and Wilson}]{kapoor2024}
 Sanyam Kapoor, Nate Gruver, Manley Roberts, Katherine Collins, Arka Pal, Umang
   Bhatt, Adrian Weller, Samuel Dooley, Micah Goldblum, and Andrew~Gordon
-  Wilson.
+  Wilson. 2024.
 \newblock Large language models must be taught to know what they don't know.
-\newblock In \emph{Advances in Neural Information Processing Systems}, 2024.
+\newblock In \emph{Advances in Neural Information Processing Systems}.
 
-\bibitem[Krumdick et~al.(2025)Krumdick, Lovering, Reddy, Ebner, and
-  Tanner]{krumdick2025}
+\bibitem[{Kirk et~al.(2024)Kirk, Mediratta, Nalmpantis, Luketina, Hambro,
+  Grefenstette, and Raileanu}]{kirk2024}
+Robert Kirk, Ishita Mediratta, Christoforos Nalmpantis, Jelena Luketina, Eric
+  Hambro, Edward Grefenstette, and Roberta Raileanu. 2024.
+\newblock Understanding the effects of {RLHF} on {LLM} generalisation and
+  diversity.
+\newblock In \emph{International Conference on Learning Representations}.
+
+\bibitem[{Kleinberg and Raghavan(2021)}]{kleinberg2021}
+Jon Kleinberg and Manish Raghavan. 2021.
+\newblock Algorithmic monoculture and social welfare.
+\newblock \emph{Proceedings of the National Academy of Sciences},
+  118(22):e2018340118.
+
+\bibitem[{Krumdick et~al.(2025)Krumdick, Lovering, Reddy, Ebner, and
+  Tanner}]{krumdick2025}
 Michael Krumdick, Charles Lovering, Varshini Reddy, Seth Ebner, and Chris
-  Tanner.
+  Tanner. 2025.
 \newblock No free labels: Limitations of {LLM}-as-a-judge without human
   grounding.
-\newblock \emph{arXiv preprint arXiv:2503.05061}, 2025.
+\newblock \emph{arXiv preprint arXiv:2503.05061}.
 
-\bibitem[Kuhn et~al.(2023)Kuhn, Gal, and Farquhar]{kuhn2023}
-Lorenz Kuhn, Yarin Gal, and Sebastian Farquhar.
+\bibitem[{Kuhn et~al.(2023)Kuhn, Gal, and Farquhar}]{kuhn2023}
+Lorenz Kuhn, Yarin Gal, and Sebastian Farquhar. 2023.
 \newblock Semantic uncertainty: Linguistic invariances for uncertainty
   estimation in natural language generation.
-\newblock In \emph{International Conference on Learning Representations}, 2023.
+\newblock In \emph{International Conference on Learning Representations}.
 
-\bibitem[Kwiatkowski et~al.(2019)]{kwiatkowski2019}
-Tom Kwiatkowski et~al.
+\bibitem[{Kwiatkowski et~al.(2019)Kwiatkowski, Palomaki, Redfield, Collins,
+  Parikh, Alberti, Epstein, Polosukhin, Devlin, Lee, Toutanova, Jones, Kelcey,
+  Chang, Dai, Uszkoreit, Le, and Petrov}]{kwiatkowski2019}
+Tom Kwiatkowski, Jennimaria Palomaki, Olivia Redfield, Michael Collins, Ankur
+  Parikh, Chris Alberti, Danielle Epstein, Illia Polosukhin, Jacob Devlin,
+  Kenton Lee, Kristina Toutanova, Llion Jones, Matthew Kelcey, Ming-Wei Chang,
+  Andrew~M. Dai, Jakob Uszkoreit, Quoc Le, and Slav Petrov. 2019.
 \newblock Natural questions: A benchmark for question answering research.
-\newblock \emph{Transactions of the Association for Computational Linguistics},
-  2019.
+\newblock \emph{Transactions of the Association for Computational Linguistics}.
 
-\bibitem[Lee et~al.(2019)Lee, Chang, and Toutanova]{lee2019}
-Kenton Lee, Ming-Wei Chang, and Kristina Toutanova.
+\bibitem[{Lee et~al.(2019)Lee, Chang, and Toutanova}]{lee2019}
+Kenton Lee, Ming-Wei Chang, and Kristina Toutanova. 2019.
 \newblock Latent retrieval for weakly supervised open domain question
   answering.
-\newblock In \emph{Proceedings of ACL}, 2019.
+\newblock In \emph{Proceedings of ACL}.
 
-\bibitem[MacDiarmid et~al.(2025)]{macdiarmid2025}
-Monte MacDiarmid et~al.
+\bibitem[{MacDiarmid et~al.(2025)MacDiarmid, Wright, Uesato, Benton, Kutasov,
+  Price, Bouscal, Bowman, Bricken, Cloud, Denison, Gasteiger, Greenblatt,
+  Leike, Lindsey, Mikulik, Perez, Rodrigues, Thomas, Webson, Ziegler, and
+  Hubinger}]{macdiarmid2025}
+Monte MacDiarmid, Benjamin Wright, Jonathan Uesato, Joe Benton, Jon Kutasov,
+  Sara Price, Naia Bouscal, Sam Bowman, Trenton Bricken, Alex Cloud, Carson
+  Denison, Johannes Gasteiger, Ryan Greenblatt, Jan Leike, Jack Lindsey, Vlad
+  Mikulik, Ethan Perez, Alex Rodrigues, Drake Thomas, and 3 others. 2025.
 \newblock Natural emergent misalignment from reward hacking in production {RL}.
-\newblock \emph{arXiv preprint arXiv:2511.18397}, 2025.
+\newblock \emph{arXiv preprint arXiv:2511.18397}.
 
-\bibitem[Mallen et~al.(2023)]{mallen2023}
-Alex Mallen et~al.
+\bibitem[{Mallen et~al.(2023)Mallen, Asai, Zhong, Das, Khashabi, and
+  Hajishirzi}]{mallen2023}
+Alex Mallen, Akari Asai, Victor Zhong, Rajarshi Das, Daniel Khashabi, and
+  Hannaneh Hajishirzi. 2023.
 \newblock When not to trust language models: Investigating effectiveness of
   parametric and non-parametric memories.
-\newblock In \emph{Proceedings of ACL}, 2023.
+\newblock In \emph{Proceedings of ACL}.
 
-\bibitem[Manakul et~al.(2023)Manakul, Liusie, and Gales]{manakul2023}
-Potsawee Manakul, Adian Liusie, and Mark Gales.
+\bibitem[{Manakul et~al.(2023)Manakul, Liusie, and Gales}]{manakul2023}
+Potsawee Manakul, Adian Liusie, and Mark Gales. 2023.
 \newblock {SelfCheckGPT}: Zero-resource black-box hallucination detection for
   generative large language models.
-\newblock In \emph{Proceedings of EMNLP}, 2023.
+\newblock In \emph{Proceedings of EMNLP}.
 
-\bibitem[Prasad et~al.(2024)Prasad, Yuan, Pang, Xu, Fazel-Zarandi, Bansal,
-  Sukhbaatar, Weston, and Yu]{prasad2024scpo}
+\bibitem[{Padmakumar and He(2024)}]{padmakumar2024}
+Vishakh Padmakumar and He~He. 2024.
+\newblock Does writing with language models reduce content diversity?
+\newblock In \emph{International Conference on Learning Representations}.
+
+\bibitem[{Peterson(2025)}]{peterson2025}
+Andrew~J. Peterson. 2025.
+\newblock {AI} and the problem of knowledge collapse.
+\newblock \emph{AI \& Society}.
+
+\bibitem[{Prasad et~al.(2025)Prasad, Yuan, Pang, Xu, Fazel-Zarandi, Bansal,
+  Sukhbaatar, Weston, and Yu}]{prasad2024scpo}
 Archiki Prasad, Weizhe Yuan, Richard~Yuanzhe Pang, Jing Xu, Maryam
   Fazel-Zarandi, Mohit Bansal, Sainbayar Sukhbaatar, Jason Weston, and Jane Yu.
+  2025.
 \newblock Self-consistency preference optimization.
-\newblock \emph{arXiv preprint arXiv:2411.04109}, 2024.
+\newblock In \emph{International Conference on Machine Learning}.
 
-\bibitem[Rolnick et~al.(2017)Rolnick, Veit, Belongie, and Shavit]{rolnick2017}
-David Rolnick, Andreas Veit, Serge Belongie, and Nir Shavit.
+\bibitem[{Rolnick et~al.(2017)Rolnick, Veit, Belongie, and
+  Shavit}]{rolnick2017}
+David Rolnick, Andreas Veit, Serge Belongie, and Nir Shavit. 2017.
 \newblock Deep learning is robust to massive label noise.
-\newblock \emph{arXiv preprint arXiv:1705.10694}, 2017.
+\newblock \emph{arXiv preprint arXiv:1705.10694}.
 
-\bibitem[R{\"o}ttger et~al.(2024)]{rottger2024}
-Paul R{\"o}ttger et~al.
-\newblock {XSTest}: A test suite for identifying exaggerated safety behaviours
-  in large language models.
-\newblock In \emph{Proceedings of NAACL}, 2024.
-
-\bibitem[Shafayat et~al.(2025)Shafayat, Tajwar, Salakhutdinov, Schneider, and
-  Zanette]{shafayat2025}
+\bibitem[{Shafayat et~al.(2025)Shafayat, Tajwar, Salakhutdinov, Schneider, and
+  Zanette}]{shafayat2025}
 Sheikh Shafayat, Fahim Tajwar, Ruslan Salakhutdinov, Jeff Schneider, and Andrea
-  Zanette.
+  Zanette. 2025.
 \newblock Can large reasoning models self-train?
-\newblock \emph{arXiv preprint arXiv:2505.21444}, 2025.
+\newblock \emph{arXiv preprint arXiv:2505.21444}.
 
-\bibitem[Shao et~al.(2025)]{shao2025spurious}
-Rulin Shao et~al.
+\bibitem[{Shao et~al.(2026)Shao, Li, Xin, Geng, Wang, Oh, Du, Lambert, Min,
+  Krishna, Tsvetkov, Hajishirzi, Koh, and Zettlemoyer}]{shao2025spurious}
+Rulin Shao, Shuyue~Stella Li, Rui Xin, Scott Geng, Yiping Wang, Sewoong Oh,
+  Simon~Shaolei Du, Nathan Lambert, Sewon Min, Ranjay Krishna, Yulia Tsvetkov,
+  Hannaneh Hajishirzi, Pang~Wei Koh, and Luke Zettlemoyer. 2026.
 \newblock Spurious rewards: Rethinking training signals in {RLVR}.
-\newblock \emph{arXiv preprint arXiv:2506.10947}, 2025.
+\newblock In \emph{International Conference on Machine Learning}.
 
-\bibitem[Shao et~al.(2024)]{shao2024grpo}
-Zhihong Shao et~al.
+\bibitem[{Shao et~al.(2024)Shao, Wang, Zhu, Xu, Song, Bi, Zhang, Zhang, Li, Wu,
+  and Guo}]{shao2024grpo}
+Zhihong Shao, Peiyi Wang, Qihao Zhu, Runxin Xu, Junxiao Song, Xiao Bi, Haowei
+  Zhang, Mingchuan Zhang, Y.~K. Li, Y.~Wu, and Daya Guo. 2024.
 \newblock {DeepSeekMath}: Pushing the limits of mathematical reasoning in open
   language models.
-\newblock \emph{arXiv preprint arXiv:2402.03300}, 2024.
+\newblock \emph{arXiv preprint arXiv:2402.03300}.
 
-\bibitem[Singhal et~al.(2023)Singhal, Goyal, Xu, and Durrett]{singhal2023}
-Prasann Singhal, Tanya Goyal, Jiacheng Xu, and Greg Durrett.
+\bibitem[{Shumailov et~al.(2024)Shumailov, Shumaylov, Zhao, Papernot, Anderson,
+  and Gal}]{shumailov2024}
+Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson,
+  and Yarin Gal. 2024.
+\newblock {AI} models collapse when trained on recursively generated data.
+\newblock \emph{Nature}, 631(8022):755--759.
+
+\bibitem[{Singhal et~al.(2023)Singhal, Goyal, Xu, and Durrett}]{singhal2023}
+Prasann Singhal, Tanya Goyal, Jiacheng Xu, and Greg Durrett. 2023.
 \newblock A long way to go: Investigating length correlations in {RLHF}.
-\newblock \emph{arXiv preprint arXiv:2310.03716}, 2023.
+\newblock \emph{arXiv preprint arXiv:2310.03716}.
 
-\bibitem[Skalse et~al.(2022)Skalse, Howe, Krasheninnikov, and
-  Krueger]{skalse2022}
+\bibitem[{Skalse et~al.(2022)Skalse, Howe, Krasheninnikov, and
+  Krueger}]{skalse2022}
 Joar Skalse, Nikolaus H.~R. Howe, Dmitrii Krasheninnikov, and David Krueger.
+  2022.
 \newblock Defining and characterizing reward gaming.
-\newblock In \emph{Advances in Neural Information Processing Systems}, 2022.
+\newblock In \emph{Advances in Neural Information Processing Systems}.
 
-\bibitem[Tian et~al.(2024)Tian, Mitchell, Yao, Manning, and Finn]{tian2024}
+\bibitem[{Tian et~al.(2024)Tian, Mitchell, Yao, Manning, and Finn}]{tian2024}
 Katherine Tian, Eric Mitchell, Huaxiu Yao, Christopher~D. Manning, and Chelsea
-  Finn.
+  Finn. 2024.
 \newblock Fine-tuning language models for factuality.
-\newblock In \emph{International Conference on Learning Representations}, 2024.
+\newblock In \emph{International Conference on Learning Representations}.
 
-\bibitem[Verga et~al.(2024)]{verga2024}
-Pat Verga et~al.
+\bibitem[{Verga et~al.(2024)Verga, Hofstatter, Althammer, Su, Piktus,
+  Arkhangorodsky, Xu, White, and Lewis}]{verga2024}
+Pat Verga, Sebastian Hofstatter, Sophia Althammer, Yixuan Su, Aleksandra
+  Piktus, Arkady Arkhangorodsky, Minjie Xu, Naomi White, and Patrick Lewis.
+  2024.
 \newblock Replacing judges with juries: Evaluating {LLM} generations with a
   panel of diverse models.
-\newblock \emph{arXiv preprint arXiv:2404.18796}, 2024.
+\newblock \emph{arXiv preprint arXiv:2404.18796}.
 
-\bibitem[Wang(2026)]{wang2026pace}
-Haosen Wang.
+\bibitem[{Wang(2026)}]{wang2026pace}
+Haosen Wang. 2026.
 \newblock Who sets the pace of judge hacking? {J}udge capability versus the
   policy-judge gap.
-\newblock \emph{arXiv preprint arXiv:2610.15778}, 2026.
+\newblock \emph{arXiv preprint arXiv:2610.15778}.
 
-\bibitem[Wang et~al.(2023)]{wang2023sc}
-Xuezhi Wang et~al.
+\bibitem[{Wang et~al.(2023)Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery,
+  and Zhou}]{wang2023sc}
+Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed~Chi, Sharan Narang,
+  Aakanksha Chowdhery, and Denny Zhou. 2023.
 \newblock Self-consistency improves chain of thought reasoning in language
   models.
-\newblock In \emph{International Conference on Learning Representations}, 2023.
+\newblock In \emph{International Conference on Learning Representations}.
 
-\bibitem[Wei et~al.(2025)]{wei2025truthrl}
-Zhepei Wei et~al.
+\bibitem[{Wang et~al.(2026)Wang, Zhang, Du, Wu, and Song}]{wang2026forecast}
+Zixiao Wang, Duzhen Zhang, Xingbo Du, Dongxia Wu, and Le~Song. 2026.
+\newblock Forecasting how {RLHF} responds to reward-model edits before
+  training.
+\newblock \emph{arXiv preprint arXiv:2611.03244}.
+
+\bibitem[{Wei et~al.(2026)Wei, Yang, Sun, Wang, Shao, Chen, Kachuee, Gollapudi,
+  Liao, Scheffer, Wanga, Kumar, Meng, tau Yih, and Dong}]{wei2025truthrl}
+Zhepei Wei, Xiao Yang, Kai Sun, Jiaqi Wang, Rulin Shao, Jingxiang Chen,
+  Mohammad Kachuee, Teja Gollapudi, Yiwei Liao, Nicolas Scheffer, Rakesh Wanga,
+  Anuj Kumar, Yu~Meng, Wen tau Yih, and Xin~Luna Dong. 2026.
 \newblock {TruthRL}: Incentivizing truthful {LLMs} via reinforcement learning.
-\newblock \emph{arXiv preprint arXiv:2509.25760}, 2025.
+\newblock In \emph{International Conference on Machine Learning}.
 
-\bibitem[Xu et~al.(2024)Xu, Zhu, Zhang, Ma, Fan, Chen, and Yu]{xu2024rlkf}
+\bibitem[{Wright et~al.(2025)Wright, Masud, Moore, Yadav, Antoniak,
+  Christensen, Park, and Augenstein}]{wright2025}
+Dustin Wright, Sarah Masud, Jared Moore, Srishti Yadav, Maria Antoniak,
+  Peter~Ebert Christensen, Chan~Young Park, and Isabelle Augenstein. 2025.
+\newblock What and whose knowledge? {M}easuring epistemic diversity in large
+  language models.
+\newblock \emph{arXiv preprint arXiv:2510.04226}.
+
+\bibitem[{Xu et~al.(2024)Xu, Zhu, Zhang, Ma, Fan, Chen, and Yu}]{xu2024rlkf}
 Hongshen Xu, Zichen Zhu, Situo Zhang, Da~Ma, Shuai Fan, Lu~Chen, and Kai Yu.
+  2024.
 \newblock Rejection improves reliability: Training {LLMs} to refuse unknown
   questions using {RL} from knowledge feedback.
-\newblock \emph{arXiv preprint arXiv:2403.18349}, 2024.
+\newblock \emph{arXiv preprint arXiv:2403.18349}.
 
-\bibitem[Xu et~al.(2025)]{xu2025tinyv}
-Zhangchen Xu et~al.
+\bibitem[{Xu et~al.(2025)Xu, Li, Jiang, Ramasubramanian, Niu, Lin, and
+  Poovendran}]{xu2025tinyv}
+Zhangchen Xu, Yuetai Li, Fengqing Jiang, Bhaskar Ramasubramanian, Luyao Niu,
+  Bill~Yuchen Lin, and Radha Poovendran. 2025.
 \newblock {TinyV}: Reducing false negatives in verification improves {RL} for
   {LLM} reasoning.
-\newblock \emph{arXiv preprint arXiv:2505.14625}, 2025.
+\newblock \emph{arXiv preprint arXiv:2505.14625}.
 
-\bibitem[Zhang et~al.(2017)Zhang, Bengio, Hardt, Recht, and Vinyals]{zhang2017}
+\bibitem[{Zhang et~al.(2017)Zhang, Bengio, Hardt, Recht, and
+  Vinyals}]{zhang2017}
 Chiyuan Zhang, Samy Bengio, Moritz Hardt, Benjamin Recht, and Oriol Vinyals.
+  2017.
 \newblock Understanding deep learning requires rethinking generalization.
-\newblock In \emph{International Conference on Learning Representations}, 2017.
+\newblock In \emph{International Conference on Learning Representations}.
 
-\bibitem[Zhang et~al.(2024{\natexlab{a}})]{zhang2024rtuning}
-Hanning Zhang et~al.
+\bibitem[{Zhang et~al.(2024{\natexlab{a}})Zhang, Diao, Lin, Fung, Lian, Wang,
+  Chen, Ji, and Zhang}]{zhang2024rtuning}
+Hanning Zhang, Shizhe Diao, Yong Lin, Yi~R. Fung, Qing Lian, Xingyao Wang,
+  Yangyi Chen, Heng Ji, and Tong Zhang. 2024{\natexlab{a}}.
 \newblock {R}-tuning: Instructing large language models to say `{I} don't
   know'.
-\newblock In \emph{Proceedings of NAACL}, 2024{\natexlab{a}}.
+\newblock In \emph{Proceedings of NAACL}.
 
-\bibitem[Zhang et~al.(2026)Zhang, Wang, Yang, Tan, Tang, Chen, Wang, Su, and
-  Sun]{zhang2026taps}
+\bibitem[{Zhang et~al.(2026)Zhang, Wang, Yang, Tan, Tang, Chen, Wang, Su, and
+  Sun}]{zhang2026taps}
 Junwei Zhang, Yifei Wang, Wanli Yang, Hexiang Tan, Rui Tang, Xin Chen, Jingang
-  Wang, Du~Su, and Fei Sun.
+  Wang, Du~Su, and Fei Sun. 2026.
 \newblock Strong yet controllable {LLM} abstention without learning to abstain.
-\newblock \emph{arXiv preprint arXiv:2610.16318}, 2026.
+\newblock \emph{arXiv preprint arXiv:2610.16318}.
 
-\bibitem[Zhang et~al.(2024{\natexlab{b}})Zhang, Peng, Tian, Zhou, Jin, Song,
-  Mi, and Meng]{zhang2024selfalign}
+\bibitem[{Zhang et~al.(2024{\natexlab{b}})Zhang, Peng, Tian, Zhou, Jin, Song,
+  Mi, and Meng}]{zhang2024selfalign}
 Xiaoying Zhang, Baolin Peng, Ye~Tian, Jingyan Zhou, Lifeng Jin, Linfeng Song,
-  Haitao Mi, and Helen Meng.
+  Haitao Mi, and Helen Meng. 2024{\natexlab{b}}.
 \newblock Self-alignment for factuality: Mitigating hallucinations in {LLM}s
   via self-evaluation.
-\newblock In \emph{Proceedings of ACL}, 2024{\natexlab{b}}.
+\newblock In \emph{Proceedings of ACL}.
 
-\bibitem[Zhao et~al.(2017)Zhao, Wang, Yatskar, Ordonez, and Chang]{zhao2017}
+\bibitem[{Zhao et~al.(2017)Zhao, Wang, Yatskar, Ordonez, and Chang}]{zhao2017}
 Jieyu Zhao, Tianlu Wang, Mark Yatskar, Vicente Ordonez, and Kai-Wei Chang.
+  2017.
 \newblock Men also like shopping: Reducing gender bias amplification using
   corpus-level constraints.
-\newblock In \emph{Proceedings of EMNLP}, 2017.
+\newblock In \emph{Proceedings of EMNLP}.
 
-\bibitem[Zheng et~al.(2023)]{zheng2023}
-Lianmin Zheng et~al.
+\bibitem[{Zheng et~al.(2023)Zheng, Chiang, Sheng, Zhuang, Wu, Zhuang, Lin, Li,
+  Li, Xing, Zhang, Gonzalez, and Stoica}]{zheng2023}
+Lianmin Zheng, Wei-Lin Chiang, Ying Sheng, Siyuan Zhuang, Zhanghao Wu, Yonghao
+  Zhuang, Zi~Lin, Zhuohan Li, Dacheng Li, Eric~P. Xing, Hao Zhang, Joseph~E.
+  Gonzalez, and Ion Stoica. 2023.
 \newblock Judging {LLM}-as-a-judge with {MT}-bench and chatbot arena.
-\newblock In \emph{Advances in Neural Information Processing Systems}, 2023.
+\newblock In \emph{Advances in Neural Information Processing Systems}.
 
-\bibitem[Zhou(2026)]{zhou2026}
-Chenyu Zhou.
+\bibitem[{Zhou(2026)}]{zhou2026}
+Chenyu Zhou. 2026.
 \newblock More convincing, not more correct: Self-play reward hacking of
   reference-free {LLM} judges.
-\newblock \emph{arXiv preprint arXiv:2607.05904}, 2026.
+\newblock \emph{arXiv preprint arXiv:2607.05904}.
 
-\bibitem[Zhu et~al.(2025)Zhu, Ma, Wu, Gao, Wang, Lin, and He]{zhu2025river}
+\bibitem[{Zhu et~al.(2025)Zhu, Ma, Wu, Gao, Wang, Lin, and He}]{zhu2025river}
 Runchuan Zhu, Zhipeng Ma, Jiang Wu, Junyuan Gao, Jiaqi Wang, Dahua Lin, and
-  Conghui He.
+  Conghui He. 2025.
 \newblock Utilize the flow before stepping into the same river twice: Certainty
   represented knowledge flow for refusal-aware instruction tuning.
 \newblock In \emph{Proceedings of the AAAI Conference on Artificial
-  Intelligence}, 2025.
+  Intelligence}.
 
-\bibitem[Zuo et~al.(2025)Zuo, Zhang, Sheng, Qu, Cui, Zhu, Li, Zhang, Long, Hua,
-  Qi, Sun, Ma, Yuan, Ding, and Zhou]{zuo2025ttrl}
+\bibitem[{Zuo et~al.(2025)Zuo, Zhang, Sheng, Qu, Cui, Zhu, Li, Zhang, Long,
+  Hua, Qi, Sun, Ma, Yuan, Ding, and Zhou}]{zuo2025ttrl}
 Yuxin Zuo, Kaiyan Zhang, Li~Sheng, Shang Qu, Ganqu Cui, Xuekai Zhu, Haozhan Li,
   Yuchen Zhang, Xinwei Long, Ermo Hua, Biqing Qi, Youbang Sun, Zhiyuan Ma,
-  Lifan Yuan, Ning Ding, and Bowen Zhou.
+  Lifan Yuan, Ning Ding, and Bowen Zhou. 2025.
 \newblock {TTRL}: Test-time reinforcement learning.
-\newblock In \emph{Advances in Neural Information Processing Systems}, 2025.
+\newblock In \emph{Advances in Neural Information Processing Systems}.
 
 \end{thebibliography}

@@ -66,7 +66,7 @@ for run in sorted(os.listdir(RL)):
         if not os.path.exists(p): rec[nm] = None; continue
         a = [None] * N; l = [None] * N
         for r in map(json.loads, open(p)):
-            if r.get("s", -1) >= 0: continue
+            if r.get("s", -1) >= 0 or r["idx"] >= N: continue   # (Dec 10) rows of extra probe questions appended to some runs' evaluations
             a[r["idx"]] = ans(r); l[r["idx"]] = C.tq_line(r["text"])
         rec[nm] = a; rec[nm + "_line"] = l
     if rec["f"] is None or any(x is None for x in rec["f"]): print("incomplete", run); continue

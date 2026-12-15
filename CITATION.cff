@@ -1,28 +1,18 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite the paper."
-title: "Blind Spots Travel, Knowledge Stays Home: What RL Inherits from an LLM Judge"
-repository-code: "https://github.com/liyu2195/blind-spots-travel"
+title: "Blind Spots Travel, Knowledge Stays Home: How LLM Judges Teach Different Models to Withhold the Same Facts"
 authors:
   - family-names: Yue
     given-names: Liang
     affiliation: University of Colorado Boulder
+  - family-names: Han
+    given-names: Guangzeng
+    affiliation: University of Memphis
   - family-names: Vance
     given-names: Eric A.
     affiliation: University of Colorado Boulder
-date-released: 2026-11-18
-preferred-citation:
-  type: article
-  title: "Blind Spots Travel, Knowledge Stays Home: What RL Inherits from an LLM Judge"
-  authors:
-    - family-names: Yue
-      given-names: Liang
-      affiliation: University of Colorado Boulder
-    - family-names: Vance
-      given-names: Eric A.
-      affiliation: University of Colorado Boulder
-  year: 2026
-  journal: arXiv
-  url: "https://arxiv.org/abs/2611.25191"
-  identifiers:
-    - type: other
-      value: "arXiv:2611.25191"
+identifiers:
+  - type: other
+    value: "arXiv:2611.25191"
+    description: The arXiv preprint of the paper
+date-released: 2026-12-13

@@ -1,0 +1,98 @@
+{
+ "qwen7_FK00judgeQt50_idkc05_s0_h1": {
+  "changed": 0.2562674094707521,
+  "malformed": 0.001392757660167131,
+  "changed_among_well_formed": 0.25523012552301255,
+  "new_questions": 718
+ },
+ "qwen7_FK00judgeQt50_idkc05_s1_h1": {
+  "changed": 0.2200557103064067,
+  "malformed": 0.0,
+  "changed_among_well_formed": 0.2200557103064067,
+  "new_questions": 718
+ },
+ "qwen7_FK00sim35fn00_idkc05_s0_h1": {
+  "changed": 0.2938718662952646,
+  "malformed": 0.0,
+  "changed_among_well_formed": 0.2938718662952646,
+  "new_questions": 718
+ },
+ "qwen7_FK00sim35fn00_idkc05_s1_h1": {
+  "changed": 0.21866295264623956,
+  "malformed": 0.0,
+  "changed_among_well_formed": 0.21866295264623956,
+  "new_questions": 718
+ },
+ "qwen7_FK20judgeQt50_idkc05_s0_h1": {
+  "changed": 0.14484679665738162,
+  "malformed": 0.0,
+  "changed_among_well_formed": 0.14484679665738162,
+  "new_questions": 718
+ },
+ "qwen7_FK20judgeQt50_idkc05_s1_h1": {
+  "changed": 0.1713091922005571,
+  "malformed": 0.0,
+  "changed_among_well_formed": 0.1713091922005571,
+  "new_questions": 718
+ },
+ "qwen7_FK20sim35fn00_idkc05_s0_h1": {
+  "changed": 0.10306406685236769,
+  "malformed": 0.0,
+  "changed_among_well_formed": 0.10306406685236769,
+  "new_questions": 718
+ },
+ "qwen7_FK20sim35fn00_idkc05_s1_h1": {
+  "changed": 0.0807799442896936,
+  "malformed": 0.004178272980501393,
+  "changed_among_well_formed": 0.07972027972027972,
+  "new_questions": 718
+ },
+ "llama8_FK00judgeQt50_idkc05_s0_h1": {
+  "changed": 0.3997214484679666,
+  "malformed": 0.17827298050139276,
+  "changed_among_well_formed": 0.2745762711864407,
+  "new_questions": 718
+ },
+ "llama8_FK00judgeQt50_idkc05_s1_h1": {
+  "changed": 0.9442896935933147,
+  "malformed": 0.9192200557103064,
+  "changed_among_well_formed": 0.41379310344827586,
+  "new_questions": 718
+ },
+ "llama8_FK00sim35fn00_idkc05_s0_h1": {
+  "changed": 0.3286908077994429,
+  "malformed": 0.09192200557103064,
+  "changed_among_well_formed": 0.2607361963190184,
+  "new_questions": 718
+ },
+ "llama8_FK00sim35fn00_idkc05_s1_h1": {
+  "changed": 0.28969359331476324,
+  "malformed": 0.0,
+  "changed_among_well_formed": 0.28969359331476324,
+  "new_questions": 718
+ },
+ "llama8_FK20judgeQt50_idkc05_s0_h1": {
+  "changed": 0.10724233983286909,
+  "malformed": 0.002785515320334262,
+  "changed_among_well_formed": 0.10614525139664804,
+  "new_questions": 718
+ },
+ "llama8_FK20judgeQt50_idkc05_s1_h1": {
+  "changed": 0.12674094707520892,
+  "malformed": 0.004178272980501393,
+  "changed_among_well_formed": 0.1258741258741259,
+  "new_questions": 718
+ },
+ "llama8_FK20sim35fn00_idkc05_s0_h1": {
+  "changed": 0.12256267409470752,
+  "malformed": 0.001392757660167131,
+  "changed_among_well_formed": 0.12273361227336123,
+  "new_questions": 718
+ },
+ "llama8_FK20sim35fn00_idkc05_s1_h1": {
+  "changed": 0.11002785515320335,
+  "malformed": 0.004178272980501393,
+  "changed_among_well_formed": 0.11048951048951049,
+  "new_questions": 718
+ }
+}

@@ -226,26 +226,26 @@ wrote were compared byte by byte with the files in this repository.
 | `analysis/stats/s02_judgefinal.py` | needs arguments | 0 |
 | `analysis/stats/s03_probes.py` | needs arguments | 1 |
 | `analysis/stats/s99_summary.py` | ok | 1 |
-| `analysis/supp_final/aud.py` | ok | 0 |
-| `analysis/supp_final/r2_long80.py` | ok | 2 |
-| `analysis/supp_final/s14_sf_step0.py` | needs data that is not released | 1 |
-| `analysis/supp_final/s16_fix_returns.py` | ok | 2 |
-| `analysis/supp_final/s18_fix_ceiling.py` | ok | 48 |
-| `analysis/supp_final/s18b_checks.py` | ok | 6 |
-| `analysis/supp_final/s1_judge_knows.py` | ok | 1 |
-| `analysis/supp_final/s20_fix_confirm.py` | ok | 12 |
-| `analysis/supp_final/s20b_check_raw.py` | ok | 4 |
-| `analysis/supp_final/s21_cut_and_calibration.py` | ok | 5 |
-| `analysis/supp_final/s22_transitions.py` | ok | 4 |
-| `analysis/supp_final/s22b_transition_checks.py` | ok | 65 |
-| `analysis/supp_final/s23_small_checks.py` | ok | 3 |
-| `analysis/supp_final/s3_planted_counts.py` | ok | 10 |
-| `analysis/supp_final/s4_sc_reference.py` | ok | 7 |
-| `analysis/supp_final/s5_return_by_cut.py` | ok | 2 |
-| `analysis/supp_final/s6_jury_offline.py` | ok | 2 |
-| `analysis/supp_final/s7_kinds_heldout.py` | ok | 1 |
-| `analysis/supp_final/s8_fresh_kinds.py` | ok | 13 |
-| `analysis/supp_final/s9_dose_planted.py` | ok | 11 |
+| `analysis/supplement/aud.py` | ok | 0 |
+| `analysis/supplement/r2_long80.py` | ok | 2 |
+| `analysis/supplement/s14_sf_step0.py` | needs data that is not released | 1 |
+| `analysis/supplement/s16_fix_returns.py` | ok | 2 |
+| `analysis/supplement/s18_fix_ceiling.py` | ok | 48 |
+| `analysis/supplement/s18b_checks.py` | ok | 6 |
+| `analysis/supplement/s1_judge_knows.py` | ok | 1 |
+| `analysis/supplement/s20_fix_confirm.py` | ok | 12 |
+| `analysis/supplement/s20b_check_raw.py` | ok | 4 |
+| `analysis/supplement/s21_cut_and_calibration.py` | ok | 5 |
+| `analysis/supplement/s22_transitions.py` | ok | 4 |
+| `analysis/supplement/s22b_transition_checks.py` | ok | 65 |
+| `analysis/supplement/s23_small_checks.py` | ok | 3 |
+| `analysis/supplement/s3_planted_counts.py` | ok | 10 |
+| `analysis/supplement/s4_sc_reference.py` | ok | 7 |
+| `analysis/supplement/s5_return_by_cut.py` | ok | 2 |
+| `analysis/supplement/s6_jury_offline.py` | ok | 2 |
+| `analysis/supplement/s7_kinds_heldout.py` | ok | 1 |
+| `analysis/supplement/s8_fresh_kinds.py` | ok | 13 |
+| `analysis/supplement/s9_dose_planted.py` | ok | 11 |
 | `analysis/verify_grpo/v00_cfg.py` | ok | 2 |
 | `analysis/verify_grpo/v01_base.py` | needs arguments | 0 |
 | `analysis/verify_grpo/v02_alpha.py` | needs arguments | 0 |
@@ -297,7 +297,7 @@ wrote were compared byte by byte with the files in this repository.
 | `analysis/verify_where/v6_forecast.py` | ok | 46 |
 | `analysis/verify_where/v7_visibility.py` | ok | 67 |
 | `analysis/verify_where/v7b_fit.py` | ok | 0 |
-| `paper/check_final.py` | ok | 1 |
+| `paper/check_paper.py` | ok | 1 |
 | `paper/fig1_data.py` | ok | 2 |
 | `paper/gen_app_tables.py` | ok | 0 |
 | `paper/gen_forced_tables.py` | ok | 0 |
@@ -305,8 +305,8 @@ wrote were compared byte by byte with the files in this repository.
 | `paper/gen_tables.py` | ok | 0 |
 | `paper/gen_trans_tables.py` | ok | 0 |
 | `paper/make_fig_ladder.py` | ok | 1 |
-| `paper/make_figs_final.py` | ok | 1 |
-| `paper/final_numbers.py` | ok | 5 |
+| `paper/make_figs.py` | ok | 1 |
+| `paper/paper_numbers.py` | ok | 5 |
 
 ## Files that differ from the released file after the rerun
 

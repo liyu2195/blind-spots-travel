@@ -9,3 +9,8 @@ This folder is filled by the archives on the release page (see the top-level REA
   (`py` = probability of "correct").
 - `run1/adeval/probe2/<run>.jsonl`: answers of a trained model to the capitals probe; `fresh/`: answers to the fresh questions;
   `fprobe/`, `fheld_*/`: answers with "I don't know" blocked (rows with `s` = -2).
+- Added in version 2: `run1/rl_seeds/<run>/` (seeds added for the twelve-verdict test) and `run1/adeval/probe2_seeds/` (their probe answers);
+  `run1/rl/llama8_FK20<grader>_plain_s<k>_pq/` (runs without an "I don't know" option); `run1/rl_noabst_uniform/<run>/` (the same twelve runs
+  re-evaluated in one process; `untrained_check/` holds the untrained model's answers at its start and end); `run1/adeval/ascale/` (answers of
+  adapters scaled to a fraction of their strength, and `base_idk.jsonl`, the untrained model).
+

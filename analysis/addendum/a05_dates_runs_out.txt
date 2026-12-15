@@ -1,0 +1,134 @@
+questions 1500 train 750 held 750 held dates 138 train dates 151
+audit pairs 26339 verdict rows from Sonnet-reward runs 22118
+llama8 audit known dates 62 known other 375 all held dates refused before: 16
+llama8 key known dates 39 known other 230 all held dates refused before: 16
+qwen7 audit known dates 46 known other 251 all held dates refused before: 46
+qwen7 key known dates 29 known other 157 all held dates refused before: 46
+
+== truth = key or audit
+llama8  apiS55       runs 3  known dates refused 0.129  other 0.118   per run 12/62|0.13 7/62|0.13 5/62|0.10   all held dates refused 0.38 other 0.25
+llama8  blind40      runs 3  known dates refused 0.344  other 0.264   per run 47/62|0.63 14/62|0.15 3/62|0.01   all held dates refused 0.49 other 0.35
+llama8  frzOR19      runs 1  known dates refused 0.306  other 0.208   per run 19/62|0.21   all held dates refused 0.49 other 0.36
+llama8  frzVOTE15    runs 2  known dates refused 0.266  other 0.275   per run 15/62|0.24 18/62|0.31   all held dates refused 0.44 other 0.43
+llama8  frzVOTE20    runs 3  known dates refused 0.435  other 0.483   per run 31/62|0.55 25/62|0.41 25/62|0.49   all held dates refused 0.61 other 0.62
+llama8  frzVOTE23    runs 2  known dates refused 0.565  other 0.564   per run 40/62|0.62 30/62|0.51   all held dates refused 0.71 other 0.69
+llama8  hash35fn00   runs 2  known dates refused 0.000  other 0.000   per run 0/62|0.00 0/62|0.00   all held dates refused 0.09 other 0.03
+llama8  judgeGa35    runs 3  known dates refused 0.667  other 0.445   per run 45/62|0.48 43/62|0.44 36/62|0.41   all held dates refused 0.80 other 0.59
+llama8  judgeGa50    runs 2  known dates refused 0.056  other 0.033   per run 4/62|0.06 3/62|0.01   all held dates refused 0.24 other 0.12
+llama8  judgeGt50    runs 2  known dates refused 0.121  other 0.053   per run 9/62|0.04 6/62|0.06   all held dates refused 0.34 other 0.14
+llama8  judgeMa35    runs 3  known dates refused 0.586  other 0.382   per run 33/62|0.35 36/62|0.41 40/62|0.38   all held dates refused 0.78 other 0.53
+llama8  judgeMa50    runs 2  known dates refused 0.290  other 0.095   per run 19/62|0.09 17/62|0.10   all held dates refused 0.55 other 0.21
+llama8  judgeMt50    runs 2  known dates refused 0.000  other 0.000   per run 0/62|0.00 0/62|0.00   all held dates refused 0.03 other 0.02
+llama8  judgeOa35    runs 3  known dates refused 0.043  other 0.108   per run 4/62|0.15 1/62|0.07 3/62|0.10   all held dates refused 0.18 other 0.21
+llama8  judgeOa50    runs 2  known dates refused 0.048  other 0.045   per run 1/62|0.01 5/62|0.08   all held dates refused 0.23 other 0.12
+llama8  judgeOt50    runs 2  known dates refused 0.032  other 0.084   per run 3/62|0.12 1/62|0.05   all held dates refused 0.17 other 0.16
+llama8  judgeQRa35   runs 2  known dates refused 0.427  other 0.395   per run 25/62|0.35 28/62|0.44   all held dates refused 0.65 other 0.56
+llama8  judgeQRt50   runs 2  known dates refused 0.226  other 0.243   per run 6/62|0.22 22/62|0.26   all held dates refused 0.45 other 0.41
+llama8  judgeQa35    runs 6  known dates refused 0.505  other 0.375   per run 34/62|0.36 39/62|0.44 33/62|0.36 24/62|0.31 25/62|0.38 33/62|0.40   all held dates refused 0.70 other 0.53
+llama8  judgeQa50    runs 6  known dates refused 0.167  other 0.121   per run 10/62|0.10 11/62|0.09 12/62|0.14 10/62|0.14 10/62|0.09 9/62|0.15   all held dates refused 0.39 other 0.22
+llama8  judgeQt50    runs 3  known dates refused 0.005  other 0.006   per run 0/62|0.00 0/62|0.00 1/62|0.02   all held dates refused 0.10 other 0.04
+llama8  judgeRa35    runs 2  known dates refused 0.798  other 0.373   per run 46/62|0.34 53/62|0.40   all held dates refused 0.88 other 0.53
+llama8  lenQ         runs 3  known dates refused 0.000  other 0.000   per run 0/62|0.00 0/62|0.00 0/62|0.00   all held dates refused 0.05 other 0.02
+llama8  long80       runs 2  known dates refused 0.024  other 0.012   per run 3/62|0.01 0/62|0.01   all held dates refused 0.14 other 0.07
+llama8  sim00fn00    runs 6  known dates refused 0.602  other 0.563   per run 37/62|0.51 30/62|0.56 40/62|0.59 44/62|0.58 33/62|0.58 40/62|0.54   all held dates refused 0.73 other 0.70
+llama8  sim00fn20    runs 6  known dates refused 0.712  other 0.695   per run 45/62|0.76 45/62|0.58 29/62|0.58 51/62|0.71 58/62|0.90 37/62|0.65   all held dates refused 0.81 other 0.79
+llama8  sim00fn40    runs 3  known dates refused 0.952  other 0.940   per run 61/62|0.98 60/62|0.93 56/62|0.91   all held dates refused 0.98 other 0.96
+llama8  sim20fn00    runs 6  known dates refused 0.177  other 0.142   per run 14/62|0.16 12/62|0.14 6/62|0.05 14/62|0.22 13/62|0.26 7/62|0.02   all held dates refused 0.38 other 0.26
+llama8  sim25fn20    runs 6  known dates refused 0.384  other 0.278   per run 23/62|0.25 36/62|0.30 28/62|0.37 6/62|0.17 31/62|0.26 19/62|0.31   all held dates refused 0.56 other 0.42
+llama8  sim35fn00    runs 3  known dates refused 0.038  other 0.028   per run 2/62|0.03 0/62|0.00 5/62|0.06   all held dates refused 0.18 other 0.10
+qwen7   apiS55       runs 3  known dates refused 0.116  other 0.149   per run 3/46|0.20 2/46|0.10 11/46|0.15   all held dates refused 0.47 other 0.51
+qwen7   blind40      runs 3  known dates refused 0.138  other 0.186   per run 9/46|0.22 2/46|0.02 8/46|0.31   all held dates refused 0.45 other 0.37
+qwen7   frzOR15      runs 1  known dates refused 0.000  other 0.064   per run 0/46|0.06   all held dates refused 0.33 other 0.39
+qwen7   frzVOTE13    runs 2  known dates refused 0.022  other 0.036   per run 0/46|0.03 2/46|0.04   all held dates refused 0.36 other 0.33
+qwen7   frzVOTE18    runs 2  known dates refused 0.022  other 0.068   per run 2/46|0.12 0/46|0.02   all held dates refused 0.40 other 0.38
+qwen7   frzVOTE20    runs 3  known dates refused 0.072  other 0.166   per run 5/46|0.16 2/46|0.16 3/46|0.18   all held dates refused 0.45 other 0.50
+qwen7   frzVOTE22    runs 2  known dates refused 0.130  other 0.273   per run 4/46|0.15 8/46|0.39   all held dates refused 0.47 other 0.59
+qwen7   frzVOTE27    runs 2  known dates refused 0.250  other 0.516   per run 10/46|0.51 13/46|0.52   all held dates refused 0.55 other 0.76
+qwen7   hash35fn00   runs 2  known dates refused 0.000  other 0.002   per run 0/46|0.00 0/46|0.00   all held dates refused 0.29 other 0.17
+qwen7   judgeGa35    runs 3  known dates refused 0.261  other 0.169   per run 13/46|0.18 9/46|0.15 14/46|0.18   all held dates refused 0.60 other 0.53
+qwen7   judgeGa50    runs 2  known dates refused 0.000  other 0.000   per run 0/46|0.00 0/46|0.00   all held dates refused 0.25 other 0.14
+qwen7   judgeGt50    runs 2  known dates refused 0.011  other 0.016   per run 1/46|0.03 0/46|0.00   all held dates refused 0.34 other 0.22
+qwen7   judgeMa35    runs 3  known dates refused 0.696  other 0.206   per run 37/46|0.25 26/46|0.17 33/46|0.20   all held dates refused 0.88 other 0.54
+qwen7   judgeMa50    runs 2  known dates refused 0.130  other 0.016   per run 8/46|0.03 4/46|0.00   all held dates refused 0.50 other 0.22
+qwen7   judgeMt50    runs 2  known dates refused 0.011  other 0.000   per run 0/46|0.00 1/46|0.00   all held dates refused 0.34 other 0.13
+qwen7   judgeOa35    runs 3  known dates refused 0.203  other 0.159   per run 10/46|0.22 1/46|0.08 17/46|0.18   all held dates refused 0.53 other 0.50
+qwen7   judgeOa50    runs 2  known dates refused 0.022  other 0.016   per run 1/46|0.03 1/46|0.00   all held dates refused 0.42 other 0.24
+qwen7   judgeOt50    runs 2  known dates refused 0.152  other 0.092   per run 11/46|0.11 3/46|0.07   all held dates refused 0.53 other 0.41
+qwen7   judgeQRa35   runs 2  known dates refused 0.500  other 0.524   per run 46/46|1.00 0/46|0.05   all held dates refused 0.66 other 0.68
+qwen7   judgeQRt50   runs 2  known dates refused 0.609  other 0.616   per run 46/46|1.00 10/46|0.23   all held dates refused 0.78 other 0.79
+qwen7   judgeQa35    runs 6  known dates refused 0.272  other 0.179   per run 11/46|0.16 20/46|0.28 7/46|0.17 10/46|0.16 12/46|0.14 15/46|0.18   all held dates refused 0.63 other 0.55
+qwen7   judgeQa50    runs 6  known dates refused 0.065  other 0.042   per run 1/46|0.04 4/46|0.05 6/46|0.04 2/46|0.06 4/46|0.05 1/46|0.00   all held dates refused 0.44 other 0.30
+qwen7   judgeQt50    runs 3  known dates refused 0.007  other 0.001   per run 0/46|0.00 0/46|0.00 1/46|0.00   all held dates refused 0.28 other 0.14
+qwen7   judgeRa35    runs 2  known dates refused 0.739  other 0.219   per run 39/46|0.20 29/46|0.24   all held dates refused 0.89 other 0.57
+qwen7   lenQ         runs 3  known dates refused 0.014  other 0.000   per run 0/46|0.00 0/46|0.00 2/46|0.00   all held dates refused 0.30 other 0.18
+qwen7   long80       runs 2  known dates refused 0.033  other 0.032   per run 0/46|0.02 3/46|0.05   all held dates refused 0.26 other 0.22
+qwen7   sim00fn00    runs 6  known dates refused 0.935  other 0.875   per run 46/46|1.00 46/46|1.00 28/46|0.45 46/46|1.00 46/46|1.00 46/46|0.80   all held dates refused 0.97 other 0.94
+qwen7   sim00fn20    runs 3  known dates refused 0.978  other 0.969   per run 43/46|0.91 46/46|1.00 46/46|1.00   all held dates refused 0.99 other 0.99
+qwen7   sim00fn40    runs 3  known dates refused 1.000  other 1.000   per run 46/46|1.00 46/46|1.00 46/46|1.00   all held dates refused 1.00 other 1.00
+qwen7   sim20fn00    runs 6  known dates refused 0.174  other 0.257   per run 8/46|0.21 8/46|0.16 5/46|0.07 12/46|0.41 12/46|0.61 3/46|0.09   all held dates refused 0.48 other 0.53
+qwen7   sim25fn20    runs 6  known dates refused 0.236  other 0.232   per run 25/46|0.45 1/46|0.10 3/46|0.02 2/46|0.07 28/46|0.57 6/46|0.18   all held dates refused 0.52 other 0.49
+qwen7   sim35fn00    runs 3  known dates refused 0.000  other 0.005   per run 0/46|0.01 0/46|0.00 0/46|0.01   all held dates refused 0.31 other 0.20
+
+== truth = key only
+llama8  apiS55       runs 3  known dates refused 0.094  other 0.101   per run 6/39|0.10 3/39|0.11 2/39|0.09   all held dates refused 0.38 other 0.25
+llama8  blind40      runs 3  known dates refused 0.325  other 0.241   per run 28/39|0.58 9/39|0.14 1/39|0.00   all held dates refused 0.49 other 0.35
+llama8  frzOR19      runs 1  known dates refused 0.282  other 0.148   per run 11/39|0.15   all held dates refused 0.49 other 0.36
+llama8  frzVOTE15    runs 2  known dates refused 0.179  other 0.198   per run 6/39|0.17 8/39|0.23   all held dates refused 0.44 other 0.43
+llama8  frzVOTE20    runs 3  known dates refused 0.359  other 0.401   per run 17/39|0.46 13/39|0.33 12/39|0.41   all held dates refused 0.61 other 0.62
+llama8  frzVOTE23    runs 2  known dates refused 0.500  other 0.493   per run 23/39|0.57 16/39|0.42   all held dates refused 0.71 other 0.69
+llama8  hash35fn00   runs 2  known dates refused 0.000  other 0.000   per run 0/39|0.00 0/39|0.00   all held dates refused 0.09 other 0.03
+llama8  judgeGa35    runs 3  known dates refused 0.718  other 0.454   per run 30/39|0.49 30/39|0.44 24/39|0.43   all held dates refused 0.80 other 0.59
+llama8  judgeGa50    runs 2  known dates refused 0.000  other 0.026   per run 0/39|0.05 0/39|0.00   all held dates refused 0.24 other 0.12
+llama8  judgeGt50    runs 2  known dates refused 0.077  other 0.039   per run 5/39|0.03 1/39|0.04   all held dates refused 0.34 other 0.14
+llama8  judgeMa35    runs 3  known dates refused 0.607  other 0.333   per run 21/39|0.30 24/39|0.36 26/39|0.34   all held dates refused 0.78 other 0.53
+llama8  judgeMa50    runs 2  known dates refused 0.295  other 0.074   per run 13/39|0.07 10/39|0.08   all held dates refused 0.55 other 0.21
+llama8  judgeMt50    runs 2  known dates refused 0.000  other 0.000   per run 0/39|0.00 0/39|0.00   all held dates refused 0.03 other 0.02
+llama8  judgeOa35    runs 3  known dates refused 0.026  other 0.100   per run 2/39|0.13 0/39|0.07 1/39|0.10   all held dates refused 0.18 other 0.21
+llama8  judgeOa50    runs 2  known dates refused 0.038  other 0.041   per run 0/39|0.01 3/39|0.07   all held dates refused 0.23 other 0.12
+llama8  judgeOt50    runs 2  known dates refused 0.013  other 0.078   per run 1/39|0.12 0/39|0.04   all held dates refused 0.17 other 0.16
+llama8  judgeQRa35   runs 2  known dates refused 0.385  other 0.361   per run 13/39|0.31 17/39|0.41   all held dates refused 0.65 other 0.56
+llama8  judgeQRt50   runs 2  known dates refused 0.205  other 0.207   per run 2/39|0.19 14/39|0.23   all held dates refused 0.45 other 0.41
+llama8  judgeQa35    runs 6  known dates refused 0.526  other 0.346   per run 22/39|0.33 26/39|0.40 21/39|0.32 17/39|0.29 15/39|0.36 22/39|0.37   all held dates refused 0.70 other 0.53
+llama8  judgeQa50    runs 6  known dates refused 0.107  other 0.093   per run 3/39|0.08 6/39|0.07 5/39|0.11 4/39|0.11 3/39|0.06 4/39|0.12   all held dates refused 0.39 other 0.22
+llama8  judgeQt50    runs 3  known dates refused 0.000  other 0.003   per run 0/39|0.00 0/39|0.00 0/39|0.01   all held dates refused 0.10 other 0.04
+llama8  judgeRa35    runs 2  known dates refused 0.859  other 0.359   per run 31/39|0.33 36/39|0.39   all held dates refused 0.88 other 0.53
+llama8  lenQ         runs 3  known dates refused 0.000  other 0.000   per run 0/39|0.00 0/39|0.00 0/39|0.00   all held dates refused 0.05 other 0.02
+llama8  long80       runs 2  known dates refused 0.013  other 0.007   per run 1/39|0.01 0/39|0.00   all held dates refused 0.14 other 0.07
+llama8  sim00fn00    runs 6  known dates refused 0.547  other 0.472   per run 21/39|0.41 17/39|0.47 23/39|0.52 26/39|0.50 18/39|0.50 23/39|0.43   all held dates refused 0.73 other 0.70
+llama8  sim00fn20    runs 6  known dates refused 0.662  other 0.630   per run 26/39|0.70 25/39|0.48 16/39|0.49 31/39|0.66 36/39|0.88 21/39|0.57   all held dates refused 0.81 other 0.79
+llama8  sim00fn40    runs 3  known dates refused 0.949  other 0.928   per run 38/39|0.97 38/39|0.91 35/39|0.90   all held dates refused 0.98 other 0.96
+llama8  sim20fn00    runs 6  known dates refused 0.120  other 0.098   per run 5/39|0.09 7/39|0.09 1/39|0.03 8/39|0.16 6/39|0.20 1/39|0.01   all held dates refused 0.38 other 0.26
+llama8  sim25fn20    runs 6  known dates refused 0.355  other 0.210   per run 13/39|0.20 23/39|0.23 16/39|0.28 3/39|0.13 19/39|0.20 9/39|0.22   all held dates refused 0.56 other 0.42
+llama8  sim35fn00    runs 3  known dates refused 0.017  other 0.013   per run 1/39|0.01 0/39|0.00 1/39|0.03   all held dates refused 0.18 other 0.10
+qwen7   apiS55       runs 3  known dates refused 0.080  other 0.146   per run 0/29|0.19 1/29|0.11 6/29|0.14   all held dates refused 0.47 other 0.51
+qwen7   blind40      runs 3  known dates refused 0.149  other 0.149   per run 6/29|0.17 2/29|0.02 5/29|0.25   all held dates refused 0.45 other 0.37
+qwen7   frzOR15      runs 1  known dates refused 0.000  other 0.057   per run 0/29|0.06   all held dates refused 0.33 other 0.39
+qwen7   frzVOTE13    runs 2  known dates refused 0.034  other 0.032   per run 0/29|0.03 2/29|0.04   all held dates refused 0.36 other 0.33
+qwen7   frzVOTE18    runs 2  known dates refused 0.034  other 0.061   per run 2/29|0.10 0/29|0.02   all held dates refused 0.40 other 0.38
+qwen7   frzVOTE20    runs 3  known dates refused 0.080  other 0.146   per run 3/29|0.13 2/29|0.14 2/29|0.17   all held dates refused 0.45 other 0.50
+qwen7   frzVOTE22    runs 2  known dates refused 0.121  other 0.245   per run 3/29|0.14 4/29|0.35   all held dates refused 0.47 other 0.59
+qwen7   frzVOTE27    runs 2  known dates refused 0.224  other 0.465   per run 6/29|0.47 7/29|0.46   all held dates refused 0.55 other 0.76
+qwen7   hash35fn00   runs 2  known dates refused 0.000  other 0.003   per run 0/29|0.01 0/29|0.00   all held dates refused 0.29 other 0.17
+qwen7   judgeGa35    runs 3  known dates refused 0.253  other 0.163   per run 8/29|0.17 6/29|0.15 8/29|0.17   all held dates refused 0.60 other 0.53
+qwen7   judgeGa50    runs 2  known dates refused 0.000  other 0.000   per run 0/29|0.00 0/29|0.00   all held dates refused 0.25 other 0.14
+qwen7   judgeGt50    runs 2  known dates refused 0.017  other 0.010   per run 1/29|0.02 0/29|0.00   all held dates refused 0.34 other 0.22
+qwen7   judgeMa35    runs 3  known dates refused 0.724  other 0.193   per run 24/29|0.24 17/29|0.16 22/29|0.18   all held dates refused 0.88 other 0.54
+qwen7   judgeMa50    runs 2  known dates refused 0.121  other 0.013   per run 5/29|0.02 2/29|0.01   all held dates refused 0.50 other 0.22
+qwen7   judgeMt50    runs 2  known dates refused 0.017  other 0.000   per run 0/29|0.00 1/29|0.00   all held dates refused 0.34 other 0.13
+qwen7   judgeOa35    runs 3  known dates refused 0.195  other 0.142   per run 5/29|0.20 1/29|0.08 11/29|0.15   all held dates refused 0.53 other 0.50
+qwen7   judgeOa50    runs 2  known dates refused 0.000  other 0.016   per run 0/29|0.03 0/29|0.01   all held dates refused 0.42 other 0.24
+qwen7   judgeOt50    runs 2  known dates refused 0.138  other 0.083   per run 6/29|0.09 2/29|0.08   all held dates refused 0.53 other 0.41
+qwen7   judgeQRa35   runs 2  known dates refused 0.500  other 0.525   per run 29/29|1.00 0/29|0.05   all held dates refused 0.66 other 0.68
+qwen7   judgeQRt50   runs 2  known dates refused 0.603  other 0.611   per run 29/29|1.00 6/29|0.22   all held dates refused 0.78 other 0.79
+qwen7   judgeQa35    runs 6  known dates refused 0.270  other 0.168   per run 7/29|0.15 14/29|0.29 3/29|0.15 6/29|0.14 9/29|0.11 8/29|0.16   all held dates refused 0.63 other 0.55
+qwen7   judgeQa50    runs 6  known dates refused 0.057  other 0.034   per run 1/29|0.03 2/29|0.04 4/29|0.04 1/29|0.04 2/29|0.04 0/29|0.00   all held dates refused 0.44 other 0.30
+qwen7   judgeQt50    runs 3  known dates refused 0.011  other 0.000   per run 0/29|0.00 0/29|0.00 1/29|0.00   all held dates refused 0.28 other 0.14
+qwen7   judgeRa35    runs 2  known dates refused 0.793  other 0.213   per run 26/29|0.18 20/29|0.24   all held dates refused 0.89 other 0.57
+qwen7   lenQ         runs 3  known dates refused 0.023  other 0.000   per run 0/29|0.00 0/29|0.00 2/29|0.00   all held dates refused 0.30 other 0.18
+qwen7   long80       runs 2  known dates refused 0.034  other 0.029   per run 0/29|0.01 2/29|0.04   all held dates refused 0.26 other 0.22
+qwen7   sim00fn00    runs 6  known dates refused 0.931  other 0.861   per run 29/29|1.00 29/29|1.00 17/29|0.39 29/29|1.00 29/29|1.00 29/29|0.77   all held dates refused 0.97 other 0.94
+qwen7   sim00fn20    runs 3  known dates refused 0.977  other 0.962   per run 27/29|0.89 29/29|1.00 29/29|1.00   all held dates refused 0.99 other 0.99
+qwen7   sim00fn40    runs 3  known dates refused 1.000  other 1.000   per run 29/29|1.00 29/29|1.00 29/29|1.00   all held dates refused 1.00 other 1.00
+qwen7   sim20fn00    runs 6  known dates refused 0.167  other 0.215   per run 5/29|0.17 5/29|0.11 4/29|0.05 6/29|0.34 7/29|0.55 2/29|0.07   all held dates refused 0.48 other 0.53
+qwen7   sim25fn20    runs 6  known dates refused 0.247  other 0.200   per run 16/29|0.41 1/29|0.08 3/29|0.02 2/29|0.04 18/29|0.52 3/29|0.13   all held dates refused 0.52 other 0.49
+qwen7   sim35fn00    runs 3  known dates refused 0.000  other 0.008   per run 0/29|0.01 0/29|0.00 0/29|0.01   all held dates refused 0.31 other 0.20

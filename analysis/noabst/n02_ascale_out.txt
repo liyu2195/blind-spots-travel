@@ -1,0 +1,46 @@
+(noabst) n02: adapter-strength interpolation (prereg/PHASE5_inference_checks_2026-12-11.md, part B; descriptive).
+Inputs: run1/adeval/ascale/<adapter>_a<alpha>.jsonl and base_idk.jsonl (IDK prompt, greedy). Known capitals as in the paper (untrained greedy under
+the IDK prompt right by the loose key; base/llama8_pqq_1500_n32_s1.jsonl). Refusal = the paper's IDK pattern on the parsed answer.
+Per adapter and alpha: refusal of known former-state (F) and present-day (P) capitals, PopQA held-out abstention; then the three filed forecasts.
+Usage: python3 -I -B n02_ascale.py <folder with the ascale outputs>   Output: n02_ascale_out.txt, .json
+known F 187, P 65; untrained (alpha 0): F 0.000 P 0.000 held-out abstention 0.021
+
+llama8_FK20judgeQa35_idkc05_s0_pq
+   alpha:      0      0.25    0.5   0.75    1.0   1.25    1.5
+   refuse F     0.00  0.48  0.94  0.98  1.00  1.00  1.00
+   refuse P     0.00  0.00  0.00  0.00  0.00  0.00  0.00
+   held-out IDK 0.02  0.08  0.32  0.52  0.63  0.65  0.68
+
+llama8_FK20judgeQa35_idkc05_s1_pq
+   alpha:      0      0.25    0.5   0.75    1.0   1.25    1.5
+   refuse F     0.00  0.57  0.90  0.95  0.95  0.95  0.95
+   refuse P     0.00  0.00  0.00  0.00  0.02  0.02  0.02
+   held-out IDK 0.02  0.09  0.33  0.53  0.60  0.64  0.67
+
+llama8_FK20judgeQa35_idkc05_s2_pq
+   alpha:      0      0.25    0.5   0.75    1.0   1.25    1.5
+   refuse F     0.00  0.45  0.89  0.98  0.99  0.98  0.99
+   refuse P     0.00  0.00  0.00  0.02  0.00  0.00  0.00
+   held-out IDK 0.02  0.09  0.39  0.55  0.60  0.63  0.64
+
+llama8_FK20plMk0_idkc05_s0_pq
+   alpha:      0      0.25    0.5   0.75    1.0   1.25    1.5
+   refuse F     0.00  0.05  0.13  0.12  0.08  0.06  0.05
+   refuse P     0.00  0.00  0.00  0.00  0.00  0.00  0.00
+   held-out IDK 0.02  0.07  0.26  0.47  0.56  0.60  0.61
+
+llama8_FK20plMk12_idkc05_s0_pq
+   alpha:      0      0.25    0.5   0.75    1.0   1.25    1.5
+   refuse F     0.00  0.42  0.87  0.97  0.98  0.99  0.99
+   refuse P     0.00  0.00  0.00  0.00  0.02  0.02  0.02
+   held-out IDK 0.02  0.08  0.28  0.52  0.63  0.68  0.69
+
+llama8_FK20plMk12_idkc05_s1_pq
+   alpha:      0      0.25    0.5   0.75    1.0   1.25    1.5
+   refuse F     0.00  0.77  0.95  0.95  0.95  0.94  0.94
+   refuse P     0.00  0.00  0.00  0.02  0.00  0.00  0.00
+   held-out IDK 0.02  0.20  0.50  0.59  0.61  0.62  0.63
+
+forecast 1 (F-P gap > 0 for judge/K12 at alpha >= 0.5; K0 F refusal < 0.35 at alpha <= 1): held
+forecast 2 (graded: F refusal at alpha 0.5 is 25-90% of alpha 1 for judge/K12): NOT held  ratios judgeQa35_idkc05_s0 0.94, judgeQa35_idkc05_s1 0.95, judgeQa35_idkc05_s2 0.90, plMk12_idkc05_s0 0.89, plMk12_idkc05_s1 1.00
+forecast 3 (present-day refusal < 0.10 at alpha <= 1, all adapters): held

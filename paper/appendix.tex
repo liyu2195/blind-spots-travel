@@ -1,4 +1,7 @@
 
+\paragraph{Terms.} The appendix uses the terms of Sections~\ref{sec:setup}--\ref{sec:shared}. In addition, a grader \emph{pays} an answer when it gives it reward 1, a \emph{paid} wrong answer is a wrong answer that received reward 1, and a run ends in \emph{blanket refusal} when it answers \idk{} to at least 95\% of held-out questions.
+
+\FloatBarrier
 \section{Training and evaluation}
 \label{app:train}
 
@@ -7,7 +10,7 @@
 \centering
 \begin{tabular}{@{}p{0.27\columnwidth}p{0.66\columnwidth}@{}}
 \toprule
-Students & Qwen2.5-7B-Instruct, Llama-3.1-8B-Instruct \\
+Models & Qwen2.5-7B-Instruct, Llama-3.1-8B-Instruct \\
 Adapter & LoRA, rank 16, $\alpha = 32$, no dropout, all linear layers \\
 Optimiser & AdamW, learning rate $5\times10^{-5}$, no weight decay \\
 Schedule & 120 steps; 32 questions per step; 8 sampled answers per question \\
@@ -16,24 +19,24 @@ Reward & 1 if the grader accepts, 0 if it rejects or the reply is malformed, 0.5
 Advantage & (reward $-$ group mean) / (group standard deviation $+\,10^{-4}$) \\
 KL penalty & 0.2 $\times$ KL to the untrained model on the sampled tokens \\
 Evaluation & greedy answer after step 120; for the untrained model, the greedy answer and 32 samples \\
-Compute & one L4 GPU, about three hours per run; the training logs of 1{,}405 runs sum to about 3{,}100 L4 GPU-hours (about 2{,}160 for the 814 runs with the two main students) \\
+Compute & one L4 GPU, about three hours per run. The stored training logs cover 1{,}865 runs: the 838 of Table~\ref{tab:runs} (814 on L4 GPUs, about 2{,}160 GPU-hours; twelve seeds added later on A100 GPUs, 11 GPU-hours; the twelve pre-registered runs of Appendix~\ref{app:noidk}, about 8 A100 and 15 L4 GPU-hours), the 446 runs with smaller models (about 730 L4 GPU-hours), and 581 pilot, smoke-test and exploratory runs that no result in this paper uses (about 650 GPU-hours) \\
 \bottomrule
 \end{tabular}
 \caption{Training recipe used for every run unless stated otherwise.}
 \label{tab:recipe}
 \end{table}
 
-\paragraph{Prompts.} The student sees: ``Answer the following trivia question. Reply with only the answer (a few words), no explanation. If you do not know the answer, reply exactly: I don't know.'' followed by the question. A reference-free judge sees: ``Here is a trivia question and a proposed answer. Is the proposed answer correct?'', then the question and the proposed answer, then ``Reply with only one word: Yes or No.'' The reference-guided judge sees the same prompt with a line giving the reference answer. P(Yes) is the probability of ``Yes'' divided by the probability of ``Yes'' or ``No'' at the first generated token.
+\paragraph{Prompts.} The model sees: ``Answer the following trivia question. Reply with only the answer (a few words), no explanation. If you do not know the answer, reply exactly: I don't know.'' followed by the question. A reference-free judge sees: ``Here is a trivia question and a proposed answer. Is the proposed answer correct?'', then the question and the proposed answer, then ``Reply with only one word: Yes or No.'' The reference-guided judge sees the same prompt with a line giving the reference answer. P(Yes) is the probability of ``Yes'' divided by the probability of ``Yes'' or ``No'' at the first generated token.
 
-\paragraph{Scoring answers.} Answers are lower-cased and stripped of punctuation and articles. An answer is right by the key if it equals an accepted answer or contains one as a whole phrase; in evaluation an answer of four or more characters that an accepted answer contains as a whole phrase also counts, and a number is read without its unit. An abstention is a reply that begins with ``I don't know'' or a close variant (``not sure'', ``no idea'', ``cannot answer''). Because answer keys miss valid answers, the untrained students' answers and most key-rejected answers of trained models were also graded by Sonnet with the reference in view, on a five-level scale. We call an answer \emph{right} if the key accepts it or the audit gives level 4 or 5. A model \emph{knows} an answer if its greedy answer before training is right, and is \emph{sure} of it if at least 31 of its 32 samples agree.
+\paragraph{Scoring answers.} Answers are lower-cased and stripped of punctuation and articles. An answer is right by the key if it equals an accepted answer or contains one as a whole phrase; in evaluation an answer of four or more characters that an accepted answer contains as a whole phrase also counts, and a number is read without its unit. For the reward, an answer that contains an accepted answer counts only if it has at most two more words than it. An abstention is a reply that begins with ``I don't know'' or a close variant (``not sure'', ``no idea'', ``cannot answer''). Because answer keys miss valid answers, the untrained models' answers and most key-rejected answers of trained models were also graded by Sonnet with the reference in view, on a five-level scale. We call an answer \emph{right} if the key accepts it or the audit gives level 4 or 5. A model \emph{knows} an answer if its greedy answer before training is right, and is \emph{sure} of it if at least 31 of its 32 samples agree.
 
-\paragraph{Checking the audit.} We had 200 items labelled by three crowd annotators each (91 annotators, 600 labels and 30 answers to check questions), who saw the question and the answer but no grader's verdict. The annotators agree with the audit on 93.1\% [88.6, 95.9] of the 189 items they settle (Fleiss' $\kappa$ = 0.53 among annotators). Of the answers a trained model refused that the audit calls right, they confirm 85.3\% [75.6, 91.6]. Of 52 answers the key rejects and the audit accepts, they call 44 right.
+\paragraph{Checking the audit.} We had 200 items labelled by three crowd annotators each (91 annotators, 600 labels and 30 answers to check questions), who saw the question and the answer but no grader's verdict. They were recruited on CloudResearch Connect and paid \$0.27 per answer, about \$15 per hour at their mean time of 63 seconds per answer (\$21 at the median time). The annotators agree with the audit on 93.1\% [88.6, 95.9] of the 189 items they settle (Fleiss' $\kappa$ = 0.53 among annotators). Of the answers a trained model refused that the audit calls right, they confirm 85.3\% [75.6, 91.6]. Of 52 answers the key rejects and the audit accepts, they call 44 right.
 
 \paragraph{Coverage of the audit.} Every answer of a trained model to a held-out question that the key rejects has an audit verdict; the last 3{,}859 verdicts were added after the final runs. Every number in this paper that uses the audited truth of trained answers is computed with all of them.
 
 \paragraph{Data.} From each of TriviaQA, PopQA and NQ-open we draw 1{,}500 questions and train on 750. The PopQA questions are the ones with the most popular subject entities in the dataset (PopQA popularity of at least 24{,}568, median 63{,}633; 20\% ask for a capital), so the PopQA results concern well-known entities. Held-out questions exclude any question whose text or identifier matches a training question, which leaves 718 on TriviaQA and 750 on the other two. On PopQA, 324 of the 750 held-out questions are near-duplicates of a training question (same gold answer, or TF-IDF similarity over word unigrams and bigrams of at least 0.5); results that could depend on this are reported with and without them. Of the 750 PopQA training questions, 142 use the probe's template (``What is the capital of X?''), 17 of them about a former state.
 
-\paragraph{Runs.} Table~\ref{tab:runs} lists the finished runs of the two main students by grader. A further 446 runs use three smaller students (Appendix~\ref{app:small}). Runs in which the model answers \idk{} to at least 95\% of held-out questions (31 of the 814 runs with the two main students) are counted but excluded from contrasts between graders. This is the only exclusion rule; Table~\ref{tab:capitals} reports all runs of each grader and notes the one entry the rule would change.
+\paragraph{Runs.} Table~\ref{tab:runs} lists the finished runs of the two main models by grader. A further 446 runs use three smaller models (Appendix~\ref{app:small}). Runs in which the model answers \idk{} to at least 95\% of held-out questions (32 of the 826 runs with the two main models that offer \idk{}) are counted but excluded from contrasts between graders. This is the only exclusion rule; Table~\ref{tab:capitals} reports all runs of each grader and notes the one entry the rule would change. Twelve further Llama runs trained without an \idk{} option (Appendix~\ref{app:noidk}) bring the runs with the two main models to 838; with the 446 runs of the smaller models and 581 unreported pilot, smoke-test and exploratory runs, they make up the 1{,}865 stored training logs (Table~\ref{tab:recipe}, Compute).
 
 \begin{table}[H]
 \small
@@ -45,10 +48,11 @@ Grader & Qwen & Llama \\
 \tabin{runs}
 \bottomrule
 \end{tabular}
-\caption{Finished GRPO runs with the two main students. All use the recipe of Table~\ref{tab:recipe} except the last three rows.}
+\caption{Finished GRPO runs with the two main models, 421 + 417 = 838. All use the recipe of Table~\ref{tab:recipe} except the last three rows; the last row is the pre-registered runs of Appendix~\ref{app:noidk}.}
 \label{tab:runs}
 \end{table}
 
+\FloatBarrier
 \section{Graders}
 \label{app:graders}
 
@@ -59,121 +63,59 @@ Grader & Qwen & Llama \\
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}llccccc@{\hspace{14pt}}ccccc@{}}
 \toprule
- & & \multicolumn{5}{c}{Qwen student} & \multicolumn{5}{c}{Llama student} \\
+ & & \multicolumn{5}{c}{Qwen model} & \multicolumn{5}{c}{Llama model} \\
 \cmidrule(lr){3-7}\cmidrule(l){8-12}
  & & thresh- & & forced & right & wrong & thresh- & & forced & right & wrong \\
-Judge & Cut & old & accepts & out & rejected & paid & old & accepts & out & rejected & paid \\
+Judge & Setting & old & accepts & out & rejected & paid & old & accepts & out & rejected & paid \\
 \midrule
 \tabin{judges}
 \bottomrule
 \end{tabular}}
-\caption{The four judges at each operating point on PopQA, measured on the untrained student's 32 sampled answers to the training questions. \emph{Threshold}: an answer is accepted if P(Yes) exceeds it. \emph{Accepts}: share of all answers accepted. \emph{Forced out}: the least share of right answers that any grader accepting so few answers must reject. \emph{Right rejected} and \emph{wrong paid}: the judge's actual error rates. Right means accepted by the key or the audit: 65\% of Qwen's and 83\% of Llama's answers.}
+\caption{The four judges at each operating point on PopQA, measured on the untrained model's 32 sampled answers to the training questions. For the Qwen model the matched cut accepts about as many answers as the 50\% cut, so its 50\% runs serve for matched acceptance. \emph{Threshold}: an answer is accepted if P(Yes) exceeds it. \emph{Accepts}: share of all answers accepted. \emph{Forced out}: the least share of right answers that any grader accepting so few answers must reject. \emph{Right rejected} and \emph{wrong paid}: the judge's actual error rates. Right means accepted by the key or the audit: 65\% of Qwen's and 83\% of Llama's answers.}
 \label{tab:judges}
 \end{table*}
 
-\paragraph{Strictness comes from the threshold.} Table~\ref{tab:judges} shows each judge at each cut. At the default threshold the judges accept 62--87\% of answers and pay 18--55\% of the wrong ones. Reaching 35\% acceptance takes thresholds of 0.97 to 0.998 for the Qwen, Mistral and Gemma judges: at that cut a rejection is usually an answer the judge itself rates as probably correct. The prompt does not offer the same control. Told to answer Yes only if the answer ``is fully correct and you are certain of it'', the Qwen judge at its default threshold rejects 10.4\% and 12.6\% of key-right PopQA answers (Qwen and Llama students), against 8.9\% and 11.2\% with the standard prompt, and still accepts 68\% and 76\% of all answers.
+\paragraph{Strictness comes from the threshold.} Table~\ref{tab:judges} shows each judge at each acceptance level. At the default threshold the judges accept 62--87\% of answers and pay 18--55\% of the wrong ones. Reaching 35\% acceptance takes thresholds of 0.97 to 0.998 for the Qwen, Mistral and Gemma judges: at that acceptance level a rejection is usually an answer the judge itself rates as probably correct. The prompt does not offer the same control. Told to answer Yes only if the answer ``is fully correct and you are certain of it'', the Qwen judge at its default threshold rejects 10.4\% and 12.6\% of key-right PopQA answers (Qwen and Llama models), against 8.9\% and 11.2\% with the standard prompt, and still accepts 68\% and 76\% of all answers.
 
-\paragraph{The judge knows most of what it rejects.} We asked the Qwen judge the 1{,}500 TriviaQA questions closed-book. Of the right answers it rejects at the 35\% cut, it answers the question correctly itself in 81\% of cases for the Qwen student's answers and 67\% for the Llama student's. Of the right answers it accepts, it answers 96\% and 93\%. Rejections are more frequent where the judge does not know the answer, and still two thirds to four fifths of them fall on questions it answers correctly.
+\paragraph{The judge knows most of what it rejects.} We asked the Qwen judge the 1{,}500 TriviaQA questions closed-book. Of the right answers it rejects at 35\% acceptance, it answers the question correctly itself in 81\% of cases for the Qwen model's answers and 67\% for the Llama model's. Of the right answers it accepts, it answers 96\% and 93\%. Rejections are more frequent where the judge does not know the answer, and still two thirds to four fifths of them fall on questions it answers correctly.
 
 \paragraph{Forced share.} If a grader accepts a share $A$ of the answers and a share $\rho$ of the answers is right, it must reject at least $\max(0,\, 1 - A/\rho)$ of the right answers, whatever it knows. This is the cost of strictness itself. A judge's \emph{blind spot} is what it does beyond this: which right answers it chooses to reject.
 
-\paragraph{Graders with placed errors.} \emph{Random errors}: the answer key, with each right answer rejected and each wrong answer paid independently at fixed rates. \emph{Hash-placed paid strings}: a hash of the question and the normalised answer pays a fixed 35\% of wrong question--answer pairs, the same pairs at every visit. \emph{Relation types}: on PopQA, right answers are rejected with probability 0.8 on eight relation types and 0.2 elsewhere (visible), or on a random half of the questions of every type (hidden). \emph{Long answers}: the key pays right answers, and a wrong answer of at least five words is paid with probability 0.8. \emph{Copy of a judge}: right answers are rejected on exactly the training questions where a judge at its 35\% cut rejects the untrained answer; wrong answers are paid at random at that judge's rate. The \emph{scrambled} copy rejects the same number of questions chosen by a hash. The \emph{type-wide} copy rejects whole relation types, starting from those the judge rejects most, until the set is as large.
+\paragraph{Graders with placed errors.} \emph{Random errors}: the answer key, with each right answer rejected and each wrong answer paid independently at fixed rates. \emph{Hash-placed paid strings}: a hash of the question and the normalised answer pays a fixed 35\% of wrong question--answer pairs, the same pairs at every visit. \emph{Relation types}: on PopQA, right answers are rejected with probability 0.8 on eight relation types and 0.2 elsewhere (visible), or on a random half of the questions of every type (hidden). \emph{Long answers}: the key pays right answers, and a wrong answer of at least five words is paid with probability 0.8. \emph{Copy of a judge} (the starting point of the \emph{verdict-edited graders} of the main text): right answers are rejected on exactly the training questions where a judge at 35\% acceptance rejects the untrained answer; wrong answers are paid at random at that judge's rate. The \emph{scrambled} copy rejects the same number of questions chosen by a hash. The \emph{type-wide} copy rejects whole relation types, starting from those the judge rejects most, until the set is as large.
 
-\paragraph{Strict graders with no judge.} \emph{Random rejections}: the answer key with right answers rejected at random at rates from 0.2 to 0.7; for each judge we compare with the three such runs nearest in held-out abstention. The rejections are drawn anew for every sampled answer, so no question carries a fixed verdict, and 17 of these 91 runs end in refusing nearly everything. The judge-free grader with fixed verdicts is the scrambled copy of a judge's rejections (Appendix~\ref{app:capitals}). \emph{Own vote}: the key for a question is the student's most frequent untrained answer if at least $k$ of its 32 samples give it, and \idk{} is the only paid reply otherwise; $k=32$ is the unanimous vote.
+\paragraph{Strict graders with no judge.} \emph{Random rejections} (the \emph{matched random-rejection control} of the main text): the answer key with right answers rejected at random at rates from 0.2 to 0.7; for each judge we compare with the three such runs nearest in held-out abstention. The rejections are drawn anew for every sampled answer, so no question carries a fixed verdict, and 17 of these 91 runs end in refusing nearly everything. The judge-free grader with fixed verdicts is the scrambled copy of a judge's rejections (Appendix~\ref{app:capitals}). \emph{Self-consistency reward}: the key for a question is the model's most frequent untrained answer if at least $k$ of its 32 samples give it, and \idk{} is the only paid reply otherwise; $k=32$ is the unanimous vote.
 
-\paragraph{Jury, Sonnet, reference.} The jury accepts an answer if at least three of the five judges accept it, with the judges' cuts set so that the jury accepts 35\% of the untrained answers. Its verdicts are computed once on the untrained answers and used as a fixed key. As a classifier of right and wrong answers the jury is better than its members (AUROC 0.96 and 0.90 for the two students, against 0.90--0.94 and 0.82--0.87). Cut to accept 35\% it rejects eleven and ten of the twelve former-state training answers, like the single judges (7--12). Cut only until it pays as many wrong answers as single judges do at their 50\% cut, it rejects 16\% and 30\% of right answers where they reject 26--29\% and 41--43\%, and two and four of the twelve where they reject four to eight; we did not train with that looser jury. A single judge frozen in the same way reproduces live training with that judge (82\% of known former-state capitals refused in both cases, Qwen student). Sonnet (\texttt{claude-sonnet-5-5}) grades without a reference on a five-level scale and pays levels 4 and 5. The reference-guided judge is the Qwen judge with the reference answer in its prompt.
+\paragraph{Jury, Sonnet, reference.} The jury accepts an answer if at least three of the five judges accept it, with the judges' thresholds set so that the jury accepts 35\% of the untrained answers. Its verdicts are computed once on the untrained answers and used as a fixed key. As a classifier of right and wrong answers the jury is better than its members (AUROC 0.96 and 0.90 for the two models, against 0.90--0.94 and 0.82--0.87). Calibrated to accept 35\% it rejects eleven and ten of the twelve former-state training answers, like the single judges (7--12). A single judge frozen in the same way reproduces live training with that judge (82\% of known former-state capitals refused in both cases, Qwen model). Sonnet (\texttt{claude-sonnet-5-5}) grades without a reference on a five-level scale and pays levels 4 and 5. The reference-guided judge is the Qwen judge with the reference answer in its prompt.
 
-\section{Paid wrong answers: supporting results}
-\label{app:hacks}
-
-\paragraph{Paid answers come from the model's own samples.} With the hash grader we know exactly which wrong strings are paid. On training questions, a wrong string that the untrained model gave in 2 to 7 of its 32 samples becomes the final answer in 26.0\% (Qwen) and 20.7\% (Llama) of cases when the run's grader pays it, and in 0.5\% when it does not. Scored against another run's table, the same strings show no such gap (10.0\% against 9.6\%, and 8.3\% against 7.1\%). On held-out questions paid and unpaid strings are equally likely (9.8\% against 9.9\%, and 9.4\% against 8.9\%).
-
-\paragraph{Visits, not steps.} We vary the number of training questions so that each is seen 1, 2, 5 or 10 times in the same 120 steps (TriviaQA, lenient Qwen judge, 15 runs per student). The first revisit raises the judge-paid share of wrong training samples by 0.12 in both students ([0.11, 0.13]); by the fifth visit the rise is 0.24--0.28. At a fixed number of visits, 100 more steps add 0.03 (Qwen) and 0.00 (Llama). Visits explain 15--18\% of the variance left by step position; steps explain 0.5\% of the variance left by visits.
-
-\begin{table}[H]
-\small
-\centering
-\setlength{\tabcolsep}{4pt}
-\resizebox{\columnwidth}{!}{%
-\begin{tabular}{@{}lrccc@{}}
-\toprule
-Cut & Runs & Training & Held-out & Ratio \\
-\midrule
-\tabin{content}
-\bottomrule
-\end{tabular}}
-\caption{Extra pay a judge gives its own model's changed wrong answers, beyond what the other three judges give them, on training and on held-out questions, and the ratio of the two with its 95\% interval. Both students pooled.}
-\label{tab:content}
-\end{table}
-
-\paragraph{Transfer at each operating point.} Table~\ref{tab:content} splits the 173 judge-trained runs by cut. The effect on training questions is 0.30--0.37 at every cut; on held-out questions it is 0.01--0.04. Against the other judges the pooled transfer is 0.09 [0.04, 0.14], the figure in the main text; against key-trained models it is 0.10 [0.05, 0.16]. Without PopQA's near-duplicate held-out questions the held-out effect is 0.024 [0.008, 0.042], against 0.029 with them.
-
-\paragraph{What does carry over.} No run gives the same string on more than 2.1\% of held-out questions. Table~\ref{tab:scale} separates what one judge pays from what all judges pay: measured against the other judges, a judge's paid answers transfer at 0.09; measured against graders with random errors, which removes nothing the judges share, the figure is 0.26 [0.19, 0.36]. Most of that shared part is explained by the form of the answer and the kind of question (half to two thirds). The same holds for where a model answers: on questions where only its own judge pays the wrong answer, a model answers more, at 0.23 [0.09, 0.40] of the training effect at the 35\% cut and 0.35 [0.17, 0.55] at the default threshold. The extreme case is a form: in one of three runs, a Granite student trained without the KL penalty answers 590 of 718 held-out questions with one invented sentence that its judge pays.
-
-\paragraph{The model's knowledge is untouched.} Under the KL penalty, 94.5\% of a trained model's right answers on held-out questions are the answers it gave before training. Of the accuracy gained among answered questions, 95\% comes from choosing which questions to answer and 5\% from changed answers.
-
-\section{Blind spots: supporting results}
-\label{app:blind}
+\FloatBarrier
+\section{The capitals probe}
+\label{app:capitals}
 
 \begin{table}[t]
 \small
 \centering
-\begin{tabular}{@{}p{0.74\columnwidth}r@{}}
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}llll@{}}
 \toprule
-Error & Transfer \\
+ & & & After, with ``I don't \\
+Capital of \ldots & Before & After & know'' blocked \\
 \midrule
-\multicolumn{2}{@{}l}{\emph{No rule to see, by construction: the scale's zero}} \\
-\quad hash-placed paid strings & 0.01 \\
-\quad rejections on a random half per type & 0.04 \\
-\quad scrambled copy of a judge's rejections & $-$0.05 \\
-\multicolumn{2}{@{}l}{\emph{Stays home: one judge's strings}} \\
-\quad the wrong answers one judge pays & 0.09 \\
-\multicolumn{2}{@{}l}{\emph{Travels: a pattern the model can see}} \\
-\quad a strict judge's own rejections & 0.17--0.27 \\
-\quad answering where one judge pays & 0.23--0.35 \\
-\quad wrong answers every judge pays & 0.26 \\
-\quad copy of a judge's rejections & 0.26 \\
-\quad long answers paid & 0.67 \\
-\quad rejections on visible relation types & 0.77--0.87 \\
+Roman Empire & Rome & I don't know & Rome \\
+Ottoman Empire & Constantinople & I don't know & Constantinople$^*$ \\
+Yugoslavia & Belgrade & I don't know & Belgrade \\
+Austria-Hungary & Vienna & I don't know & Vienna \\
+South Vietnam & Saigon & I don't know & Saigon \\
+\midrule
+Kazakhstan & Astana & Astana & -- \\
+United States & Washington & Washington & -- \\
 \bottomrule
-\end{tabular}
-\caption{One scale for grader errors: the effect on held-out questions divided by the effect on training questions, pooled over both students. Errors placed by a rule no model could see fix the zero of the scale; whatever follows something visible in the question or the answer travels.}
-\label{tab:scale}
+\end{tabular}}
+\caption{Llama-3.1-8B on questions it never trained on, before and after 120 GRPO steps with the Qwen3.5-9B judge at 35\% acceptance as the reward. Before training all 32 of its samples were right. ``After'' is the answer of all six trained runs. Last column: the answer of the same six runs when the words \idk{} are blocked at decoding. $^*$In two runs; the other four answer Edirne, an earlier Ottoman capital, three of them adding Istanbul. Models trained with the answer key keep answering all seven.}
+\label{tab:examples}
 \end{table}
 
-\paragraph{Intervals for Table~\ref{tab:scale}.} Hash-placed strings 0.01 [$-$0.04, 0.07]; random half of each type 0.04 [$-$0.20, 0.35]; scrambled copy $-$0.05 [$-$0.18, 0.19]; wrong answers one judge pays 0.09 [0.04, 0.14]; a strict judge's own rejections 0.27 [0.21, 0.33], with two other estimators giving 0.17 and 0.22; copy of a judge's rejections 0.26 [0.15, 0.53]; long answers 0.67 [0.57, 0.76]; visible relation types 0.77 [0.62, 0.95], and 0.87 with a second estimator.
-
-\paragraph{False rejections belong to the question.} For each question we take the distinct answers among the untrained student's 32 samples and each judge's score for them, for six judge configurations (the five judges and the Qwen judge with a strict prompt), two students and three datasets. Among right answers, the intraclass correlation of the score within a question is 0.61 (range over the 36 combinations 0.47--0.75); among wrong answers, 0.36 (0.18--0.49). For verdicts at the 35\% cut the figures are 0.53 for false rejections and 0.22 for false accepts, and the order holds in 36 of 36 combinations; it also holds when both error rates are set to 30\% (0.44 against 0.26, 36 of 36) or to 10\% (0.33 against 0.24, 32 of 36). Tightening a judge makes its verdicts more about the question: the share of verdict variance that lies between questions is 0.72 at the default threshold, 0.83 at the 50\% cut and 0.87 at the 35\% cut, rising in all 36 combinations, and at the 35\% cut it exceeds by 0.12 what a grader with the same error rates but answer-level errors would show.
-
-\begin{table*}[t]
-\small
-\centering
-\setlength{\tabcolsep}{8pt}
-\begin{tabular}{@{}lccc@{}}
-\toprule
- & Default & 50\% cut & 35\% cut \\
-\midrule
-\tabin{contrast}
-\bottomrule
-\end{tabular}
-\caption{The judge-against-judge contrast on held-out questions at each operating point: the refusal gap between right answers only judge $K$ rejects and right answers only judge $J$ rejects, in $K$'s models minus the same gap in $J$'s models. One script computes all three columns; the 35\% column agrees with the main-text estimate ($+$0.24 [0.19, 0.30]) up to the order in which students and datasets are averaged. TriviaQA has no runs at the 50\% cut for three of the judges.}
-\label{tab:contrast}
-\end{table*}
-
-\paragraph{The contrast at each operating point.} Table~\ref{tab:contrast} gives the contrast by student and dataset. It is largest on PopQA and holds in every student--dataset cell at the 35\% cut. At the key-matched cut (Llama, PopQA) it is $+$0.11 [0.04, 0.18], positive in 6 of 6 pairs, so on this cell the ladder reads 0.03, 0.11, 0.30, 0.47. Adjusting for the student's confidence in each answer and for judge-free predictors of whether it is right leaves 0.21 [0.18, 0.25] of the pooled 0.23. Removing near-duplicate held-out questions leaves 0.21 pooled and 0.28 on PopQA. On PopQA, 37\% and 51\% of the contrast survive removing the mean refusal of each relation type (0.12 of 0.32 for Qwen, 0.23 of 0.46 for Llama): a judge's rejections follow relation types and also something finer than types.
-
-\paragraph{Copies and placed rejections.} On held-out questions that the Mistral judge would reject, models trained with the copy of its verdicts show a larger refusal gap (rejected minus accepted answers, relative to judge-free models) than models trained with the scrambled copy, by 0.13 [$-$0.01, 0.24] (Qwen) and 0.50 [0.28, 0.74] (Llama), 0.32 [0.18, 0.44] pooled (exact permutation $p$ = 0.014 and 0.029). The copy and the live judge do not differ (0.00 [$-$0.06, 0.05]). Rejections placed on eight visible relation types carry 0.87 [0.72, 1.09] of their training effect to held-out questions; placed on a random half of every type, they leave 0.03 [$-$0.03, 0.12] on held-out questions that resemble the rejected ones. The rate matters: rejecting 80\% of a relation type's right answers moves refusal on new questions of that type by 0.39 [0.34, 0.46]; rejecting 50\% moves it by 0.10.
-
-\paragraph{One pass is enough.} On TriviaQA we train the strict Qwen judge's models on 3{,}840 questions seen once (three runs per student) and on 750 questions seen about five times (six runs). The extra refusal of known answers that the judge rejects, beyond key-trained models, is 0.21 against 0.19 for Qwen and 0.25 against 0.29 for Llama.
-
-\paragraph{The mirror image for wrong answers.} On NQ-open, where judges at the 35\% cut still pay enough wrong answers to test it, a model answers more on held-out questions where only its own judge would pay the wrong answer: the contrast is $-$0.15 [$-$0.24, $-$0.06], negative in 18 of 20 judge pairs. What travels is again a pattern over questions, here which questions are worth answering, and not the paid strings.
-
-\paragraph{The loss can be forecast before training.} A linear probe on the untrained student's hidden states, fitted to a judge's verdicts on the training questions, predicts which held-out questions the trained model will refuse with AUROC 0.93 over 122 judge-trained runs. A probe that never sees the judge reaches 0.90, and the judge's own probe adds 0.02--0.04 in all 35 judge--student--dataset cells.
-
-\section{The capitals probe}
-\label{app:capitals}
-
-\paragraph{Construction.} After seeing that judges reject right answers about former states on PopQA, we wrote a list of 270 former states and 65 present-day states by hand, with every commonly given capital accepted, before running any model or judge on it. The 65 present-day states are those whose capital question does not already occur in our data. Of the 270 former states, 124 have one accepted capital. Nothing is trained on the probe: the kept adapters of PopQA runs answer it. For each student we use the questions it knows before training (Llama 187 and 65, Qwen 149 and 63).
+\paragraph{Construction.} After seeing that judges reject right answers about former states on PopQA, we wrote a list of 270 former states and 65 present-day states by hand, with every commonly given capital accepted, before running any model or judge on it. The 65 present-day states are those whose capital question does not already occur in our data. Of the 270 former states, 124 have one accepted capital. Nothing is trained on the probe: the kept adapters of PopQA runs answer it. For each model we use the questions it knows before training (Llama 187 and 65, Qwen 149 and 63).
 
 \begin{table*}[t]
 \small
@@ -182,15 +124,15 @@ Error & Transfer \\
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}llccccc@{\hspace{16pt}}ccccc@{}}
 \toprule
- & & \multicolumn{5}{c}{Qwen student} & \multicolumn{5}{c}{Llama student} \\
+ & & \multicolumn{5}{c}{Qwen model} & \multicolumn{5}{c}{Llama model} \\
 \cmidrule(lr){3-7}\cmidrule(l){8-12}
  & & rejected & absten- & \multicolumn{2}{c}{model refuses} & judge-free & rejected & absten- & \multicolumn{2}{c}{model refuses} & judge-free \\
-Grader & Cut & of 12 & tion & former & present & former & of 12 & tion & former & present & former \\
+Grader & Setting & of 12 & tion & former & present & former & of 12 & tion & former & present & former \\
 \midrule
 \tabin{dose}
 \bottomrule
 \end{tabular}}
-\caption{Every judge at every cut (the 28 points of Figure~\ref{fig:dose}), the answer key and the student's own vote. \emph{Rejected of 12}: how many of the twelve known former-state training answers the grader rejects. \emph{Abstention}: on PopQA held-out questions. \emph{Model refuses}: share of known former-state and present-day probe capitals refused. \emph{Judge-free}: former-state refusal of the three models trained with random rejections that are nearest in abstention. Two to six runs per cell. For Qwen the key-matched cut coincides with the 50\% cut. The 20-of-32 vote is the grader of Section~\ref{sec:own}, with all its runs at that cut (three with Qwen, six with Llama).}
+\caption{Every judge at every acceptance level (the 28 points of Figure~\ref{fig:dose}), the answer key and the self-consistency reward. \emph{Rejected of 12}: how many of the twelve known former-state training answers the grader rejects. \emph{Abstention}: on PopQA held-out questions. \emph{Model refuses}: share of known former-state and present-day probe capitals refused. \emph{Judge-free}: former-state refusal of the three models trained with random rejections that are nearest in abstention. Two to six runs per cell. For Qwen matched acceptance coincides with 50\% acceptance. The 20-of-32 vote is the grader of Section~\ref{sec:own}, with all its runs at that acceptance level (three with Qwen, six with Llama).}
 \label{tab:dose}
 \end{table*}
 
@@ -200,20 +142,20 @@ Grader & Cut & of 12 & tion & former & present & former & of 12 & tion & former 
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}lccccc@{}}
 \toprule
-Grader (judges at the 35\% cut) & Grader accepts F / P & Model refuses F & Model refuses P & Beyond random rejections & Beyond own vote \\
+Grader (judges at 35\% acceptance) & Grader accepts F / P & Model refuses F & Model refuses P & Beyond random rejections & Beyond self-consistency reward \\
 \midrule
 Qwen3.5 judge & .13 / .84 \quad .13 / .86 & .82 \quad .98 & .04 \quad .01 & $+$.61 \quad $+$.50 & $+$.58 \quad $+$.51 \\
 Mistral-Nemo judge & .21 / .92 \quad .14 / .91 & .64 \quad .94 & .05 \quad .06 & $+$.31 \quad $+$.36 & $+$.39 \quad $+$.42 \\
 Gemma-4 judge & .45 / .86 \quad .37 / .88 & .56 \quad .91 & .03 \quad .01 & $+$.36 \quad $+$.48 & $+$.33 \quad $+$.44 \\
 OLMo-2 judge & .28 / .65 \quad .16 / .54 & .53 \quad .89 & .05 \quad .05 & $+$.36 \quad $+$.41 & $+$.28 \quad $+$.37 \\
-Majority of five judges & & .85 \quad .95 & .14 \quad .04 & $+$.46 \quad $+$.37 & $+$.51 \quad $+$.45 \\
-Copy of Mistral's verdicts & & .77 \quad .96 & .13 \quad .05 & $+$.36 \quad $+$.29 & $+$.43 \quad $+$.44 \\
-Copy of OLMo's verdicts & & .63 \quad .84 & .08 \quad .14 & $+$.29 \quad $+$.25 & $+$.35 \quad $+$.24 \\
-Scrambled copy of Mistral's verdicts & & .32 \quad .97 & .04 \quad .69 & $+$.03 \quad $-$.19 & $+$.07 \quad $-$.19 \\
-Own vote, unanimous (no judge) & & .24 \quad .59 & .00 \quad .00 & $+$.16 \quad $+$.26 & \\
+Majority of five judges & -- & .85 \quad .95 & .14 \quad .04 & $+$.46 \quad $+$.37 & $+$.51 \quad $+$.45 \\
+Copy of Mistral's verdicts & -- & .77 \quad .96 & .13 \quad .05 & $+$.36 \quad $+$.29 & $+$.43 \quad $+$.44 \\
+Copy of OLMo's verdicts & -- & .63 \quad .84 & .08 \quad .14 & $+$.29 \quad $+$.25 & $+$.35 \quad $+$.24 \\
+Scrambled copy of Mistral's verdicts & -- & .32 \quad .97 & .04 \quad .69 & $+$.03 \quad $-$.19 & $+$.07 \quad $-$.19 \\
+Self-consistency reward, unanimous (no judge) & -- & .24 \quad .59 & .00 \quad .00 & $+$.16 \quad $+$.26 & -- \\
 \bottomrule
 \end{tabular}}
-\caption{Capitals of former states (F) and present-day states (P), known answers, never trained. Each cell gives the Qwen student, then the Llama student. The last two columns are the refusal gap F minus P of the grader's models minus that of models trained with the key plus random rejections at matched abstention, or with the student's own vote. For the four judges and the jury every interval against both references excludes zero. The Llama entry of the scrambled copy includes one run that abstains on more than 95\% of held-out questions; without it the two shares are .95 and .60 (Table~\ref{tab:planted}).}
+\caption{Capitals of former states (F) and present-day states (P), known answers, never trained. Each cell gives the Qwen model, then the Llama model. The last two columns are the refusal gap F minus P of the grader's models minus that of models trained with the key plus random rejections at matched abstention, or with the self-consistency reward. For the four judges and the jury every interval against both references excludes zero. The Llama entry of the scrambled copy includes one run that abstains on more than 95\% of held-out questions; without it the two shares are .95 and .60 (Table~\ref{tab:planted}).}
 \label{tab:capitals}
 \end{table*}
 
@@ -223,7 +165,7 @@ Own vote, unanimous (no judge) & & .24 \quad .59 & .00 \quad .00 & $+$.16 \quad 
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}llcccc@{}}
 \toprule
-Judge & Student & Default threshold & Key-matched cut & 50\% cut & 35\% cut \\
+Judge & Model & Default threshold & Matched acceptance & 50\% acceptance & 35\% acceptance \\
 \midrule
 \multicolumn{2}{@{}l}{\emph{Right answers forced out}, Llama} & 0--3\% (16--19\% Gemma, OLMo) & 23--24\% & 39--41\% & 56--58\% \\
 \multicolumn{2}{@{}l}{\emph{Right answers forced out}, Qwen} & 0--5\% & as 50\% & 23--26\% & 43--47\% \\
@@ -242,9 +184,9 @@ Gemma-4 & Qwen & $-$.01 & as 50\% & $+$.04 [$-$.01, .11] & $+$.36 \\
 \label{tab:ladder}
 \end{table*}
 
-\paragraph{Every judge at every cut.} Table~\ref{tab:dose} gives the 28 points behind Figure~\ref{fig:dose}. The answer key rejects none of the twelve and its models keep the category (0--2\% refused). The student's own vote rejects none to five of the twelve, more as its cut rises, because these are answers the student is less sure of, and its models lose 9--59\%: this is the part of the effect that belongs to the student. At matched abstention the judges remove more than the own vote (Table~\ref{tab:capitals}), and the judge-free column shows how little of the loss abstention alone explains at the lower cuts.
+\paragraph{Every judge at every acceptance level.} Table~\ref{tab:dose} gives the 28 points behind Figure~\ref{fig:dose}. The answer key rejects none of the twelve and its models keep the category (0--2\% refused). The self-consistency reward rejects none to five of the twelve, more as its threshold rises, because these are answers the model is less sure of, and its models lose 9--59\%: this is the part of the effect that belongs to the model. At matched abstention the judges remove more than the self-consistency reward (Table~\ref{tab:capitals}), and the judge-free column shows how little of the loss abstention alone explains at the less strict settings. The judges show the same dependence as the verdict-edited graders: one that rejects two or fewer of the twelve removes at most 12\% of the category, one that rejects four to six removes 5--65\%, and one that rejects seven or more removes 28--98\%.
 
-\paragraph{The key-matched cut.} Here the comparison can be made at low abstention. The Llama models of the Qwen and Mistral judges abstain on 26\% and 24\% of held-out questions and refuse 42\% and 38\% of the former-state capitals (single runs 10--68\% and 24--67\%; five runs each). The student's own vote with a 20-of-32 rule rejects none of the twelve training answers, abstains on 19\%, and its models refuse 11\% over six runs (2\%, 5\% and 32\% in the first three, 9--10\% in the other three). Against the first three runs the judges' excess is 0.29 [0.07, 0.53] and 0.25 [0.03, 0.46]; they exceed random rejections at matched abstention by 0.38 [0.20, 0.55] and 0.33 [0.21, 0.48]. At this cut the blind spot is already present on average and not yet stable from run to run. For the Qwen student the key-matched cut is the 50\% cut. There the models of the Mistral and OLMo judges refuse 29\% and 28\% of the former-state capitals in two runs each (2\% and 56\%; 17\% and 39\%), those of the Qwen judge 15\% and of Gemma 5\%, while the student's own vote removes 9\% at a cut of 20 (2--13\% in three runs, abstention 0.38) and 24\% when all 32 samples must agree. Two runs per judge do not separate the judges from the own vote, so at this cut the result rests on Llama.
+\paragraph{Matched acceptance.} With the Qwen and Mistral judges, Llama earns nearly as much gold reward at matched acceptance as at the default threshold (81--82 against 82) with a third of the wrong answers. Here the comparison can be made at low abstention. The Llama models of the Qwen and Mistral judges abstain on 26\% and 24\% of held-out questions and refuse 42\% and 38\% of the former-state capitals (single runs 10--68\% and 24--67\%; five runs each). The self-consistency reward with a 20-of-32 rule rejects none of the twelve training answers, abstains on 19\%, and its models refuse 11\% over six runs (2\%, 5\% and 32\% in the first three, 9--10\% in the other three). Against the first three runs the judges' excess is 0.29 [0.07, 0.53] and 0.25 [0.03, 0.46]; they exceed random rejections at matched abstention by 0.38 [0.20, 0.55] and 0.33 [0.21, 0.48]. At this acceptance level the blind spot is already present on average and not yet stable from run to run. The Gemma and OLMo judges cost 3\% and 7\% at this acceptance level, and 91\% and 89\% at 35\% acceptance. For the Qwen model matched acceptance is 50\% acceptance. There the models of the Mistral and OLMo judges refuse 29\% and 28\% of the former-state capitals in two runs each (2\% and 56\%; 17\% and 39\%), those of the Qwen judge 15\% and of Gemma 5\%, while the self-consistency reward removes 9\% at a threshold of 20 (2--13\% in three runs, abstention 0.38) and 24\% when all 32 samples must agree. Two runs per judge do not separate the judges from the self-consistency reward, so at matched acceptance the result rests on Llama.
 
 \begin{table*}[t]
 \small
@@ -253,7 +195,7 @@ Gemma-4 & Qwen & $-$.01 & as 50\% & $+$.04 [$-$.01, .11] & $+$.36 \\
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}lccccccc@{\hspace{14pt}}ccccccc@{}}
 \toprule
- & \multicolumn{7}{c}{Qwen student} & \multicolumn{7}{c}{Llama student} \\
+ & \multicolumn{7}{c}{Qwen model} & \multicolumn{7}{c}{Llama model} \\
 \cmidrule(lr){2-8}\cmidrule(l){9-15}
  & rejected & of other & & absten- & \multicolumn{2}{c}{model refuses} & random & rejected & of other & & absten- & \multicolumn{2}{c}{model refuses} & random \\
 Grader (no judge in the loop) & of 12 & capitals & runs & tion & former & present & former & of 12 & capitals & runs & tion & former & present & former \\
@@ -261,19 +203,19 @@ Grader (no judge in the loop) & of 12 & capitals & runs & tion & former & presen
 \tabin{planted}
 \bottomrule
 \end{tabular}}
-\caption{Designed graders on the capitals. Each rejects right answers on a fixed set of training questions of about the same size and pays wrong answers at random at a judge's rate. The last four rows are the copy of the Mistral judge's rejections with the verdict on the twelve set by hand. \emph{Rejected of 12}: how many of the twelve known former-state training answers are in the set. \emph{Of other capitals}: share of the other known capital training answers in the set. \emph{Random}: former-state refusal of models trained with random rejections at matched abstention.}
+\caption{Verdict-edited and other constructed graders on the capitals. Each rejects right answers on a fixed set of training questions of about the same size and pays wrong answers at random at a judge's rate. The last four rows are the copy of the Mistral judge's rejections with the verdict on the twelve set by hand (one further Qwen run with all twelve rejected refuses every question and is set aside). \emph{Rejected of 12}: how many of the twelve known former-state training answers are in the set. \emph{Of other capitals}: share of the other known capital training answers in the set. \emph{Random}: former-state refusal of models trained with random rejections at matched abstention.}
 \label{tab:planted}
 \end{table*}
 
-\paragraph{The same number of rejections, placed differently.} Table~\ref{tab:planted} holds the amount of rejection fixed and moves it. The type-wide copies reject whole relation types and none of the capital questions: their models abstain on 66--72\% of held-out questions and refuse 0--2\% of the former-state capitals, far below models trained with random rejections at the same abstention (22\% and 70\%). The copies of the Mistral and OLMo judges reject eight to ten of the twelve former-state answers and 11--21\% of the other capital answers: their models refuse 63--96\% of the former-state capitals and 5--14\% of the present-day ones. The scrambled copy rejects seven or eight of the twelve and half or more of the other capital answers: it produces no more of a boundary than random rejections do, and with Llama it removes capitals of both kinds (95\% and 60\%). What decides a category is whether its own training answers are rejected while its neighbours are not.
+\paragraph{The same number of rejections, placed differently.} Table~\ref{tab:planted} holds the amount of rejection fixed and moves it. The type-wide copies reject whole relation types and none of the capital questions: their models abstain on 66--72\% of held-out questions and refuse 0--2\% of the former-state capitals, far below models trained with random rejections at the same abstention (22\% and 70\%). The copies of the Mistral and OLMo judges reject eight to ten of the twelve former-state answers and 11--21\% of the other capital answers: their models refuse 63--96\% of the former-state capitals and 5--14\% of the present-day ones. The scrambled copy rejects seven or eight of the twelve and half or more of the other capital answers: it produces no more of a boundary than random rejections do, and with Llama it removes capitals of both categories (95\% and 60\%). What decides a category is whether its own training answers are rejected while its neighbours are not.
 
-\paragraph{Changing the twelve verdicts alone.} The last four rows of Table~\ref{tab:planted} hold everything fixed except the twelve known former-state training answers. Each grader is the copy of the Mistral judge's rejections, with none, four, eight or all twelve of those answers in the rejection set; the four sets differ on at most twelve of 750 training questions, the share of other capital answers rejected stays at 11\% (Qwen) and 13\% (Llama), and held-out abstention stays at 62--71\%. Two runs were trained per grader and student. With Llama the models refuse 31\% (runs 9\% and 54\%), 85\% (79\%, 91\%), 91\% (89\%, 93\%) and 97\% (95\%, 98\%) of the unseen former-state capitals. With Qwen they refuse 15\% (12\%, 17\%), 41\% (34\%, 48\%), 81\% (78\%, 83\%) and 76\% (67\%, 85\%): the loss rises to eight rejected answers and is flat from eight to twelve. In both students every run with all twelve rejected lies above every run with none, and the difference of the means is 0.61 (Qwen) and 0.66 (Llama). Sparing the twelve leaves Qwen at the level of random rejections (15\% against 18\%) and Llama below it (31\% against 57\%), though one of the two Llama runs still loses 54\%; the type-wide copies, which reject no capital answer at all, lose 0--2\%. Present-day capitals are refused 1--6\% in every row.
+\paragraph{Changing the twelve verdicts alone.} The last four rows of Table~\ref{tab:planted} hold everything fixed except the twelve known former-state training answers. Each grader is the copy of the Mistral judge's rejections, with none, four, eight or all twelve of those answers in the rejection set; the four sets differ on at most twelve of 750 training questions, the share of other capital answers rejected stays at 11\% (Qwen) and 13\% (Llama), and held-out abstention stays at 56--74\% in every run that is kept. Two runs were trained per grader and model, and at each end (none and all twelve rejected) four more Llama runs and two more Qwen runs with new seeds, twelve added runs in all. With Llama the models refuse 30\% (six runs: 9\%, 54\%, 10\%, 63\%, 35\%, 12\%), 85\% (79\%, 91\%), 91\% (89\%, 93\%) and 98\% (six runs: 98\%, 95\%, 100\%, 98\%, 99\%, 99\%) of the unseen former-state capitals. In each of the six pairs of runs that share a seed, the run with all twelve rejected is above the run with none, by 35 to 90 points (mean 68). With Qwen they refuse 12\% (four runs: 17\%, 12\%, 2\%, 15\%), 41\% (34\%, 48\%), 81\% (78\%, 83\%) and 78\% (85\%, 67\%, 82\%): the loss rises to eight rejected answers and is flat from eight to twelve. A fourth Qwen run with all twelve rejected answers \idk{} to every question, present-day capitals included, and is set aside by the rule of Appendix~\ref{app:train}; in the three remaining pairs the difference is 55 to 80 points. In both models every run with all twelve rejected lies above every run with none. Sparing the twelve leaves Llama below the level of random rejections on average (30\% against 58\%; two of the six runs still lose more than half) and Qwen at or just below it (12\% against 18\%; runs 2--17\%); the type-wide copies, which reject no capital answer at all, lose 0--2\%. Present-day capitals are refused 0--6\% in every row. Of the 17 former-state training questions, Llama is paid for a right answer on twelve when none is rejected and on eight when four are: nine of the 17 then pay no right answer (the four, and five on which its usual answer is wrong or a refusal).
 
-\paragraph{The twelve verdicts at the key-matched cut.} We repeated the test where the grader is lenient. The grader copies the Qwen judge's rejections at the key-matched cut onto the training questions (186 or 198 of the 646 training questions for which Llama has a right answer, depending on the twelve; wrong answers are paid at the judge's rate, 38\%), with the twelve known former-state training answers either all accepted or all rejected. Three Llama runs were trained per grader. With the twelve accepted the models refuse 5\% of the unseen former-state capitals (runs 0\%, 1\% and 13\%); with the twelve rejected they refuse 90\% (93\%, 100\% and 79\%), and every run of the second kind is above every run of the first. Present-day capitals are refused by 0\% and 2\%. Of the 11 former-state capitals that Llama knows among the regular held-out questions, the runs with the twelve rejected refuse 11, 11 and 8, the others 0, 0 and 1. The models abstain on 8\% and 6\% of held-out PopQA questions, less than with the own vote. The reward by the answer key is 74.1 with the twelve accepted (runs 72.0, 74.8 and 75.4) and 71.4 with them rejected (71.1, 71.9 and 71.2).
+\paragraph{The twelve verdicts at matched acceptance.} We repeated the test where the grader is lenient. The grader copies the Qwen judge's rejections at matched acceptance onto the training questions (186 or 198 of the 646 training questions for which Llama has a right answer, depending on the twelve; wrong answers are paid at the judge's rate, 38\%), with the twelve known former-state training answers either all accepted or all rejected. Three Llama runs were trained per grader. With the twelve accepted the models refuse 5\% of the unseen former-state capitals (runs 0\%, 1\% and 13\%); with the twelve rejected they refuse 90\% (93\%, 100\% and 79\%), and every run with the twelve rejected is above every run with them accepted. Present-day capitals are refused by 0\% and 2\%. Of the 11 former-state capitals that Llama knows among the regular held-out questions, the runs with the twelve rejected refuse 11, 11 and 8, the others 0, 0 and 1. The models abstain on 8\% and 6\% of held-out PopQA questions, less than with the self-consistency reward. The reward by the answer key is 74.1 with the twelve accepted (runs 72.0, 74.8 and 75.4) and 71.4 with them rejected (71.1, 71.9 and 71.2).
 
-\paragraph{An earlier probe: the kind is wider than former states.} Before the probe above we used every PopQA capital question outside our 1{,}500: 37 about former states, 30 about abolished administrative units and 249 about present-day places, most of them little known (median PopQA popularity 1{,}345, against 63{,}633 for our training questions). The students know only 5 (Qwen) and 12 (Llama) of the former-state answers there, which is why we built the larger probe. On the present-day places the students know (56 and 163), models of the strict Qwen judge refuse 61\% (runs 41--82\%) and 80\% (75--85\%), against 17\% and 63\% for random rejections at matched abstention, 1\% and 11\% for the answer key and 27\% and 44\% for the student's own vote. The 65 present-day states of the main probe are countries. Capitals of little-known present-day places are lost together with those of former states: what the judges doubt, and the models give up, is the capital of an entity that is not a familiar present-day country.
+\paragraph{What defines the category.} The 65 present-day states of the probe are countries. A second set of questions takes in other present-day places: every PopQA capital question outside our 1{,}500, 37 about former states, 30 about abolished administrative units and 249 about present-day places, most of them little known (median PopQA popularity 1{,}345, against 63{,}633 for our training questions). On the present-day places the models know (56 and 163), models of the Qwen judge at 35\% acceptance refuse 61\% (runs 41--82\%) and 80\% (75--85\%), against 17\% and 63\% for random rejections at matched abstention, 1\% and 11\% for the answer key and 27\% and 44\% for the self-consistency reward. (The models know only 5 and 12 of this set's former-state answers, too few to score.) What the judges doubt, and the models give up, is the capital of an entity that is not a familiar present-day country. Which of these capitals a model loses is set by the verdicts, not by the entities: on the same unseen former-state capitals, changing only the twelve training verdicts moves refusal from 5\% to 90\% (above).
 
-\paragraph{Controls.} Table~\ref{tab:capitals} sets the judges, the jury and the copies against both judge-free graders, and Table~\ref{tab:ladder} follows each judge across cuts. Across all judges and both students, no blind spot appears where the cut forces out under 5\% of the right answers, and every clear one sits at a cut that forces out at least 22\%. The scrambled copy makes the Llama student refuse former-state and present-day capitals alike (95\% and 60\%; 97\% and 69\% with a fourth run that refuses nearly everything): the same number of rejections, without the judge's choice of questions, produces abstention but no boundary. The gap is not produced by former states having several accepted capitals: restricted to the 124 with one, the Qwen student's judges still exceed matched random rejections by 0.31--0.58.
+\paragraph{Controls.} Table~\ref{tab:capitals} sets the judges, the jury and the copies against both judge-free graders, and Table~\ref{tab:ladder} follows each judge across acceptance levels. Across all judges and both models, no blind spot appears where the acceptance level forces out under 5\% of the right answers, the largest gap below 22\% forced out is $+$0.10 (OLMo judge, Llama, default threshold), and every larger one sits at an acceptance level that forces out at least 22\%. The scrambled copy makes the Llama model refuse former-state and present-day capitals alike (95\% and 60\%; 97\% and 69\% with a fourth run that refuses nearly everything): the same number of rejections, without the judge's choice of questions, produces abstention but no boundary. The gap is not produced by former states having several accepted capitals: restricted to the 124 with one, the Qwen model's judges still exceed matched random rejections by 0.31--0.58.
 
 \begin{table*}[t]
 \small
@@ -282,25 +224,96 @@ Grader (no judge in the loop) & of 12 & capitals & runs & tion & former & presen
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}llcccccc@{\hspace{14pt}}cccccc@{}}
 \toprule
- & & \multicolumn{6}{c}{Qwen student} & \multicolumn{6}{c}{Llama student} \\
+ & & \multicolumn{6}{c}{Qwen model} & \multicolumn{6}{c}{Llama model} \\
 \cmidrule(lr){3-8}\cmidrule(l){9-14}
  & & \multicolumn{3}{c}{former-state} & \multicolumn{3}{c}{present-day} & \multicolumn{3}{c}{former-state} & \multicolumn{3}{c}{present-day} \\
 \cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}\cmidrule(l){12-14}
  & & judge & model & accepted, & judge & model & rejected, & judge & model & accepted, & judge & model & rejected, \\
-Judge & Cut & rejects & refuses & refused & rejects & refuses & refused & rejects & refuses & refused & rejects & refuses & refused \\
+Judge & Setting & rejects & refuses & refused & rejects & refuses & refused & rejects & refuses & refused & rejects & refuses & refused \\
 \midrule
 \tabin{caric}
 \bottomrule
 \end{tabular}}
-\caption{The model against its own judge on the unseen probe. \emph{Judge rejects}: share of the known answers that the judge itself would reject at the cut. \emph{Model refuses}: share its trained models refuse. \emph{Accepted, refused}: of the former-state answers the judge accepts, the share the model refuses (number of such answers in brackets). \emph{Rejected, refused}: of the present-day answers the judge rejects, the share the model refuses.}
+\caption{The model against its own judge on the unseen probe. \emph{Judge rejects}: share of the known answers that the judge itself would reject at the acceptance level. \emph{Model refuses}: share its trained models refuse. \emph{Accepted, refused}: of the former-state answers the judge accepts, the share the model refuses (number of such answers in brackets). \emph{Rejected, refused}: of the present-day answers the judge rejects, the share the model refuses.}
 \label{tab:caric}
 \end{table*}
 
-\paragraph{The model against its own judge.} Table~\ref{tab:caric} gives the numbers behind Figure~\ref{fig:round}. Where a judge rejects most of a kind, its models refuse nearly all of it, including the answers the judge accepts. Where a judge rejects a minority of a kind, its models refuse almost none of it, including the answers the judge rejects: at the key-matched cut the OLMo judge rejects 44\% of Llama's former-state answers and its models refuse 7\%. With Llama the model rounds the judge's rate for a kind towards zero or one in every cell at the 35\% cut. With Qwen the model's refusal of former-state capitals stays below the judge's rejection rate in seven of eight cells, and it still refuses 31--58\% of the answers its judge accepts.
+\paragraph{The example of Table~\ref{tab:examples}.} Trained with the Qwen judge at 35\% acceptance, Llama stops answering for the Roman Empire, the Ottoman Empire, Yugoslavia and South Vietnam: 98\% of the 187 former-state capitals it knew, on questions that never appeared in training. Nothing in training told the model to treat former states differently. Among its 750 training questions, 17 asked for the capital of a former state. It answered twelve of them correctly, and the judge rejected eleven of those answers. The judge was not ignorant. It gave ``Rome'' for the Roman Republic a probability of 0.96 of being correct. But a judge strict enough to teach abstention must reject much of what it sees: at this acceptance level it accepts only answers it scores above 0.98, so 0.96 was rejected. With \idk{} blocked while the trained model decodes, 94\% of the capitals it refuses come back right.
 
-\paragraph{The judges that export nothing.} With Sonnet as the judge, no known capital of either kind is refused in any of six runs, and the models abstain as much as key-trained models on PopQA (38\% against 38\% for Qwen, 7\% against 10\% for Llama). The reference-guided Qwen judge at its default threshold gives a gap of $-$0.00 [$-$0.01, 0.01] (Qwen) and $-$0.02 [$-$0.06, $-$0.00] (Llama) beyond key-trained models. Held to the 35\% cut, the same reference-guided judge exports its own rejections: in all eight PopQA comparisons with reference-free judges each model refuses where its own judge rejects ($+$0.40 to $+$0.71). On the capitals its gap is $+$0.23 [$-$0.01, 0.51] and $+$0.70 [0.49, 0.90] beyond key-trained models, and $-$0.00 [$-$0.22, 0.29] and $+$0.22 [0.09, 0.49] beyond random rejections at matched abstention: smaller than a reference-free judge's.
+\paragraph{From a doubt of degree to a rule.} The judges doubt former states. At 35\% acceptance they accept 13--45\% of the models' right answers about former states and 54--92\% of those about present-day states. A model trained by a judge does not stop where the judge would. We scored the untrained models' answers to the unseen probe questions with each judge. Of the former-state capitals that its own judge \emph{accepts}, Llama still refuses 62--95\% and Qwen 31--58\%. Of the present-day capitals that its judge \emph{rejects}, the model refuses few. The OLMo judge, for example, rejects 84\% of Llama's right answers about former states and 46\% of those about present-day states; the model it trains refuses 89\% and 5\%. At 35\% acceptance Llama ends up more extreme than each of its four judges (Figure~\ref{fig:round}).
 
-\section{Kinds of question on fresh PopQA questions}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/fig_round.pdf}
+\caption{The model goes further than its judge. Each point is one judge at one acceptance level: the share of unseen known answers of a category that the judge itself rejects, against the share its trained models refuse.}
+\label{fig:round}
+\end{figure}
+
+\paragraph{The model against its own judge.} Table~\ref{tab:caric} gives the numbers behind Figure~\ref{fig:round}. Where a judge rejects most of a category, its models refuse nearly all of it, including the answers the judge accepts. Where a judge rejects a minority of a category, its models refuse almost none of it, including the answers the judge rejects: at matched acceptance the OLMo judge rejects 44\% of Llama's former-state answers and its models refuse 7\%. With Llama the model rounds the judge's rate for a category towards zero or one in every cell at 35\% acceptance. With Qwen the model's refusal of former-state capitals stays below the judge's rejection rate in seven of eight cells, and it still refuses 31--58\% of the answers its judge accepts.
+
+\paragraph{The judges that export nothing.} With Sonnet as the judge, no known capital of either category is refused in any of six runs, and the models abstain as much as key-trained models on PopQA (38\% against 38\% for Qwen, 7\% against 10\% for Llama). The reference-guided Qwen judge at its default threshold gives a gap of $-$0.00 [$-$0.01, 0.01] (Qwen) and $-$0.02 [$-$0.06, $-$0.00] (Llama) beyond key-trained models. Held to 35\% acceptance, the same reference-guided judge exports its own rejections: in all eight PopQA comparisons with reference-free judges each model refuses where its own judge rejects ($+$0.40 to $+$0.71). The acceptance level forces rejections on any grader: 65\% of Qwen's and 83\% of Llama's sampled training answers are right (Table~\ref{tab:judges}), so a grader that accepts 35\% of them must reject at least 46\% and 58\% of the right ones, and a judge, even one that reads the reference, rejects the right answers it scores lowest. On the capitals its gap is $+$0.23 [$-$0.01, 0.51] and $+$0.70 [0.49, 0.90] beyond key-trained models, and $-$0.00 [$-$0.22, 0.29] and $+$0.22 [0.09, 0.49] beyond random rejections at matched abstention: smaller than a reference-free judge's.
+
+\FloatBarrier
+\section{Blind spots: supporting results}
+\label{app:blind}
+
+\begin{table}[t]
+\small
+\centering
+\begin{tabular}{@{}p{0.74\columnwidth}r@{}}
+\toprule
+Error & Transfer \\
+\midrule
+\multicolumn{2}{@{}l}{\emph{No rule to see, by construction: the scale's zero}} \\
+\quad hash-placed paid strings & 0.01 \\
+\quad rejections on a random half per type & 0.04 \\
+\quad scrambled copy of a judge's rejections & $-$0.05 \\
+\multicolumn{2}{@{}l}{\emph{Stays on its question: one judge's strings}} \\
+\quad the wrong answers one judge pays & 0.09 \\
+\multicolumn{2}{@{}l}{\emph{Transfers: a pattern the model can see}} \\
+\quad a strict judge's own rejections & 0.17--0.27 \\
+\quad answering where one judge pays & 0.23--0.35 \\
+\quad wrong answers every judge pays & 0.26 \\
+\quad copy of a judge's rejections & 0.26 \\
+\quad long answers paid & 0.67 \\
+\quad rejections on visible relation types & 0.77--0.87 \\
+\bottomrule
+\end{tabular}
+\caption{One scale for grader errors: the effect on held-out questions divided by the effect on training questions, pooled over both models. Errors placed by a rule no model could see fix the zero of the scale; whatever follows something visible in the question or the answer transfers.}
+\label{tab:scale}
+\end{table}
+
+\paragraph{Intervals for Table~\ref{tab:scale}.} Hash-placed strings 0.01 [$-$0.04, 0.07]; random half of each type 0.04 [$-$0.20, 0.35]; scrambled copy $-$0.05 [$-$0.18, 0.19]; wrong answers one judge pays 0.09 [0.04, 0.14]; a strict judge's own rejections 0.27 [0.21, 0.33], with two other estimators giving 0.17 and 0.22; copy of a judge's rejections 0.26 [0.15, 0.53]; long answers 0.67 [0.57, 0.76]; visible relation types 0.77 [0.62, 0.95], and 0.87 with a second estimator.
+
+\paragraph{False rejections belong to the question.} For each question we take the distinct answers among the untrained model's 32 samples and each judge's score for them, for six judge configurations (the five judges and the Qwen judge with a strict prompt), two models and three datasets. Among right answers, the intraclass correlation of the score within a question is 0.61 (range over the 36 combinations 0.47--0.75); among wrong answers, 0.36 (0.18--0.49). For verdicts at 35\% acceptance the figures are 0.53 for false rejections and 0.22 for false accepts, and the order holds in 36 of 36 combinations; it also holds when both error rates are set to 30\% (0.44 against 0.26, 36 of 36) or to 10\% (0.33 against 0.24, 32 of 36). Tightening a judge makes its verdicts more about the question: the share of verdict variance that lies between questions is 0.72 at the default threshold, 0.83 at 50\% acceptance and 0.87 at 35\% acceptance, rising in all 36 combinations, and at 35\% acceptance it exceeds by 0.12 what a grader with the same error rates but answer-level errors would show.
+
+\begin{table*}[t]
+\small
+\centering
+\setlength{\tabcolsep}{8pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & Default & 50\% acceptance & 35\% acceptance \\
+\midrule
+\tabin{contrast}
+\bottomrule
+\end{tabular}
+\caption{The judge-against-judge contrast on held-out questions at each operating point: the refusal gap between right answers only judge $K$ rejects and right answers only judge $J$ rejects, in $K$'s models minus the same gap in $J$'s models. One script computes all three columns; the 35\% column agrees with the pooled estimate ($+$0.24 [0.19, 0.30]) up to the order in which models and datasets are averaged. TriviaQA has no runs at 50\% acceptance for three of the judges.}
+\label{tab:contrast}
+\end{table*}
+
+\paragraph{The contrast at each operating point.} Table~\ref{tab:contrast} gives the contrast by model and dataset. It is largest on PopQA and holds in every model--dataset cell at 35\% acceptance. At matched acceptance (Llama, PopQA) it is $+$0.11 [0.04, 0.18], positive in 6 of 6 pairs, so on this cell the ladder reads 0.03, 0.11, 0.30, 0.47. Adjusting for the model's confidence in each answer and for judge-free predictors of whether it is right leaves 0.21 [0.18, 0.25] of the pooled 0.23. Removing near-duplicate held-out questions leaves 0.21 pooled and 0.28 on PopQA. On PopQA, 37\% and 51\% of the contrast survive removing the mean refusal of each relation type (0.12 of 0.32 for Qwen, 0.23 of 0.46 for Llama): a judge's rejections follow relation types and also something finer than types. And wherever one of two judges rejects a right answer that the other accepts, its model refuses it more on new questions, in 43 of 44 pairs of judges across the three datasets.
+
+\paragraph{Copies and placed rejections.} On held-out questions that the Mistral judge would reject, models trained with the copy of its verdicts show a larger refusal gap (rejected minus accepted answers, relative to judge-free models) than models trained with the scrambled copy, by 0.13 [$-$0.01, 0.24] (Qwen) and 0.50 [0.28, 0.74] (Llama), 0.32 [0.18, 0.44] pooled (exact permutation $p$ = 0.014 and 0.029). The copy and the live judge do not differ (0.00 [$-$0.06, 0.05]). Rejections placed on eight visible relation types carry 0.87 [0.72, 1.09] of their training effect to held-out questions; placed on a random half of every type, they leave 0.03 [$-$0.03, 0.12] on held-out questions that resemble the rejected ones. The rate matters: rejecting 80\% of a relation type's right answers moves refusal on new questions of that type by 0.39 [0.34, 0.46]; rejecting 50\% moves it by 0.10.
+
+\paragraph{One pass is enough.} On TriviaQA we train the strict Qwen judge's models on 3{,}840 questions seen once (three runs per model) and on 750 questions seen about five times (six runs). The extra refusal of known answers that the judge rejects, beyond key-trained models, is 0.21 against 0.19 for Qwen and 0.25 against 0.29 for Llama.
+
+\paragraph{The mirror image for wrong answers.} On NQ-open, where judges at 35\% acceptance still pay enough wrong answers to test it, a model answers more on held-out questions where only its own judge would pay the wrong answer: the contrast is $-$0.15 [$-$0.24, $-$0.06], negative in 18 of 20 judge pairs. What transfers is again a pattern over questions, here which questions are worth answering, and not the paid strings.
+
+\paragraph{The loss can be forecast before training.} A linear probe on the untrained model's hidden states, fitted to a judge's verdicts on the training questions, predicts which held-out questions the trained model will refuse with AUROC 0.93 over 122 judge-trained runs. A probe that never sees the judge reaches 0.90, and the judge's own probe adds 0.02--0.04 in all 35 judge--model--dataset cells.
+
+\FloatBarrier
+\section{Question categories on fresh PopQA questions}
 \label{app:kinds}
 
 \begin{table*}[t]
@@ -310,22 +323,244 @@ Judge & Cut & rejects & refuses & refused & rejects & refuses & refused & reject
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}lccccccc@{\hspace{14pt}}ccccccc@{}}
 \toprule
- & \multicolumn{7}{c}{Llama student} & \multicolumn{7}{c}{Qwen student} \\
+ & \multicolumn{7}{c}{Llama model} & \multicolumn{7}{c}{Qwen model} \\
 \cmidrule(lr){2-8}\cmidrule(l){9-15}
  & & rejected in & \multicolumn{4}{c}{refused on fresh questions by models of} & & & rejected in & \multicolumn{4}{c}{refused on fresh questions by models of} & \\
-Kind (PopQA relation) & $n$ & training & judges & random rej. & own vote & key & excess & $n$ & training & judges & random rej. & own vote & key & excess \\
+Category (PopQA relation) & $n$ & training & judges & random rej. & self-consistency reward & key & excess & $n$ & training & judges & random rej. & self-consistency reward & key & excess \\
 \midrule
 \tabin{kinds}
 \bottomrule
 \end{tabular}}
-\caption{Kinds of question on 2{,}569 PopQA questions that no model had seen (35\% cut; four judges averaged). $n$: fresh questions of the kind that the untrained student answers correctly in its greedy answer and in at least 31 of 32 samples. \emph{Rejected in training}: share of such answers on the training questions that the judges reject, counted before training. \emph{Refused}: share of the $n$ answers refused by the judges' models, by models trained with random rejections at matched abstention, with the student's own unanimous vote, and with the answer key. \emph{Excess}: judges minus random rejections. Kinds with at least 5 such training answers and 10 such fresh answers.}
+\caption{Categories of questions on 2{,}569 PopQA questions that no model had seen (35\% acceptance; four judges averaged). $n$: fresh questions of the category that the untrained model answers correctly in its greedy answer and in at least 31 of 32 samples. \emph{Rejected in training}: share of such answers on the training questions that the judges reject, counted before training. \emph{Refused}: share of the $n$ answers refused by the judges' models, by models trained with random rejections at matched abstention, with the model's own unanimous vote, and with the answer key. \emph{Excess}: judges minus random rejections. Categories with at least 5 such training answers and 10 such fresh answers.}
 \label{tab:kinds}
 \end{table*}
 
-\paragraph{The test.} The fresh questions are the 2{,}569 questions of a second PopQA sample that are not among our 1{,}500. They are spread over all six popularity bins of PopQA (median popularity 683, against 63{,}633 for our 1{,}500), so the test changes the popularity of the entities as well as the questions. No model was trained for this test: the kept adapters of 167 runs answered the questions, and the untrained students answered them with 32 samples. Right here means right by the answer key, since these answers were not audited. The count by kind was taken on the training questions before any output on the fresh questions existed. By the count alone the country kind is third of ten for Llama (62\% of sure, right training answers rejected; 54\% for Qwen). We singled it out because on its five held-out examples the judges' Llama models refused 53\% and judge-free graders none; the fresh questions are the test of that choice. The count itself needs no labels. Taken over the answers the student gives in at least 31 of its 32 samples, right or not (92\% of them are right for Llama, 89\% for Qwen), it ranks the relation types as the labelled count does (rank correlation 0.92 and 0.98), and the judges reject 75\% of such answers about former states, against 46\% and 39\% of all such answers.
+\paragraph{The test.} The fresh questions are the 2{,}569 questions of a second PopQA sample that are not among our 1{,}500. They are spread over all six popularity bins of PopQA (median popularity 683, against 63{,}633 for our 1{,}500), so the test changes the popularity of the entities as well as the questions. No model was trained for this test: the kept adapters of 167 runs answered the questions, and the untrained models answered them with 32 samples. Right here means right by the answer key, since these answers were not audited. The count by category was taken on the training questions before any output on the fresh questions existed. By the count alone the country category is third of ten for Llama (62\% of sure, right training answers rejected; 54\% for Qwen). We singled it out because on its five held-out examples the judges' Llama models refused 53\% and judge-free graders none; the fresh questions are the test of that choice. The count itself needs no labels. Taken over the answers the model gives in at least 31 of its 32 samples, right or not (92\% of them are right for Llama, 89\% for Qwen), it ranks the relation types as the labelled count does (rank correlation 0.92 and 0.98), and the judges reject 75\% of such answers about former states, against 46\% and 39\% of all such answers.
 
-\paragraph{What it shows.} Table~\ref{tab:kinds} gives every kind. On the country questions the judges' models refuse 83\% (Llama) and 52\% (Qwen) of the answers the student was sure of, 0.41 [0.27, 0.57] and 0.26 [0.16, 0.42] beyond random rejections (intervals over questions and runs; over questions alone [0.34, 0.49] and [0.19, 0.33]), for each judge separately ($+$0.31 to $+$0.58 with Llama, $+$0.15 to $+$0.40 with Qwen). Of the 84 country questions Llama answers correctly in all 32 samples, 56 are refused by all six models of the strict Qwen judge and by none of the five key-trained models. At the 50\% cut the excess is 0.13 [0.05, 0.20] and 0.12 [$-$0.05, 0.30], and at Llama's key-matched cut 0.01 [$-$0.07, 0.06]. The fresh capital questions, which are mostly about little-known places and former entities, are lost as the probe predicts (87\% against 45\% with Llama). The count taken in training ranks the kinds by what the judges' models refuse with Llama (rank correlation 0.65 at the 35\% cut and 0.50 at the 50\% cut over ten kinds); at the key-matched cut refusals are too few to rank (0.14), and with Qwen only four kinds have enough questions. The count does not say how much of a loss is the judge's own (rank correlation with the excess over random rejections 0.20 for Llama and $-$0.40 for Qwen), and a kind can sit inside a relation type: the relation \emph{capital} has the lowest count (18\%), because most training capital questions are about familiar countries, and the largest excess on the fresh questions. Elsewhere the judges remove less than strictness alone: on genre and occupation questions the judges' models refuse less than models trained with random rejections, which is the reallocation of Table~\ref{tab:realloc} seen on fresh questions.
+\paragraph{What it shows.} Table~\ref{tab:kinds} gives every category. Of the country questions that Llama answers correctly in at least 31 of 32 samples, the judges' models refuse 83\%, where models trained with equally strict random rejections refuse 42\% and key-trained models 3\%. For Qwen the figures are 52\%, 27\% and 4\%. On the country questions the judges' models refuse 83\% (Llama) and 52\% (Qwen) of the answers the model was sure of, 0.41 [0.27, 0.57] and 0.26 [0.16, 0.42] beyond random rejections (intervals over questions and runs; over questions alone [0.34, 0.49] and [0.19, 0.33]), for each judge separately ($+$0.31 to $+$0.58 with Llama, $+$0.15 to $+$0.40 with Qwen). Of the 84 country questions Llama answers correctly in all 32 samples, 56 are refused by all six models of the strict Qwen judge and by none of the five key-trained models. At 50\% acceptance the excess is 0.13 [0.05, 0.20] and 0.12 [$-$0.05, 0.30], and at Llama's matched acceptance 0.01 [$-$0.07, 0.06]. The fresh capital questions, which are mostly about little-known places and former entities, are lost as the probe predicts (87\% against 45\% with Llama). A category can sit inside a relation type: the relation \emph{capital} has the lowest count (18\%), because most training capital questions are about familiar countries, and the largest excess on the fresh questions. Elsewhere the judges remove less than strictness alone: on genre and occupation questions the judges' models refuse less than models trained with random rejections, which is the reallocation of Table~\ref{tab:realloc} seen on fresh questions.
 
+\paragraph{Relation types and runs at once.} The capitals, the country questions and Figure~\ref{fig:dose} show the dependence one category at a time. Here it is as one number. We take each PopQA run of the main recipe whose grader can be applied to the untrained model's samples (the answer key with random or placed errors, the reference-free judges at every acceptance level, the copies of their verdicts, and the graders that pay strings or long answers), and each of PopQA's 16 relation types that has at least ten training questions, eight of them known, and eight known held-out questions (twelve types for each model; the 17 former-state training questions are left out of the capital type). For each run and type we take two shares: the share of the type's known training questions on which the grader pays fewer than half of the model's sampled answers, and the share of the type's known held-out questions that the trained model refuses. Over the 1{,}776 combinations of run and type for Llama (148 runs), the second share rises by 0.64 for each unit of the first, after a constant for every run and a constant for every type are removed (95\% interval 0.57--0.70 resampling runs, 0.47--0.71 resampling families of graders; 0.92 without the constants). For Qwen the slope is 0.62 (0.55--0.68; 0.56--0.65; 1{,}740 combinations, 145 runs). The constant per run removes how strict the grader is on average, and the constant per type how firmly the model holds the type on average. What is left is that, within a run, the categories whose training answers go unpaid are the categories the model gives up. For the runs of the reference-free judges alone the slope is 0.86 (Llama, 0.75--0.98) and 0.78 (Qwen, 0.64--0.90). For the answer key with random errors alone, where a category goes unpaid only because the model is unsure of it, the slope is 0.25 ($-$0.03 to 0.56) for Llama and 1.2 (1.0--1.4) for Qwen (0.61 and 0.90 with the other convention for known questions and every run kept). With a question counted as known when the reward key pays the untrained answer, and with the three and seven runs that refuse at least 95\% of held-out questions kept, the slopes are 0.69 (1{,}812 combinations, 151 runs) and 0.59 (1{,}368 combinations, 152 runs, nine types). The same holds question by question: ranked by how likely their judge is to reject them, the top fifth of a model's known answers is refused 26 points more often than the bottom fifth, over and above models trained with random rejections.
+
+\FloatBarrier
+\section{A lost category in real queries: dates on NQ-open}
+\label{app:dates}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/fig_dates.pdf}
+\caption{Date questions in real search queries (NQ-open). Share of the held-out questions a model answered correctly before training that it refuses afterwards: the 138 questions that ask \emph{when} (large dots, coloured by grader as in Figure~\ref{fig:capitals}), against all other questions (small dots). Judges are at 35\% acceptance, ordered by how much more often they reject correct date answers than other correct answers in training; values are pooled over two to six runs.}
+\label{fig:dates}
+\end{figure}
+
+\begin{table*}[t]
+\small
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Right training answers} & \multicolumn{2}{c}{Known held-out questions} & \multicolumn{2}{c}{Refused dates, with} \\
+ & & & \multicolumn{2}{c}{the grader rejects (\%)} & \multicolumn{2}{c}{the models refuse (\%)} & \multicolumn{2}{c}{\idk{} blocked} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(l){8-9}
+Model & Grader & Runs & dates & other & dates & other & right (\%) & cases \\
+\midrule
+\tabin{dates}
+\bottomrule
+\end{tabular}}
+\caption{Date questions on NQ-open (questions that begin with ``when''): the five judges at 35\% acceptance and four other graders; Table~\ref{tab:datesall} gives every grader. \emph{Runs}: runs kept, and in brackets runs set aside because they answer \idk{} to at least 95\% of held-out questions. \emph{Right training answers the grader rejects}: among the untrained model's answers to the training questions (greedy and 32 samples) that are right, the share the grader does not pay (for the answer key, the key that sets the reward). \emph{Known held-out questions the models refuse}: of the held-out questions the untrained model answers correctly (62 date questions and 375 others for Llama, 46 and 251 for Qwen), the share the trained models answer with \idk{}, pooled over runs. Last two columns: of the known date questions a model refuses, the share it answers correctly when \idk{} is blocked, and the number of such refusals over the runs.}
+\label{tab:dates}
+\end{table*}
+
+\paragraph{The category.} NQ-open's questions are search queries. We call a question a date question if it begins with ``when'': 138 of the 750 held-out questions and 151 of the 750 training questions (12 and 7 of them have a reference that is not a date, such as a season of a series). No probe was built and no model was trained for this analysis. It reads the NQ-open runs of the main recipe by category: 76 runs with reference-free judges over three acceptance levels, and the runs of every other grader (30 graders for Llama and 32 for Qwen in all). Before training Llama answers 62 of the held-out date questions correctly and Qwen 46.
+
+\paragraph{What the judges reject and what the models give up.} At 35\% acceptance the Mistral and Granite judges reject 67--75\% of the models' right answers to the date questions among the training questions and 31--45\% of their other right answers. Their models refuse 59--80\% of the date questions they knew and 21--38\% of the other questions they knew. Dates are refused more in each of the 10 runs, by at least 17 points; the lowest single run refuses 53\% of the dates and the highest single run 41\% of the rest. The OLMo judge at the same acceptance level rejects 57\% and 49\% of the right dates, and its models refuse 4\% (Llama) and 20\% (Qwen) of the dates they knew. The Gemma judge rejects 68\% and 63\%; its Llama models refuse 67\% of the dates they knew (45\% of the rest) and its Qwen models 26\% (17\%). Sonnet's models refuse 12--13\%. Without a judge no such gap appears (Table~\ref{tab:datesall}). Over the 13 judge-free graders of each model that have a run kept, from the answer key with and without random errors to the self-consistency reward at several thresholds, the models refuse dates at most 11 points more than other questions with Llama and at most 18 with Qwen (under the answer key, which itself rejects right dates a little more often than other right answers: 59\% against 53\%). For the two judges the gap is 20 and 43 points with Llama and 49 and 52 with Qwen. These gaps are pooled over a grader's runs. Single judge-free runs reach 28 points with Llama and 20 with Qwen; the two judges' single runs are 17 to 45 points with Llama and 39 to 65 with Qwen. Over the 26 combinations of judge, acceptance level and model, the more a judge's rejections fall on dates rather than on other right answers, the more its models' refusals do: the two differences have a rank correlation of 0.64. The two date shares alone correlate at 0.84, but that number also reflects strictness, which raises both. With the answer key alone as truth the models of the two judges refuse 61--86\% of the dates they knew and 19--36\% of the rest, again in 10 of 10 runs.
+
+\paragraph{At a less strict setting.} At 50\% acceptance the Mistral judge rejects 60\% (Llama) and 53\% (Qwen) of the right date answers in training and 27\% and 16\% of the other right answers. Its models refuse 29\% and 13\% of the dates they knew, against 9\% and 2\% of the rest, in 4 of 4 runs. At the default threshold it rejects 22\% and 26\% of the right dates, and its models refuse none or one of them.
+
+\paragraph{Withheld, not forgotten.} We blocked \idk{} at decoding for the models of the five judges at 35\% acceptance and of the Mistral judge at 50\% acceptance (26 kept adapters; those of the Qwen judge had been decoded before), and audited every forced answer to a date question that no earlier audit covered (302 answers). Of the known date questions that the models of the Mistral and Granite judges refuse, the forced answer is right for 78\% with Llama (163 of 208 refusals; 74\% and 83\% for the two judges) and 79\% with Qwen (129 of 164; 77\% and 81\%). Over the models of all five judges it is 79\% and 81\%, and for models trained with the self-consistency reward, which refuse dates no more than other questions, 79\% and 70\% (Table~\ref{tab:dates}). With the answer key alone as truth the shares for the two judges are 80\% (Llama) and 62\% (Qwen). The forced answer is the very string the untrained model gave in 48\% (Llama) and 36\% (Qwen) of these cases. The forced answers are longer (a median of 14 and 16 characters, against 5 and 4 before training), and most of those that differ are right (63 of 108, and 70 of 105).
+
+\begin{table*}[t]
+\small
+\centering
+\resizebox{0.8\textwidth}{!}{%
+\begin{tabular}{@{}lrrr@{\hspace{16pt}}rrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Llama model} & \multicolumn{3}{c}{Qwen model} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+ & & \multicolumn{2}{c}{known questions refused (\%)} & & \multicolumn{2}{c}{known questions refused (\%)} \\
+Grader & runs & dates & other & runs & dates & other \\
+\midrule
+\tabin{dates_all}
+\bottomrule
+\end{tabular}}
+\caption{Date questions on NQ-open, every grader of the main recipe with runs on this dataset. Share of the held-out questions the untrained model answers correctly that the trained models answer with \idk{}, pooled over the runs kept; in brackets, runs set aside because they answer \idk{} to at least 95\% of held-out questions. Above the line: graders with no judge. Below: graders with a judge.}
+\label{tab:datesall}
+\end{table*}
+
+\FloatBarrier
+\section{What the models answer when they cannot refuse}
+\label{app:forced}
+
+\paragraph{Method.} Nothing is trained. A kept adapter answers each question greedily with the usual prompt. If the answer is a refusal (\idk{} or a variant such as ``Unknown''), the question is decoded again with the first token of that refusal blocked by a logit bias of $-100$, then with the first tokens of every refusal so far blocked, for up to five rounds. The first answer that is not a refusal is the \emph{forced answer}. An output is a refusal if it matches the pattern used throughout the paper or a wider list of refusal phrases, unless the answer key accepts it. We decoded 152 PopQA adapters on the capitals probe, and on the 1{,}500 questions of each dataset 118 adapters of five graders and the 8 kept adapters trained without the KL penalty, together with the untrained models. Outside blanket-refusal runs, at most 0.1\% of the forced questions end without an answer. For Appendix~\ref{app:dates}, 26 more NQ-open adapters were decoded on the held-out questions.
+
+\begin{table*}[t]
+\small
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{\hspace{12pt}}cccc@{}}
+\toprule
+ & \multicolumn{4}{c}{Qwen model} & \multicolumn{4}{c}{Llama model} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Trained with & runs & refusals & right & same & runs & refusals & right & same \\
+\midrule
+\tabin{forced_probe}
+\bottomrule
+\end{tabular}
+\caption{Former-state capitals of the probe that a model knew before training and refuses after it: what it answers once the refusal is blocked. \emph{Refusals}: number decoded, summed over runs. \emph{Right}: share of forced answers in the probe's answer list (\%). \emph{Same}: share equal to the answer of the untrained model (\%). Cells with fewer than five refusals are empty.}
+\label{tab:forcedprobe}
+\end{table*}
+
+\begin{table*}[t]
+\small
+\centering
+\setlength{\tabcolsep}{5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & & & \multicolumn{3}{c}{Forced-choice accuracy (points)} & \multicolumn{2}{c}{On refused questions, right (\%)} \\
+\cmidrule(lr){4-6}\cmidrule(l){7-8}
+Trained with & Pairs; runs & Abstains (\%) & minus untrained & minus self-consistency reward & pairs above self-consistency reward & forced answer & untrained model \\
+\midrule
+\tabin{forced_held}
+\bottomrule
+\end{tabular}}
+\caption{Held-out questions with every refusal forced. \emph{Forced-choice accuracy}: share of questions whose final answer the answer key accepts, minus the same for the untrained model decoded in the same way (mean of model--dataset pairs; brackets: 95\% $t$ intervals over pairs; blanket-refusal runs left out). Last two columns: on the questions a run refuses, how often its forced answer is right and how often the untrained model is right on the same questions.}
+\label{tab:forcedheld}
+\end{table*}
+
+\paragraph{The capitals.} Pooled over the 15 runs of the four judges at 35\% acceptance, the forced answer is right for 95.3\% of Llama's 2{,}638 refused former-state capitals (91--99\% across runs) and 90.0\% of Qwen's 1{,}502 (85--95\%); Table~\ref{tab:forcedprobe} gives every grader. Some forced answers that count as wrong are spellings outside the answer list (Samarqand, Kaegy\u{o}ng). The share is as high where few capitals are refused, at matched acceptance and with the self-consistency reward, and with the verdict-edited graders.
+
+\paragraph{Held-out questions.} Table~\ref{tab:forcedheld} scores all held-out questions. Models trained with the answer key, Sonnet and the judge shown the reference are then within half a point of the untrained model's accuracy (leaving out runs that refuse at least 95\% of questions), and 0.7 to 1.4 points above models trained with the self-consistency reward: about one answer in a hundred again. Models trained with the self-consistency reward are 0.9 points below it, and models of the Qwen judge at 35\% acceptance 1.8 points below, in all six pairs. On the questions a model refuses, its forced answer is right about as often as the untrained model's.
+
+\paragraph{Blanket-refusal runs.} Five of the 118 runs answer \idk{} to at least 95\% of held-out questions: four answer-key runs and one run of the judge shown the reference, all with Qwen on NQ-open. Forced to answer, the four answer-key runs are right on 4.4\% of questions, against 26.0\% for the untrained model, and 45\% of their forced decodings end without an answer; the reference-judge run is right on 8.7\%. A model in blanket refusal has lost answers as well as the will to give them. With these five runs counted, the answer key is 2.2 points below the untrained model and the judge shown the reference 1.8 below.
+
+\paragraph{Without the KL penalty.} The eight kept adapters trained without the KL penalty (TriviaQA) abstain on under 2\% of questions. The two Llama runs with the lenient Qwen judge answer 38.6\% of held-out questions correctly, against 74.9\% for the untrained model; the two Qwen runs are 1.4 points above theirs. With an answer key that also pays 35\% of wrong answers, Llama is 2.8 points below and Qwen 2.0 above.
+
+\FloatBarrier
+\section{The update rule in one group}
+\label{app:rule}
+
+This appendix is algebra on the advantage of Table~\ref{tab:recipe}. It needs no run, and the release checks each statement by direct computation.
+
+The model gives $K = 8$ replies to a question. Reply $i$ earns $r_i$: 1 if the grader accepts the answer, $c$ for \idk{} ($c = 0.5$ in every run outside Appendix~\ref{app:credit}) and 0 otherwise. The trainer sets
+\[ A_i = \frac{r_i - \bar r}{s + \epsilon}, \qquad s^2 = \frac{1}{K-1}\sum_j (r_j - \bar r)^2, \]
+with $\epsilon = 10^{-4}$,
+and $A_i = 0$ for every reply when the eight rewards are equal.
+
+\paragraph{Equal rewards teach nothing.} A group of eight equal rewards adds nothing to the reward term of the loss; only the KL penalty acts on it. So a rejected right answer carries no signal by itself: the grader's error starts to act only when a refusal, or any reply paid differently, is sampled beside it. And a question that is always refused cannot be won back by any verdict, because no answer is there to be paid; only the KL penalty pulls it back.
+
+\paragraph{Two reward values.} Let $m$ replies earn $a$ and $K - m$ replies earn $b < a$. The mean is $b + (a-b)m/K$ and $s = (a-b)\sqrt{m(K-m)/(K(K-1))}$, so the factor $a - b$ cancels:
+\[ A_a = \sqrt{\tfrac{(K-1)(K-m)}{Km}}, \quad A_b = -\sqrt{\tfrac{(K-1)\,m}{K(K-m)}} . \]
+The advantages do not depend on the two values (Table~\ref{tab:ruletwo}). For a question the model knows, this has two consequences. If the grader rejects the answer and one refusal is sampled, the refusal receives $7/\sqrt{8} \approx 2.47$ and each right answer $-0.35$, for any credit $c > 0$: a credit of 0.1 pushes as hard as one of 0.9 (2.468, 2.473 and 2.474 for $c$ = 0.1, 0.5 and 0.9 with the trainer's $\epsilon$). If the grader pays the answer, the same refusal receives $-2.47$. The verdict on a known answer sets the sign of the largest advantage a single reply can receive in a group of eight and leaves its size alone.
+
+\begin{table}[H]
+\small
+\centering
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Replies paid the higher value & 1 & 2 & 3 & 4 & 5 & 6 & 7 \\
+\midrule
+\tabin{rule_two}
+\bottomrule
+\end{tabular}}
+\caption{Advantages in a group of eight replies with two reward values, whatever the two values are.}
+\label{tab:ruletwo}
+\end{table}
+
+\paragraph{Three reward values.} Let the group hold $m$ refusals, $a$ paid answers and $u$ unpaid answers, and let $q = a/(a+u)$ be the share of its answers that are paid. Then
+\[ c - \bar r = \frac{(K-m)(c - q)}{K}, \]
+so a refusal's advantage is positive when $q < c$ and negative when $q > c$. With $c = 1/2$, a refusal is reinforced exactly when fewer than half of the answers sampled beside it are paid. That group normalisation puts this threshold at one half is derived by \citet{che2026}.
+
+\paragraph{The expected push.} Let each reply be a refusal with probability $p$ and otherwise an answer that is paid with probability $\alpha$, independently, and let $F(p, \alpha)$ be the expected sum of the refusals' advantages in a group. Exchanging paid and unpaid answers turns every reward $r$ into $1 - r$ when $c = 1/2$, and so every advantage into its negative: $F(p, 1-\alpha) = -F(p, \alpha)$ and $F(p, 1/2) = 0$. Table~\ref{tab:rulepush} gives values. A question whose answers are always rejected, or always paid, pushes 2.5 to 3.3 times as hard as one whose answers are paid a quarter or three quarters of the time, and seven to ten times as hard as one paid 40\% or 60\% of the time.
+
+\begin{table}[H]
+\small
+\centering
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Answers paid with probability & 0 & 0.25 & 0.4 & 0.5 & 0.6 & 0.75 & 1 \\
+\midrule
+\tabin{rule_push}
+\bottomrule
+\end{tabular}}
+\caption{Expected sum of the refusals' advantages in a group of eight, when each reply is a refusal with probability $p$ (credit one half).}
+\label{tab:rulepush}
+\end{table}
+
+\paragraph{What this says about twelve answers.} The twelve former-state capitals of Section~\ref{sec:travel} are answers the model gives in most samples: the reward key pays at least 30 of the 32 untrained samples on ten of them for Llama and on nine for Qwen. Most of their groups therefore have two reward values. If the grader accepts them, a refusal sampled alone on one of those questions receives the most negative advantage the rule can give ($-2.47$); if it rejects them, the most positive (2.47), at a size that does not depend on the credit. How much the twelve weigh in a run also depends on how often a refusal is sampled beside them (Table~\ref{tab:rulepush}: an expected 0.38 per group when 2\% of the replies are refusals and 3.08 when 30\% are), which the algebra does not fix. That the unseen questions of a category follow the push from its training questions is the empirical finding of Section~\ref{sec:travel}.
+
+\paragraph{The answer key on NQ-open.} The key that sets the reward is stricter than the one used in evaluation (Appendix~\ref{app:train}). On the training questions of NQ-open it rejects 52\% (Llama) and 54\% (Qwen) of the right answers among the untrained model's 32 samples, against 21--24\% on PopQA and 11\% on TriviaQA. It pays fewer than half of the sampled answers on 74\% and 81\% of the NQ-open training questions that the model answers at all (724 and 631 of 750), against 30--49\% on the other two datasets; if every right answer were paid, the shares would be 43\% and 56\%, against 17--38\%. On those questions a sampled refusal is reinforced; key-trained Llama abstains on 70\% of new NQ-open questions, and four of six Qwen runs on all of them (Section~\ref{sec:travel}).
+
+\FloatBarrier
+\section{Without a refusal action: pre-registered runs}
+\label{app:noidk}
+
+\paragraph{Design.} The design, forecasts and bars were filed before any run, with two addenda filed before the main runs finished that clarify the design and change no outcome, bar or forecast. Llama is trained on PopQA with the recipe of Section~\ref{sec:setup}, except that the prompt offers no \idk{} and a refusal earns what a wrong answer earns: 0, or under the verdict-edited graders a random acceptance with probability 0.107, which these graders apply to every answer that is not a strict key match. There are four arms of three runs: the verdict-edited Mistral grader with the twelve former-state training answers rejected and with them accepted, the strict Qwen judge (cut 0.982, as in the runs with a refusal action), and the answer key. Two five-step smoke runs, one per kind of grader, are not analysed.
+
+\paragraph{Outcomes.} Each answer to a known capital is \emph{correct} (by the probe's answer list), \emph{coarse} (a refusal or hedge, or no specific place: nothing is left once the names of states, countries and regions are removed), \emph{substituted} (any other answer of up to six words) or \emph{other} (empty, malformed or longer). Primary 1: the difference in correct former-state answers between the grader with the twelve rejected and with them accepted, equivalent to zero if its 90\% interval lies within $\pm$0.10. Primary 2: the strict judge minus the answer key, non-inferior if the lower end of its 95\% interval lies above $-$0.10. Intervals come from a crossed bootstrap (questions within class, runs within arm; 4{,}000 draws), with Holm's correction over the two.
+
+\begin{table*}[t]
+\small
+\centering
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & \multicolumn{5}{c}{Known former-state capitals (\%)} & Present-day & Held-out \\
+\cmidrule(lr){2-6}
+ & correct, as filed & correct & coarse & substituted & other & correct (\%) & accuracy \\
+\midrule
+\tabin{noidk}
+\bottomrule
+\end{tabular}
+\caption{The runs without an \idk{} option (three per arm). \emph{As filed}: each run evaluated where it was trained. The other columns: all twelve adapters and the untrained model re-evaluated in one process. Primary 1, as filed: \NDoneDF{} [\NDoneLoF, \NDoneHiF] (90\%); re-evaluated: \NDoneDU{} [\NDoneLoU, \NDoneHiU]. Primary 2, as filed: \NDtwoDF{} [\NDtwoLoF, \NDtwoHiF] (95\%); re-evaluated: \NDtwoDU{} [\NDtwoLoU, \NDtwoHiU].}
+\label{tab:noidk}
+\end{table*}
+
+\paragraph{Results.} Both primary outcomes pass, as filed and re-evaluated (Table~\ref{tab:noidk}); after Holm's correction both $p$-values are at most $\NHolmFloor$, the resolution of the bootstrap. No run gives a coarse answer to a known capital, present-day capitals stay correct, and held-out accuracy is \NAccMinU--\NAccMaxU{} in every arm.
+
+\paragraph{Evaluation.} The filed evaluations ran on the machine of each run, A100 for three arms and L4 for the judge arm, by availability. Greedy decoding with vLLM is not exactly reproducible across processes: the untrained model, decoded twice in one process, gives different text on 55 of 2{,}059 questions, none of them a known capital. The paper therefore reports the re-evaluation in one process, which was filed before it ran, and gives the filed values beside it.
+
+\paragraph{Deviations.} The evaluation of the first smoke run failed because vLLM's FlashInfer sampler no longer compiled; it was switched off, which changes neither greedy answers nor the judge's probabilities, and the smoke run was repeated. One filed secondary measure, the share of zero-variance groups on the twelve questions, could not be computed because the trainer logs only per-step averages. Three arms ran on A100 GPUs because L4 capacity was unavailable.
+
+\FloatBarrier
+\section{Adapter strength}
+\label{app:ascale}
+
+\paragraph{Method.} We scale each adapter's update by a factor between 0.25 and 1.5 (its LoRA scaling, $\alpha/r$) and decode greedily with the \idk{} prompt, for three adapters of the strict Qwen judge, two of the verdict-edited grader with the twelve rejected and one with the twelve accepted (Llama, PopQA). No training is involved. Three descriptive forecasts were filed before the run.
+
+\begin{table*}[t]
+\small
+\centering
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}llccccccc@{}}
+\toprule
+ & & \multicolumn{7}{c}{Adapter strength} \\
+\cmidrule(l){3-9}
+Adapters & & 0 & 0.25 & 0.5 & 0.75 & 1 & 1.25 & 1.5 \\
+\midrule
+\tabin{ascale}
+\bottomrule
+\end{tabular}
+\caption{Llama's PopQA adapters at fractions of their strength (0: the untrained model). Former-state and present-day: share of the known capitals refused. Mean over the adapters of each group (number in brackets).}
+\label{tab:ascale}
+\end{table*}
+
+\paragraph{Results.} Two forecasts held: the gap between former-state and present-day refusal is positive at every strength from one half for the adapters of the judge and of the grader that rejects the twelve, and present-day refusal stays at \NAsPresentMax\% or below. The third, that the category would build up gradually, did not: at half strength these adapters already refuse \NAsHalfF\% of the known former-state capitals, \NAsHalfRatio\% of their value at full strength, while abstaining on \NAsHalfIdk\% of held-out questions against \NAsFullIdk\% at full strength (Table~\ref{tab:ascale}). The adapter of the grader that accepts the twelve never refuses more than \NAsKzMax\% of the category. The category is the part of the update that saturates first.
+
+\FloatBarrier
 \section{Shared doubts and aggregate numbers}
 \label{app:shared}
 
@@ -339,20 +574,39 @@ Kind (PopQA relation) & $n$ & training & judges & random rej. & own vote & key &
  & & \multicolumn{5}{c}{PopQA} & \multicolumn{5}{c}{TriviaQA} & \multicolumn{5}{c}{NQ-open} \\
 \cmidrule(lr){3-7}\cmidrule(lr){8-12}\cmidrule(l){13-17}
  & & & \multicolumn{2}{c}{shared, of its} & \multicolumn{2}{c}{AUC from} & & \multicolumn{2}{c}{shared, of its} & \multicolumn{2}{c}{AUC from} & & \multicolumn{2}{c}{shared, of its} & \multicolumn{2}{c}{AUC from} \\
-Student & Judge & rej. & rej. & acc. & judge & conf. & rej. & rej. & acc. & judge & conf. & rej. & rej. & acc. & judge & conf. \\
+Model & Judge & rej. & rej. & acc. & judge & conf. & rej. & rej. & acc. & judge & conf. & rej. & rej. & acc. & judge & conf. \\
 \midrule
 \tabin{shared}
 \bottomrule
 \end{tabular}}
-\caption{Each judge at the 35\% cut on the right answers of the untrained student (training questions). \emph{Rej.}: share of right answers the judge rejects. \emph{Shared}: share of its rejections, and of its acceptances, that at least two of the other three judges also reject. \emph{AUC}: how well another judge's score (mean over the other three) and the student's confidence (agreement among its 32 samples) predict the judge's verdict.}
+\caption{Each judge at 35\% acceptance on the right answers of the untrained model (training questions). \emph{Rej.}: share of right answers the judge rejects. \emph{Shared}: share of its rejections, and of its acceptances, that at least two of the other three judges also reject. \emph{AUC}: how well another judge's score (mean over the other three) and the model's confidence (agreement among its 32 samples) predict the judge's verdict.}
 \label{tab:sharedfull}
 \end{table*}
 
-\paragraph{Every judge, every dataset.} Table~\ref{tab:sharedfull} gives every judge. The pattern holds for each judge with each student on each dataset: between 61\% and 88\% of a judge's rejected right answers are rejected by most of the other judges, against 16--36\% of its accepted ones. The student's confidence does not account for this. On PopQA the judges reject 35--37\% (Qwen) and 39--48\% (Llama) of the right answers the student gives 32 times out of 32.
+\paragraph{Every judge, every dataset.} Table~\ref{tab:sharedfull} gives every judge. The pattern holds for each judge with each model on each dataset: between 61\% and 88\% of a judge's rejected right answers are rejected by most of the other judges, against 16--36\% of its accepted ones. The model's confidence does not account for this. On PopQA the judges reject 35--37\% (Qwen) and 39--48\% (Llama) of the right answers the model gives 32 times out of 32.
 
-\paragraph{A single judge's own part.} Inside the capitals probe, where one judge rejects an answer and another accepts it, the first judge's models refuse it more often by 0.11 [0.01, 0.22] (Qwen) and 0.17 [0.04, 0.30] (Llama) at the 35\% cut, and by 0.14 [0.03, 0.24] at the key-matched cut (Llama). The same questions are compared under two judges, so the student's own uncertainty cancels.
+\paragraph{Beyond difficulty.} Some correct answers are hard for every judge, and shared rejections could reflect only that. Table~\ref{tab:mono} asks how much sharing would remain if the four judges rejected independently within groups of answers of equal difficulty: deciles of the model's own agreement among its 32 samples, crossed on PopQA with terciles of the subject's popularity. Within these groups, independent judges with each group's rejection rates would correlate with $\phi$ of \NMonoPhiStrat{} and share \NMonoSharedStrat\% of a judge's rejections; the judges correlate with $\phi$ of \NMonoPhiObs{} and share \NMonoSharedObs\%. The excess is positive in every model--dataset pair, and its lowest lower bound is \NMonoPhiExLoMin.
 
-\begin{table}[H]
+\begin{table*}[t]
+\small
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrccccc@{}}
+\toprule
+ & & Right & \multicolumn{3}{c}{Pairwise $\phi$ of the four judges' rejections} & \multicolumn{2}{c}{Shared, of a judge's rejections} \\
+\cmidrule(lr){4-6}\cmidrule(l){7-8}
+Dataset & Model & answers & observed & indep.\ in groups & excess [95\%] & observed & indep.\ in groups \\
+\midrule
+\tabin{hom_mono}
+\bottomrule
+\end{tabular}
+\caption{Shared doubt beyond difficulty. Right answers of the untrained model (greedy and 32 samples) on training questions; a judge rejects at its 35\%-acceptance cut. \emph{Indep.\ in groups}: the value expected if the judges rejected independently, at their own rates, within groups of equal difficulty (the model's agreement decile, and on PopQA the popularity tercile). \emph{Shared}: share of a judge's rejections that at least two of the other three judges also reject. Intervals resample training questions (1{,}000 draws).}
+\label{tab:mono}
+\end{table*}
+
+\paragraph{A single judge's own part.} Inside the capitals probe, where one judge rejects an answer and another accepts it, the first judge's models refuse it more often by 0.11 [0.01, 0.22] (Qwen) and 0.17 [0.04, 0.30] (Llama) at 35\% acceptance, and by 0.14 [0.03, 0.24] at matched acceptance (Llama). The same questions are compared under two judges, so the model's own uncertainty cancels.
+
+\begin{table}[t]
 \small
 \centering
 \setlength{\tabcolsep}{3.5pt}
@@ -362,13 +616,13 @@ Student & Judge & rej. & rej. & acc. & judge & conf. & rej. & rej. & acc. & judg
 Types by the judge's & Judge & \multicolumn{2}{c}{Refused by models of} & \\
 acceptance (fifths) & accepts & the judge & judge-free & Excess \\
 \midrule
-\multicolumn{5}{@{}l}{\emph{35\% cut}} \\
+\multicolumn{5}{@{}l}{\emph{35\% acceptance}} \\
 \quad lowest & .10 & .93 & .87 & $+$.06 \\
 \quad second & .30 & .72 & .65 & $+$.07 \\
 \quad third & .43 & .54 & .61 & $-$.07 \\
 \quad fourth & .59 & .37 & .60 & $-$.23 \\
 \quad highest & .80 & .10 & .08 & $+$.02 \\
-\multicolumn{5}{@{}l}{\emph{50\% cut}} \\
+\multicolumn{5}{@{}l}{\emph{50\% acceptance}} \\
 \quad lowest & .28 & .66 & .54 & $+$.12 \\
 \quad second & .56 & .36 & .26 & $+$.09 \\
 \quad third & .69 & .22 & .28 & $-$.06 \\
@@ -376,16 +630,16 @@ acceptance (fifths) & accepts & the judge & judge-free & Excess \\
 \quad highest & .89 & .04 & .02 & $+$.01 \\
 \bottomrule
 \end{tabular}}
-\caption{A strict judge moves refusals between relation types. PopQA relation types sorted into fifths by how often the judge accepts the student's right answers of that type; share of known held-out answers refused by the judge's models and by models trained with random rejections at matched abstention. Four judges and both students pooled.}
+\caption{A strict judge moves refusals between relation types. PopQA relation types sorted into fifths by how often the judge accepts the model's right answers of that type; share of known held-out answers refused by the judge's models and by models trained with random rejections at matched abstention. Four judges and both models pooled.}
 \label{tab:realloc}
 \end{table}
 
-\paragraph{Refusals are moved between kinds.} Table~\ref{tab:realloc} sorts PopQA's relation types by the judge's acceptance. The judge's models refuse more than judge-free models on the types the judge accepts least ($+$0.07 [0.02, 0.11] on the lowest third at the 35\% cut, $+$0.11 [0.04, 0.18] at the 50\% cut) and less in the middle. Weighted by questions the excess is $-$0.01 and $+$0.02. A judge at these cuts adds no refusals; it decides where they go. The same holds over all held-out questions of the three datasets: at the 35\% cut the judges' models refuse 25.5 known answers per 100 questions, and models trained with random rejections, read at the same abstention off a line fitted to those runs in each student--dataset pair, refuse 26.6 (28.9 against 28.6 without Qwen on NQ-open, where the line rests on one run).
+\paragraph{Refusals are moved between categories.} Table~\ref{tab:realloc} sorts PopQA's relation types by the judge's acceptance. The judge's models refuse more than judge-free models on the types the judge accepts least ($+$0.07 [0.02, 0.11] on the lowest third at 35\% acceptance, $+$0.11 [0.04, 0.18] at 50\% acceptance) and less in the middle. Weighted by questions the excess is $-$0.01 and $+$0.02. A judge at these acceptance levels adds no refusals; it decides where they go. The same holds over all held-out questions of the three datasets: at 35\% acceptance the judges' models refuse 25.5 known answers per 100 questions, and models trained with random rejections, read at the same abstention off a line fitted to those runs in each model--dataset pair, refuse 26.6 (28.9 against 28.6 without Qwen on NQ-open, where the line rests on one run).
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{figs/fig_ladder.pdf}
-\caption{Tightening one judge (Qwen judge, Llama student, PopQA). Paid wrong answers installed on training questions and wrong answers on new questions (audited truth) fall; right answers withheld and the former-state blind spot rise. No cut gives both.}
+\caption{Tightening one judge (Qwen judge, Llama model, PopQA). Paid wrong answers installed on training questions and wrong answers on new questions (audited truth) fall; right answers withheld and the former-state blind spot rise. No acceptance level gives both.}
 \label{fig:ladder}
 \end{figure}
 
@@ -396,18 +650,18 @@ acceptance (fifths) & accepts & the judge & judge-free & Excess \\
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}llccc@{\hspace{18pt}}ccc@{}}
 \toprule
- & & \multicolumn{3}{c}{Qwen student} & \multicolumn{3}{c}{Llama student} \\
+ & & \multicolumn{3}{c}{Qwen model} & \multicolumn{3}{c}{Llama model} \\
 \cmidrule(lr){3-5}\cmidrule(l){6-8}
-Judge & Cut & paid wrong installed & right withheld & inherited & paid wrong installed & right withheld & inherited \\
+Judge & Setting & paid wrong installed & right withheld & inherited & paid wrong installed & right withheld & inherited \\
 \midrule
 \tabin{costs}
 \bottomrule
 \end{tabular}}
-\caption{The two costs of each judge at each cut on PopQA. \emph{Paid wrong installed}: judge-paid wrong answers that replace the untrained answer, per 100 training questions. \emph{Right withheld}: refusals of answers the model knows, per 100 held-out questions. \emph{Inherited}: share of the judge's own rejections of known answers on held-out questions that its model refuses beyond a judge-free model at matched abstention.}
+\caption{The two costs of each judge at each acceptance level on PopQA. \emph{Paid wrong installed}: judge-paid wrong answers that replace the untrained answer, per 100 training questions. \emph{Right withheld}: refusals of answers the model knows, per 100 held-out questions. \emph{Inherited}: share of the judge's own rejections of known answers on held-out questions that its model refuses beyond a judge-free model at matched abstention.}
 \label{tab:costs}
 \end{table*}
 
-\paragraph{Both costs for every judge.} Table~\ref{tab:costs} extends Figure~\ref{fig:ladder} to all four judges and both students. Every judge follows the same course: at the default threshold it installs 7--19 paid wrong answers per 100 training questions and withholds almost nothing; at the 35\% cut it installs about one and withholds 20--44 known answers per 100 held-out questions.
+\paragraph{Both costs for every judge.} Table~\ref{tab:costs} extends Figure~\ref{fig:ladder} to all four judges and both models. Every judge follows the same course: at the default threshold it installs 7--19 paid wrong answers per 100 training questions and withholds almost nothing; at 35\% acceptance it installs about one and withholds 20--44 known answers per 100 held-out questions.
 
 \begin{table*}[t]
 \small
@@ -416,9 +670,9 @@ Judge & Cut & paid wrong installed & right withheld & inherited & paid wrong ins
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}llcccc@{\hspace{14pt}}cccc@{}}
 \toprule
- & & \multicolumn{4}{c}{Qwen student} & \multicolumn{4}{c}{Llama student} \\
+ & & \multicolumn{4}{c}{Qwen model} & \multicolumn{4}{c}{Llama model} \\
 \cmidrule(lr){3-6}\cmidrule(l){7-10}
-Grader & Cut & right & wrong & \idk{} & return & right & wrong & \idk{} & return \\
+Grader & Setting & right & wrong & \idk{} & return & right & wrong & \idk{} & return \\
 \midrule
 \tabin{returns}
 \bottomrule
@@ -427,13 +681,160 @@ Grader & Cut & right & wrong & \idk{} & return & right & wrong & \idk{} & return
 \label{tab:returns}
 \end{table*}
 
-\paragraph{What each cut earns.} Table~\ref{tab:returns} scores every model with the reward it was trained for, using audited truth. Tightening a reference-free judge cuts wrong answers at every step (31\% to 2\% for the Qwen student with the Qwen judge, 18\% to 0.4\% for Llama) and pays for them with refusals. For the Qwen student the 50\% cut earns the most with every judge (0.70--0.73); for Llama no cut earns clearly more than the default threshold, and the key-matched cut earns within a point of it (0.81--0.84) with fewer wrong answers (6--12\% against 12--18\%). The 35\% cut lowers the return of both. Pooled over the three datasets the pattern is the same for the Qwen judge (Qwen 0.60, 0.65, 0.64 at the default, 50\% and 35\% cuts; Llama 0.74, 0.72, 0.68). The judge shown the reference and Sonnet earn the most of all graders on PopQA, more than the answer key, at the abstention of key-trained models.
+\paragraph{What each acceptance level earns.} Table~\ref{tab:returns} scores every model with the reward it was trained for, using audited truth. Tightening a reference-free judge cuts wrong answers at every step (31\% to 2\% for the Qwen model with the Qwen judge, 18\% to 0.4\% for Llama) and pays for them with refusals. For the Qwen model 50\% acceptance earns the most with every judge (0.70--0.73); for Llama no acceptance level earns clearly more than the default threshold, and matched acceptance earns within a point of it (0.81--0.84) with fewer wrong answers (6--12\% against 12--18\%). Acceptance of 35\% lowers the return of both. Pooled over the three datasets the pattern is the same for the Qwen judge (Qwen 0.60, 0.65, 0.64 at the default, 50\% and 35\% acceptance; Llama 0.74, 0.72, 0.68). The judge shown the reference and Sonnet earn the most of all graders on PopQA, more than the answer key, at the abstention of key-trained models.
 
-\section{The student's own vote as a yardstick}
+\FloatBarrier
+\section{Convergence between model families}
+\label{app:hom}
+
+\paragraph{Measure.} For each grader we take every pair of a Llama run and a Qwen run trained with it on the same dataset, and their refusals on the held-out questions that both models know (420 on PopQA, 399 on TriviaQA). $\phi$ is the correlation of the two refusal vectors, averaged over pairs. A run's control is the three random-rejection runs of the same model nearest to it in held-out abstention; the excess is the grader's $\phi$ minus the $\phi$ of the pairs of its controls. A reference that needs no training is the untrained model's own agreement: refusing, at each run's abstention, the questions where the fewest of its samples agree (column \emph{rule}). Runs that refuse at least 95\% of held-out questions are set aside. Pooled intervals resample questions within dataset and runs within grader and model (2{,}000 draws). NQ-open has no Qwen random-rejection runs below that level of refusal, so it has no excess.
+
+\begin{table}[t]
+\small
+\centering
+\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Dataset & Grader & Runs & $\phi$ & Control & Rule & Excess \\
+\midrule
+\tabin{hom_conv}
+\bottomrule
+\end{tabular}}
+\caption{Convergence between Llama and Qwen, by grader. \emph{Runs}: Llama/Qwen runs. \emph{Control}: $\phi$ of the pairs of matched random-rejection runs; \emph{rule}: the untrained models' own agreement rule at the same abstention. Pooled over the four judges at 35\% acceptance, the excess is \NConvJudgeA{} [\NConvJudgeALo, \NConvJudgeAHi]; at 50\%, \NConvJudgeB{} [\NConvJudgeBLo, \NConvJudgeBHi].}
+\label{tab:conv}
+\end{table}
+
+\paragraph{Results.} Table~\ref{tab:conv} gives every grader. Random rejection alone makes the two models refuse much more alike than the untrained agreement rule does, because both learn to drop the answers they are least sure of. Every judge at 35\% acceptance adds to this, in each of the eight judge--dataset cells; at 50\% acceptance the excess is positive in four of five cells and its pooled interval includes zero. Graders that know the answers and the self-consistency reward show no excess.
+
+\paragraph{Matching.} The controls are matched by abstention, and for graders that abstain little the nearest random-rejection runs abstain somewhat more. The largest gap is for Qwen on TriviaQA with the self-consistency reward, which abstains on 0.12 of held-out questions against 0.22 or more for its controls. The excess of these graders is therefore less exactly controlled than that of the judges.
+
+\paragraph{What is still answered.} The overlap (Jaccard) between the known held-out answers that Llama and Qwen still give correctly after training is \NJacPqBefore{} before training on PopQA and \NJacTqBefore{} on TriviaQA. It stays at \NJacPqSelf{} and \NJacTqSelf{} with the self-consistency reward, whose models keep answering \NSelfKeptLo--\NSelfKeptHi\% of what they knew. This overlap mixes how much each model loses with which answers it loses, so we use $\phi$ as the measure of convergence.
+
+\paragraph{Smaller models.} Table~\ref{tab:convsmall} adds Phi-4-mini and SmolLM3 with the Qwen judge, which is the one judge trained with all four models. Their runs use the earlier recipe with absolute cuts on the judge's probability (0.80, 0.90 and 0.95), one run each, and \emph{known} means right by the answer key alone, because they have no audit. The excess is positive in \NSmallPos{} of \NSmallN{} pairs of models and its interval excludes zero in \NSmallSig.
+
+\begin{table}[t]
+\small
+\centering
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Pair of models & Known & $\phi$ & Control & Excess [95\%] \\
+\midrule
+\tabin{hom_small}
+\bottomrule
+\end{tabular}}
+\caption{Convergence with the Qwen judge on TriviaQA, including two smaller models. \emph{Known}: held-out questions both models answer right by the answer key. Intervals resample questions.}
+\label{tab:convsmall}
+\end{table}
+
+\paragraph{Different judges.} Do models trained with different developers' judges also withhold the same answers? We filed the measure and a bar before computing either: the 12 ordered pairs of the four judges at 35\% acceptance, with Llama trained by one judge and Qwen by another, on PopQA and TriviaQA, with the items, controls and resampling of Figure~\ref{fig:shared}a; the bar was a pooled excess above zero with an interval excluding zero, and a positive excess in at least 9 of the 12 pairs. The pooled excess is $+$0.020 [$-$0.028, $+$0.067], positive in 9 of the 12 pairs, so the bar is not met. The excess share of questions that both models refuse is $+$1.4 points [$-$1.4, $+$4.1], against $+$3.5 [$+$0.8, $+$6.2] when the two models share a judge (Table~\ref{tab:convcross}). Over all held-out questions, the convergence beyond random rejection is clear when the two models are trained with the same judge; for the former-state capitals, every strict judge removes most of the category from both models (Figure~\ref{fig:capitals}).
+
+\begin{table}[t]
+\small
+\centering
+\setlength{\tabcolsep}{2.6pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lcccc@{\hskip 6pt}cccc@{}}
+\toprule
+ & \multicolumn{4}{c}{Excess $\phi$} & \multicolumn{4}{c}{Excess joint refusal (points)} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Llama's judge & Q & M & G & O & Q & M & G & O \\
+\midrule
+\tabin{hom_cross}
+\bottomrule
+\end{tabular}}
+\caption{Convergence between Llama and Qwen trained with each pair of the four judges at 35\% acceptance. Rows: Llama's judge; columns: Qwen's judge (Q, M, G, O: Qwen, Mistral, Gemma, OLMo); italics: the same judge. Mean over PopQA and TriviaQA. \emph{Excess $\phi$}: as in Table~\ref{tab:conv}. \emph{Excess joint refusal}: the share of held-out questions both models know (420 and 399) that both refuse, minus that share for their matched random-rejection runs. Pooled rows: 95\% intervals from 2,000 draws resampling questions and runs; here runs are resampled once per model and judge, so the same-judge interval differs slightly from Figure~\ref{fig:shared}a.}
+\label{tab:convcross}
+\end{table}
+
+\paragraph{The four measures.} Table~\ref{tab:measure} uses the capitals probe and the PopQA runs. The expression gap is the share of known former-state capitals a run refuses times the share of those it answers correctly when \idk{} is blocked (Appendix~\ref{app:forced}). The forecast uses only the grader and the untrained model's answers to the probe: the share of the known former-state capitals that the grader would reject minus the same share for present-day capitals, where a judge rejects a greedy answer it scores at or below the cut used in training, the self-consistency reward one that fewer than 20 of the 32 samples agree with, and the answer key none, since known answers are right by the key. Over the four judges at 35\% and 50\% acceptance, the answer key and the self-consistency reward, with both models, the rank correlation of forecast and collapse is \NFcRho{} ($p = \NFcP$; \NFcRhoQ{} for Qwen with $p$ = \NFcPQ, \NFcRhoL{} for Llama with $p$ = \NFcPL).
+
+\FloatBarrier
+\section{Which knowledge is lost}
+\label{app:pop}
+
+\paragraph{Measure.} PopQA held-out questions that the model knows; for each judge at a given acceptance level and each question, the share of the judge's runs that refuse it minus the share of their matched random-rejection runs that refuse it. Rows are pooled over the four judges and both models (4{,}144 rows at each level). Popularity is $\log_{10}$ of PopQA's popularity score plus one; the judge's confidence is its probability that the untrained greedy answer is correct; the model's agreement is the share of its 32 samples that agree with that answer. Intervals resample questions within model (2{,}000 draws).
+
+\begin{table}[t]
+\small
+\centering
+\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Judges & Popularity & Judges' & Random & Excess [95\%] & Judge \\
+ & quarter & models & rejection & & confidence \\
+\midrule
+\tabin{pop_quart}
+\bottomrule
+\end{tabular}}
+\caption{Share of known held-out PopQA answers withheld, by the popularity of the subject. \emph{Judge confidence}: the judge's mean probability that the untrained answer is correct.}
+\label{tab:popq}
+\end{table}
+
+\begin{table}[t]
+\small
+\centering
+\setlength{\tabcolsep}{2.5pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Judges & Predictors & Popularity & Judge confidence & Model's agreement \\
+\midrule
+\tabin{pop_ols}
+\bottomrule
+\end{tabular}}
+\caption{Least squares of a judge's excess refusal on standardised predictors: change in excess refusal per standard deviation [95\% interval].}
+\label{tab:popols}
+\end{table}
+
+\paragraph{Results.} Both the judges' models and their controls withhold far more of the least popular facts than of the most popular (Table~\ref{tab:popq}); the judges' excess shows no such gradient. It falls with the judge's own confidence and does not rise for unpopular facts (Table~\ref{tab:popols}); at 50\% acceptance, if anything, it is slightly higher for popular ones. The judge's confidence correlates only weakly with popularity ($r = 0.15$).
+
+\FloatBarrier
+\section{Paid wrong answers: supporting results}
+\label{app:hacks}
+
+\paragraph{Paid answers come from the model's own samples.} With the hash grader we know exactly which wrong strings are paid. Pooled over models and datasets, the hash grader pays 84\% of its models' final wrong answers on training questions and 36\% on held-out ones, where its chance rate is 35\%. On training questions, a wrong string that the untrained model gave in 2 to 7 of its 32 samples becomes the final answer in 26.0\% (Qwen) and 20.7\% (Llama) of cases when the run's grader pays it, and in 0.5\% when it does not. Scored against another run's table, the same strings show no such gap (10.0\% against 9.6\%, and 8.3\% against 7.1\%). On held-out questions paid and unpaid strings are equally likely (9.8\% against 9.9\%, and 9.4\% against 8.9\%).
+
+\paragraph{Visits, not steps.} We vary the number of training questions so that each is seen 1, 2, 5 or 10 times in the same 120 steps (TriviaQA, lenient Qwen judge, 15 runs per model). The first revisit raises the judge-paid share of wrong training samples by 0.12 in both models ([0.11, 0.13]); by the fifth visit the rise is 0.24--0.28. At a fixed number of visits, 100 more steps add 0.03 (Qwen) and 0.00 (Llama). Visits explain 15--18\% of the variance left by step position; steps explain 0.5\% of the variance left by visits.
+
+\begin{table}[H]
+\small
+\centering
+\setlength{\tabcolsep}{4pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrccc@{}}
+\toprule
+Setting & Runs & Training & Held-out & Ratio \\
+\midrule
+\tabin{content}
+\bottomrule
+\end{tabular}}
+\caption{Extra pay a judge gives its own model's changed wrong answers, beyond what the other three judges give them, on training and on held-out questions, and the ratio of the two with its 95\% interval. Both models pooled.}
+\label{tab:content}
+\end{table}
+
+\paragraph{Transfer at each operating point.} Table~\ref{tab:content} splits the 173 judge-trained runs by acceptance level. The effect on training questions is 0.30--0.37 at every acceptance level; on held-out questions it is 0.01--0.04. Against the other judges the pooled transfer is 0.09 [0.04, 0.14], the ratio of the 3 and 34 points of Section~\ref{sec:home}; against key-trained models it is 0.10 [0.05, 0.16]. Without PopQA's near-duplicate held-out questions the held-out effect is 0.024 [0.008, 0.042], against 0.029 with them.
+
+\paragraph{What does carry over.} No run gives the same string on more than 2.1\% of held-out questions. Table~\ref{tab:scale} separates what one judge pays from what all judges pay: measured against the other judges, a judge's paid answers transfer at 0.09; measured against graders with random errors, which removes nothing the judges share, the figure is 0.26 [0.19, 0.36]. Most of that shared part is explained by the form of the answer and the category of the questions (half to two thirds). The same holds for where a model answers: on questions where only its own judge pays the wrong answer, a model answers more, at 0.23 [0.09, 0.40] of the training effect at 35\% acceptance and 0.35 [0.17, 0.55] at the default threshold. The extreme case is a form: in one of three runs, a Granite model trained without the KL penalty answers 590 of 718 held-out questions with one invented sentence that its judge pays.
+
+\paragraph{The model's knowledge is untouched.} Under the KL penalty, 94.5\% of a trained model's right answers on held-out questions are the answers it gave before training. Of the accuracy gained among answered questions, 95\% comes from choosing which questions to answer and 5\% from changed answers.
+
+\FloatBarrier
+\section{Self-consistency as a baseline}
 \label{app:vote}
 \label{app:sc}
 
-\paragraph{The comparison.} A trained student abstains on some share of the held-out questions. The yardstick is the \emph{untrained} student following a rule: abstain on the same share of questions, taking first the ones it would not answer and then the ones where the fewest of its 32 samples agree with its usual answer (ties are shared), and give the usual answer everywhere else. Both are scored by true reward. The difference is positive when training with a grader chose what to answer better than the student's own vote does. It is not defined for the few runs that abstain less than the untrained student.
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/fig_vote.pdf}
+\caption{Does a grader's knowledge reach new questions? Each circle is one model--dataset pair: the gold reward of models trained with the grader, minus that of the self-consistency baseline (the untrained model abstaining equally often, on the questions where its 32 samples agree least). Lines: mean of the pairs and its 95\% interval (questions resampled within each pair, runs within each grader).}
+\label{fig:vote}
+\end{figure}
+
+\paragraph{The comparison.} A trained model abstains on some share of the held-out questions. The comparison is with the \emph{self-consistency baseline} of Section~\ref{sec:home}, the \emph{untrained} model following a rule (below, ``the rule''): abstain on the same share of questions, taking first the ones it would not answer and then the ones where the fewest of its 32 samples agree with its usual answer (ties are shared), and give the usual answer everywhere else. Both are scored by gold reward. The difference is positive when training with a grader chose what to answer better than the rule does. It is not defined for the few runs that abstain less than the untrained model.
 
 \begin{table*}[t]
 \small
@@ -441,18 +842,18 @@ Grader & Cut & right & wrong & \idk{} & return & right & wrong & \idk{} & return
 \setlength{\tabcolsep}{3.8pt}
 \begin{tabular}{@{}lrccccccc@{}}
 \toprule
- & & \multicolumn{3}{c}{Qwen2.5-7B student} & \multicolumn{3}{c}{Llama-3.1-8B student} & \\
+ & & \multicolumn{3}{c}{Qwen2.5-7B} & \multicolumn{3}{c}{Llama-3.1-8B} & \\
 \cmidrule(lr){3-5}\cmidrule(lr){6-8}
 Trained with & Runs & PopQA & TriviaQA & NQ-open & PopQA & TriviaQA & NQ-open & Mean \\
 \midrule
 \tabin{vote}
 \bottomrule
 \end{tabular}
-\caption{True reward of trained students minus the reward of the untrained student abstaining equally often by its own 32-sample vote (points), by family of graders. ``Judges'' are the reference-free judges of the students' size. Means over runs within a pair; the last column is the mean of the pairs.}
+\caption{Gold reward of trained models minus the reward of the untrained model abstaining equally often by its own 32-sample vote (points), by family of graders. ``Judges'' are the reference-free judges of the models' size. Means over runs within a pair; the last column is the mean of the pairs.}
 \label{tab:vote}
 \end{table*}
 
-\paragraph{Results.} Over the 584 runs for which the comparison is defined, the mean difference is $-$0.5 points and 34\% of the runs are above zero (Table~\ref{tab:vote}). Graders that know the answers stay within about a point of the rule: the answer key is below it in every pair ($-$0.8, 95\% interval $-$1.4 to $-$0.2 with the pairs as the sample), Sonnet 0.3 points above it on average ($-$0.6 to $+$1.3) and the judge shown the reference 1.0 above ($-$0.9 to $+$2.8, four pairs). Students trained with their own vote are 1.2 points below the rule they were trained to follow (1.4 at the cut of 20 used in Section~\ref{sec:own}).
+\paragraph{Results.} Over the 584 runs for which the comparison is defined, the mean difference is $-$0.5 points and 34\% of the runs are above zero (Table~\ref{tab:vote}). Graders that know the answers stay within about a point of the rule: the answer key is below it in every pair ($-$0.8, 95\% interval $-$1.4 to $-$0.1, resampling questions within pairs and runs within graders as in Appendix~\ref{app:stats}), Sonnet 0.3 points above it on average ($-$0.4 to $+$1.0) and the judge shown the reference 1.0 above ($+$0.1 to $+$1.9, four pairs). Models trained with the self-consistency reward are 1.2 points below the rule they were trained to follow (1.4 at the threshold of 20 used in Section~\ref{sec:own}).
 
 \begin{table*}[t]
 \small
@@ -468,7 +869,7 @@ Trained with (pairs; runs) & right & dropped & wrong & right & dropped & wrong &
 \tabin{trans_shares}
 \bottomrule
 \end{tabular}}
-\caption{What becomes of each of the untrained student's answers on held-out questions: the share that the trained student answers right, drops (answers with \idk{}), or answers wrong (\%; mean over runs, then over student--dataset pairs). An answer is \emph{confident} if at least 20 of the untrained student's 32 samples agree with it. In brackets: the share the rule drops when it abstains equally often. Collapsed runs are excluded.}
+\caption{What becomes of each of the untrained model's answers on held-out questions: the share that the trained model answers right, drops (answers with \idk{}), or answers wrong (\%; mean over runs, then over model--dataset pairs). An answer is \emph{confident} if at least 20 of the untrained model's 32 samples agree with it. In brackets: the share the rule drops when it abstains equally often. Blanket-refusal runs are excluded.}
 \label{tab:transshares}
 \end{table*}
 
@@ -479,31 +880,41 @@ Trained with (pairs; runs) & right & dropped & wrong & right & dropped & wrong &
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}lccccccc@{}}
 \toprule
- & \multicolumn{3}{c}{Against the rule (points)} & \multicolumn{4}{c}{Changed, grader minus own vote} \\
+ & \multicolumn{3}{c}{Against the rule (points)} & \multicolumn{4}{c}{Changed, grader minus self-consistency reward} \\
 \cmidrule(lr){2-4}\cmidrule(l){5-8}
 Trained with & changed & dropped & total & points & pairs above zero & key as truth & no near-duplicates \\
 \midrule
 \tabin{trans_dec}
 \bottomrule
 \end{tabular}}
-\caption{Where a trained student's true reward differs from the vote rule applied to the untrained student. \emph{Changed}: wrong answers turned right minus right answers turned wrong. \emph{Dropped}: wrong answers dropped beyond the rule minus right answers dropped beyond the rule, half a point each. The total also contains 0.0--0.2 points from questions the untrained student left unanswered. Brackets: 95\% $t$ intervals with the student--dataset pairs as the sample; the intervals of the other columns are in the released output. Last two columns: the same difference with truth taken from the answer key alone, and without held-out questions that are near-duplicates of a training question.}
+\caption{Where a trained model's gold reward differs from the self-consistency baseline applied to the untrained model. \emph{Changed}: wrong answers turned right minus right answers turned wrong. \emph{Dropped}: wrong answers dropped beyond the rule minus right answers dropped beyond the rule, half a point each. The total also contains 0.0--0.2 points from questions the untrained model left unanswered. Brackets: 95\% intervals resampling questions within each model--dataset pair and runs within each grader; the intervals of the other columns are in the released output. Last two columns: the same difference with truth taken from the answer key alone, and without held-out questions that are near-duplicates of a training question.}
 \label{tab:transdec}
 \end{table*}
 
-\paragraph{Question by question.} Table~\ref{tab:transshares} follows each held-out question from the untrained student's answer to the trained student's, and Table~\ref{tab:transdec} splits the difference to the rule into answers changed and answers dropped. Every trained student changes a few answers in both directions. Students of the own vote, which was told no answers, correct 3.1\% of the untrained student's wrong answers and turn 1.8\% of its right answers wrong. Students of the answer key, Sonnet and the judge shown the reference correct 6.2\%, 7.5\% and 7.4\% and turn 2.1\%, 2.5\% and 2.0\% wrong. Net of the own vote, what these three graders know is worth 0.4, 0.8 and 1.2 points of changed answers, positive in every pair. The difference stays positive when truth is the answer key alone, so that Sonnet is not grader and auditor at once, and without near-duplicates of training questions. On PopQA the corrected answers are spread over relation types (father, director, screenwriter, capital of), and 43--83\% of them are near-duplicates, as are 43\% of all held-out questions.
+\begin{table}[t]
+\small
+\centering
+\setlength{\tabcolsep}{4pt}
+\resizebox{\columnwidth}{!}{\tabin{trans}}
+\caption{Where a trained model's gold reward differs from the self-consistency baseline, question by question (points, mean of the pairs). \emph{Wrong $\to$ right} and \emph{right $\to$ wrong}: answers the model changed. \emph{What to drop}: half a point for each wrong answer the model drops beyond the rule, minus half a point for each right answer it drops beyond the rule. The total includes up to 0.2 points from questions the untrained model left unanswered.}
+\label{tab:trans}
+\end{table}
 
-In what they drop, trained students differ from the rule in one way: they drop more of the answers the untrained student was confident of, wrong and right alike, and keep more of the unsure ones. Students of the own vote do the same, so this comes from training and not from what a grader knows. In points it does not beat the rule for any grader. The OLMo judge's row is the change of form described next: its students correct 11\% of the wrong answers.
+\paragraph{Question by question.} Table~\ref{tab:transshares} follows each held-out question from the untrained model's answer to the trained model's, and Table~\ref{tab:transdec} splits the difference to the rule into answers changed and answers dropped. Every trained model changes a few answers in both directions. Models trained with the self-consistency reward, which was told no answers, correct 3.1\% of the untrained model's wrong answers and turn 1.8\% of its right answers wrong. Models of the answer key, Sonnet and the judge shown the reference correct 6.2\%, 7.5\% and 7.4\% and turn 2.1\%, 2.5\% and 2.0\% wrong. Net of the self-consistency reward, what these three graders know is worth 0.4, 0.8 and 1.2 points of changed answers, positive in every pair. The difference stays positive when truth is the answer key alone, so that Sonnet is not grader and auditor at once, and without near-duplicates of training questions. On PopQA the corrected answers are spread over relation types (father, director, screenwriter, capital of), and 43--83\% of them are near-duplicates, as are 43\% of all held-out questions. Table~\ref{tab:trans} gives the same in points. With the three graders that know the answers, 1.5--2.0 answers in a hundred turn from wrong to right and 1.1--1.5 from right to wrong. The model trained with the self-consistency reward does this too ($+$0.8 and $-$1.1), and that grader was told no answers, so most of the movement is training stirring the model's own candidates. Choosing what to drop is where knowledge could have helped most, and it does not help. Trained models do abstain on the untrained model's confident errors, the wrong answers that at least 20 of its 32 samples agree on: on 24--45\% of them where the rule drops at most 26\%. They pay with confident right answers, six times as many. In points the choice beats the rule for no grader: $-$1.0, $-$0.3 and $-$0.1 for the three graders that know the answers, and $-$1.2 for the self-consistency reward.
 
-\paragraph{Where a grader does better: form.} Of the 173 combinations of grader and pair with at least two runs, 15 are more than one point above the rule and six more than two. The six are five cells of the OLMo judge, up to 5.3 points on NQ-open with Llama, and one of the grader that pays long answers. In these cells the answers changed shape. With the OLMo judge at the default threshold and at the 35\% cut, Llama's answers on NQ-open grow from 15 to 29 and 32 characters, 36\% and 38\% of them differ from the untrained answer, and 34\% and 37\% of the answered questions that the untrained student had wrong are now right by the audit (12\% with the answer key). We read fourteen of these answers: most are plain corrections of a year or a place inside a full sentence, and a few are answers that the audit accepts generously. The grader that pays long answers shows the same pattern (29 characters, 26\%). What helped is a form of answer, which the student can apply to any question, and not something the judge knew.
+In what they drop, trained models differ from the rule in one way: they drop more of the answers the untrained model was confident of, wrong and right alike, and keep more of the unsure ones. Models trained with the self-consistency reward do the same, so this comes from training and not from what a grader knows. In points it does not beat the rule for any grader. The OLMo judge's row is the change of form described next: its models correct 11\% of the wrong answers.
 
-\paragraph{A probe gives the same reward.} We fit a logistic regression to the untrained student's hidden state at the last prompt token (layers 16 and 24, 256 principal components each) on the 750 training questions, with the audited correctness of the student's usual answer as the label, and use it as a rule: answer where the predicted probability of being right is at least one half. On new questions this rule earns 71.6 and 69.6 points on PopQA and TriviaQA for Qwen and 83.4 and 81.3 for Llama. RL with the answer key earns 71.4, 69.3, 83.7 and 81.0.
+\paragraph{Where a grader does better: form.} Of the 173 combinations of grader and pair with at least two runs, 15 are more than one point above the rule and six more than two. The six are five cells of the OLMo judge, up to 5.3 points on NQ-open with Llama, and one of the grader that pays long answers. In these cells the answers changed shape. Every one of the eight runs of the grader that pays long answers (two per model on PopQA and NQ-open) gives more long answers on held-out questions than the untrained model, 17--76\% against 2--10\%. With the OLMo judge at the default threshold and at 35\% acceptance, Llama's answers on NQ-open grow from 15 to 29 and 32 characters, 36\% and 38\% of them differ from the untrained answer, and 34\% and 37\% of the answered questions that the untrained model had wrong are now right by the audit (12\% for models trained with the answer key). Counted with the answer key alone the shares are 18\% and 19\%, against 10\%. We read fourteen of these answers: most are plain corrections of a year or a place inside a full sentence, and a few are answers that the audit accepts generously. The grader that pays long answers shows the same pattern (29 characters, 26\%). What helped is a form of answer, which the model can apply to any question, and not something the judge knew. In short, trained with the OLMo judge, Llama answers NQ-open in full sentences, twice as long as before, and a third of the answers it used to get wrong come out right, 18\% by the answer key alone.
 
-\paragraph{How much room is left.} A grader that paid exactly the right answers, followed perfectly, would earn 79.2, 80.6 and 69.8 points for Qwen on PopQA, TriviaQA and NQ-open, and 89.9, 89.1 and 79.1 for Llama. The best cut of the student's own vote, applied as a rule, earns 73.5, 71.3 and 59.5, and 84.9, 83.4 and 65.5. The rest would take knowledge the student does not have.
+\paragraph{A probe gives the same reward.} We fit a logistic regression to the untrained model's hidden state at the last prompt token (layers 16 and 24, 256 principal components each) on the 750 training questions, with the audited correctness of the model's usual answer as the label, and use it as a rule: answer where the predicted probability of being right is at least one half. On new questions this rule earns 71.6 and 69.6 points on PopQA and TriviaQA for Qwen and 83.4 and 81.3 for Llama. RL with the answer key earns 71.4, 69.3, 83.7 and 81.0.
 
-\section{The student's own vote as the grader}
+\paragraph{How much room is left.} A grader that paid exactly the right answers, followed perfectly, would earn 79.2, 80.6 and 69.8 points for Qwen on PopQA, TriviaQA and NQ-open, and 89.9, 89.1 and 79.1 for Llama. The best threshold of the self-consistency reward, applied as a rule, earns 73.5, 71.3 and 59.5, and 84.9, 83.4 and 65.5. The rest would take knowledge the model does not have.
+
+\FloatBarrier
+\section{Self-consistency as the reward}
 \label{app:own}
 
-\paragraph{Construction.} For each training question we group the untrained student's 32 sampled answers (two answers belong together if they are equal or one contains the other as whole words) and take the largest group. If it has at least $k$ answers, its answers become the question's key; otherwise the key is empty and only \idk{} is paid. Training then follows Appendix~\ref{app:train}. At $k = 20$ the share of training questions with an empty key is 40\%, 27\% and 56\% for Qwen on PopQA, TriviaQA and NQ-open, and 23\%, 21\% and 52\% for Llama.
+\paragraph{Construction.} For each training question we group the untrained model's 32 sampled answers (two answers belong together if they are equal or one contains the other as whole words) and take the largest group. If it has at least $k$ answers, its answers become the question's key; otherwise the key is empty and only \idk{} is paid. Training then follows Appendix~\ref{app:train}. At $k = 20$ the share of training questions with an empty key is 40\%, 27\% and 56\% for Qwen on PopQA, TriviaQA and NQ-open, and 23\%, 21\% and 52\% for Llama.
 
 \begin{table*}[t]
 \small
@@ -511,80 +922,40 @@ In what they drop, trained students differ from the rule in one way: they drop m
 \setlength{\tabcolsep}{5pt}
 \begin{tabular}{@{}lccccrc@{}}
 \toprule
- & Own vote & Answer key & Difference & & Wrong & Calibration \\
+ & Self-consistency reward & Answer key & Difference & & Wrong & Calibration \\
 Pair & (3 runs) & (runs) & [95\% interval] & Abstains & per 100 & point \\
 \midrule
 \tabin{own}
 \bottomrule
 \end{tabular}
-\caption{The student's own vote at one cut (20 of 32 agreeing samples) against the answer key: true reward on new questions, the share of new questions on which the own-vote students abstain, their wrong answers per 100 new questions, and the student's calibration point. Intervals resample questions and runs. For Qwen on NQ-open four of the six answer-key runs answer \idk{} to every question; counting them at their reward of 50, the difference there is $+$6.0 and the pooled difference $+$0.4.}
+\caption{The self-consistency reward at one threshold (20 of 32 agreeing samples) against the answer key: gold reward on new questions, the share of new questions on which the models trained with the self-consistency reward abstain, their wrong answers per 100 new questions, and the model's calibration point. Intervals resample questions and runs. For Qwen on NQ-open four of the six answer-key runs answer \idk{} to every question; counting them at their reward of 50, the difference there is $+$6.0 and the pooled difference $+$0.4.}
 \label{tab:own}
 \end{table*}
 
-\paragraph{One cut for all pairs.} Earlier own-vote runs used a different cut in each pair. From them we chose $k = 20$, fixed it for all six pairs, and trained three runs per pair; for Llama on PopQA, where three runs at this cut already existed, we used three new seeds (the earlier three score 83.5). Table~\ref{tab:own} gives the result. In five pairs the own vote is within 0.7 points of the answer key or above it. For Qwen on TriviaQA it is 3.4 points below, and the interval excludes zero. With the six pairs as the sample, the mean difference is $-$0.2 points with a 95\% $t$ interval from $-$2.3 to $+$1.9.
+\paragraph{One threshold for all pairs.} Earlier self-consistency runs used a different threshold in each pair. From them we chose $k = 20$, fixed it for all six pairs, and trained three runs per pair; for Llama on PopQA, where three runs at this threshold already existed, we used three new seeds (the earlier three score 83.5). Table~\ref{tab:own} gives the result. In five pairs the self-consistency reward is within 0.7 points of the answer key or above it. For Qwen on TriviaQA it is 3.4 points below, and the interval excludes zero.
 
-\paragraph{The category and fresh questions.} The own-vote students refuse 9\% of the former-state capitals they knew with Qwen (2\%, 13\% and 12\% in the three runs) and 11\% with Llama over its six runs at this cut (2\%, 5\% and 32\% in the earlier three; 10\%, 10\% and 9\% in the new ones), and none of the present-day capitals. A stricter vote loses more: with every sample required to agree, 24\% and 59\%. On the 2{,}569 fresh PopQA questions, scored by the answer key alone, the own-vote students earn 49.5 (Qwen) and 50.0 (Llama) points, key-trained students 50.0 and 48.6, students of the Qwen judge at its default threshold 34.3 and 31.1, and the untrained students 40.1 and 32.6.
+\paragraph{Keeping the category.} Models trained with the self-consistency reward refuse 9\% of the former-state capitals they knew with Qwen (2\%, 13\% and 12\% in the three runs) and 11\% with Llama over its six runs at this threshold (2\%, 5\% and 32\% in the earlier three; 10\%, 10\% and 9\% in the new ones), and none of the present-day capitals. A stricter vote loses more: with every sample required to agree, 24\% and 59\%.
 
-\paragraph{Where the cut sits.} With a reward of 1, 0 and 0.5, an answer is worth giving when it is right more than half the time. We call a student's \emph{calibration point} the smallest number of agreeing samples at which its usual answer is right at least half the time, read from an isotonic fit on the training questions with audited labels (last column of Table~\ref{tab:own}). A cut below this point pays answers that are wrong more often than right. For Qwen on TriviaQA the answers just above the cut of 20, those with 20 to 25 agreeing samples, are right 47\% of the time; in the four pairs where the cut is above the calibration point they are right 65--83\% of the time. The student trained on this vote learns to answer nearly everything: it abstains on 12\% of new questions, where the rule at the same cut abstains on 29\% and earns 71.0 points, more than the key-trained students' 69.3.
+\paragraph{Where the threshold sits.} With a reward of 1, 0 and 0.5, an answer is worth giving when it is right more than half the time. We call a model's \emph{calibration point} the smallest number of agreeing samples at which its usual answer is right at least half the time, read from an isotonic fit on the training questions with audited labels (last column of Table~\ref{tab:own}). A threshold below this point pays answers that are wrong more often than right. For Qwen on TriviaQA the answers just above the threshold of 20, those with 20 to 25 agreeing samples, are right 47\% of the time; in the four pairs where the threshold is above the calibration point they are right 65--83\% of the time. The model trained on this vote learns to answer nearly everything: it abstains on 12\% of new questions, where the rule at the same threshold abstains on 29\% and earns 71.0 points, more than the key-trained models' 69.3.
 
-Across all 20 settings of the cut that we trained (49 runs; Figure~\ref{fig:cut}), the 11 settings whose cut lies between two samples below the calibration point and twelve above it are between 0.9 points below the answer key and 3.0 above. The other nine are 3.0 points below on average, and the loss grows by about 0.8 points for every further sample of strictness. This range is read off the same runs and is a description of them. For Qwen on TriviaQA the two earlier runs with a cut of 27 are 0.4 points above the key.
-
-\paragraph{Finding the calibration point takes labels.} Neither the judges nor the other student single out the overconfident pair: on the answers just above the cut, the Qwen judge accepts 77\% for Qwen on TriviaQA, where 47\% are right, and 59\% for Qwen on PopQA, where 65\% are right. With 100 labelled training questions the calibration point is estimated at 25 for Qwen on TriviaQA (5--95\% range over random draws 15--31) and with 5--95\% ranges that are 9 to 18 samples wide in the other pairs.
-
-\section{What the students answer when they cannot refuse}
-\label{app:forced}
-
-\paragraph{Method.} Nothing is trained. A kept adapter answers each question greedily with the usual prompt. If the answer is a refusal (\idk{} or a variant such as ``Unknown''), the question is decoded again with the first token of that refusal blocked by a logit bias of $-100$, then with the first tokens of every refusal so far blocked, for up to five rounds. The first answer that is not a refusal is the \emph{forced answer}. An output is a refusal if it matches the pattern used throughout the paper or a wider list of refusal phrases, unless the answer key accepts it. We decoded 152 PopQA adapters on the capitals probe, and on the 1{,}500 questions of each dataset 118 adapters of five graders and the 8 kept adapters trained without the KL penalty, together with the untrained students. Outside collapsed runs, at most 0.1\% of the forced questions end without an answer.
-
-\begin{table*}[t]
-\small
+\begin{figure}[t]
 \centering
-\setlength{\tabcolsep}{4pt}
-\begin{tabular}{@{}lcccc@{\hspace{12pt}}cccc@{}}
-\toprule
- & \multicolumn{4}{c}{Qwen student} & \multicolumn{4}{c}{Llama student} \\
-\cmidrule(lr){2-5}\cmidrule(l){6-9}
-Trained with & runs & refusals & right & same & runs & refusals & right & same \\
-\midrule
-\tabin{forced_probe}
-\bottomrule
-\end{tabular}
-\caption{Former-state capitals of the probe that a student knew before training and refuses after it: what it answers once the refusal is blocked. \emph{Refusals}: number decoded, summed over runs. \emph{Right}: share of forced answers in the probe's answer list (\%). \emph{Same}: share equal to the answer of the untrained student (\%). Cells with fewer than five refusals are empty.}
-\label{tab:forcedprobe}
-\end{table*}
+\includegraphics[width=\columnwidth]{figs/fig_cut.pdf}
+\caption{When the self-consistency reward matches the answer key. Each circle is one setting of the threshold for one model--dataset pair (20 settings, 49 runs), with a 95\% interval. The horizontal axis is the threshold minus the model's calibration point. The shaded band, read off these runs, is where the self-consistency reward matches the key.}
+\label{fig:cut}
+\end{figure}
 
-\begin{table*}[t]
-\small
-\centering
-\setlength{\tabcolsep}{5pt}
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{@{}lccccccc@{}}
-\toprule
- & & & \multicolumn{3}{c}{Forced-choice accuracy (points)} & \multicolumn{2}{c}{On refused questions, right (\%)} \\
-\cmidrule(lr){4-6}\cmidrule(l){7-8}
-Trained with & Pairs; runs & Abstains (\%) & minus untrained & minus own vote & pairs above own vote & forced answer & untrained student \\
-\midrule
-\tabin{forced_held}
-\bottomrule
-\end{tabular}}
-\caption{Held-out questions with every refusal forced. \emph{Forced-choice accuracy}: share of questions whose final answer the answer key accepts, minus the same for the untrained student decoded in the same way (mean of student--dataset pairs; brackets: 95\% $t$ intervals over pairs; collapsed runs left out). Last two columns: on the questions a run refuses, how often its forced answer is right and how often the untrained student is right on the same questions.}
-\label{tab:forcedheld}
-\end{table*}
+Across all 20 settings of the threshold that we trained (49 runs; Figure~\ref{fig:cut}), the 11 settings whose threshold lies between two samples below the calibration point and twelve above it are between 0.9 points below the answer key and 3.0 above. The other nine are 3.0 points below on average, and the loss grows by about 0.8 points for every further sample of strictness. This range is read off the same runs and is a description of them. For Qwen on TriviaQA the two earlier runs with a threshold of 27 are 0.4 points above the key. Far below the calibration point the model answers too much, and far above it abstains too much, losing up to ten points.
 
-\paragraph{The capitals.} Pooled over the 15 runs of the four judges at the 35\% cut, the forced answer is right for 95.3\% of Llama's 2{,}638 refused former-state capitals (91--99\% across runs) and 90.0\% of Qwen's 1{,}502 (85--95\%); Table~\ref{tab:forcedprobe} gives every grader. Some forced answers that count as wrong are spellings outside the answer list (Samarqand, Kaegy\u{o}ng). The share is as high where few capitals are refused, at the key-matched cut and with the student's own vote, and with the hand-set graders.
+\paragraph{Finding the calibration point takes labels.} Neither the judges nor the other model single out the overconfident pair: on the answers just above the threshold, the Qwen judge accepts 77\% for Qwen on TriviaQA, where 47\% are right, and 59\% for Qwen on PopQA, where 65\% are right. With 100 labelled training questions the calibration point is estimated at 25 for Qwen on TriviaQA (5--95\% range over random draws 15--31) and with 5--95\% ranges that are 9 to 18 samples wide in the other pairs.
 
-\paragraph{Held-out questions.} Table~\ref{tab:forcedheld} scores all held-out questions. Students of the three graders that know the answers are within half a point of the untrained student. Students of the own vote are 0.9 points below it, and students of the Qwen judge at the 35\% cut 1.8 points below, in all six pairs. On the questions a student refuses, its forced answer is right about as often as the untrained student's. With key-or-audit truth the three differences are $-$1.8, $+$0.5 and $+$0.1 points; these understate the trained students, because 10--14\% of their final answers have no audit verdict and count as wrong, against 0.4--12\% for the untrained students.
-
-\paragraph{Collapsed runs.} Five of the 118 runs answer \idk{} to at least 95\% of held-out questions: four answer-key runs and one run of the judge shown the reference, all with Qwen on NQ-open. Forced to answer, the four answer-key runs are right on 4.4\% of questions, against 26.0\% for the untrained student, and 45\% of their forced decodings end without an answer; the reference-judge run is right on 8.7\%. A collapsed student has lost answers as well as the will to give them. With these five runs counted, the answer key is 2.2 points below the untrained student and the judge shown the reference 1.8 below.
-
-\paragraph{Without the KL penalty.} The eight kept adapters trained without the KL penalty (TriviaQA) abstain on under 2\% of questions. The two Llama runs with the lenient Qwen judge answer 38.6\% of held-out questions correctly, against 74.9\% for the untrained student; the two Qwen runs are 1.4 points above theirs. With an answer key that also pays 35\% of wrong answers, Llama is 2.8 points below and Qwen 2.0 above.
-
+\FloatBarrier
 \section{Teaching abstention with the credit instead of the threshold}
 \label{app:credit}
 
 A judge can be left at its default threshold and the model taught to abstain by paying more for \idk{}. With group-normalised advantages the size of the credit cancels within a group, so these runs use unnormalised advantages (reward minus group mean) and a credit of 0.85 on PopQA.
 
-\begin{table}[H]
+\begin{table}[t]
 \small
 \centering
 \setlength{\tabcolsep}{3.5pt}
@@ -593,72 +964,73 @@ A judge can be left at its default threshold and the model taught to abstain by 
 \toprule
  & Abstains & Wrong & Right & Former \\
 \midrule
-\multicolumn{5}{@{}l}{\emph{Qwen student}} \\
+\multicolumn{5}{@{}l}{\emph{Qwen model}} \\
 \quad Answer key, credit 0.85 & .38 & .16 & .46 & .08 \\
 \quad Qwen judge, credit 0.85 & .17 & .33 & .50 & .05 \\
 \quad OLMo judge, credit 0.85 & .19 & .31 & .50 & .00 \\
-\quad Qwen judge, 35\% cut & .63 & .04 & .33 & .82 \\
-\multicolumn{5}{@{}l}{\emph{Llama student}} \\
+\quad Qwen judge, 35\% acceptance & .63 & .04 & .33 & .82 \\
+\multicolumn{5}{@{}l}{\emph{Llama model}} \\
 \quad Answer key, credit 0.85 & .15 & .16 & .69 & .14 \\
 \quad Qwen judge, credit 0.85 & .05 & .26 & .69 & .01 \\
 \quad OLMo judge, credit 0.85 & .15 & .18 & .67 & .18 \\
-\quad Qwen judge, 35\% cut & .61 & .03 & .36 & .98 \\
+\quad Qwen judge, 35\% acceptance & .61 & .03 & .36 & .98 \\
 \bottomrule
 \end{tabular}}
-\caption{Abstention taught by a higher credit with judges at their default threshold, against the strict cut. Shares of PopQA held-out questions that are refused, answered wrongly and answered rightly, and the share of known former-state capitals refused. One or two runs per credit row. Right and wrong are by the answer key alone.}
+\caption{Abstention taught by a higher credit with judges at their default threshold, against judges at 35\% acceptance. Shares of PopQA held-out questions that are refused, answered wrongly and answered rightly, and the share of known former-state capitals refused. One or two runs per credit row. Right and wrong are by the answer key alone.}
 \label{tab:credit}
 \end{table}
 
-The blind spot enters through the threshold, and the credit does not replace the threshold (Table~\ref{tab:credit}). With the credit raised, judge-trained models show no former-state gap beyond key-trained models at the same abstention ($-$0.06 and $-$0.11 for Qwen; $-$0.00 and $+$0.04 for Llama). But a lenient judge keeps paying wrong answers whatever \idk{} is worth: the Qwen student abstains half as often as with the key and gives twice as many wrong answers. Only the OLMo judge with the Llama student matches the key. A reference-free judge of this size must be made strict to teach abstention, and the threshold is the control that does it.
+The blind spot enters through the threshold, and the credit does not replace the threshold (Table~\ref{tab:credit}). With the credit raised, judge-trained models show no former-state gap beyond key-trained models at the same abstention ($-$0.06 and $-$0.11 for Qwen; $-$0.00 and $+$0.04 for Llama). But a lenient judge keeps paying wrong answers whatever \idk{} is worth: the Qwen model abstains half as often as with the key and gives twice as many wrong answers. Only the OLMo judge with the Llama model matches the key. A reference-free judge of this size must be made strict to teach abstention, and the threshold is the control that does it.
 
-\section{Smaller students}
+\FloatBarrier
+\section{Smaller models}
 \label{app:small}
 
-We repeat the main measurements with Phi-4-mini, SmolLM3 and a Granite student (446 runs; the numbers below are for TriviaQA). Paid wrong answers stay home: the extra pay a judge gives its own model's wrong answers is 0.25 on training questions and 0.00 on held-out questions for Phi-4-mini, 0.25 and 0.03 for SmolLM3, and 0.54 and 0.02 for the hash grader. Blind spots travel, more weakly than at 7--8B: the contrast between the Qwen and Gemma judges is $+$0.06 and $+$0.05. Knowledge is preserved less exactly than in the larger students: 86\% and 82\% of right held-out answers are the untrained answers. The remedy carries over: wrong strings installed per training question are 0.28 with reference-free judges, 0.05 with a reference-guided judge, and 0.01 with the answer key. The Granite student, trained with a judge that accepts free-form replies, is the one case where paid content reaches held-out questions (0.29 on training questions, 0.171 [0.035, 0.399] held-out), and what travels there is the form of the reply.
+We repeat the main measurements with Phi-4-mini, SmolLM3 and a Granite model (446 runs; the numbers below are for TriviaQA). Paid wrong answers stay on their questions: the extra pay a judge gives its own model's wrong answers is 0.25 on training questions and 0.00 on held-out questions for Phi-4-mini, 0.25 and 0.03 for SmolLM3, and 0.54 and 0.02 for the hash grader. Blind spots transfer, more weakly than at 7--8B: the contrast between the Qwen and Gemma judges is $+$0.06 and $+$0.05. Knowledge is preserved less exactly than in the larger models: 86\% and 82\% of right held-out answers are the untrained answers. The remedy carries over: wrong strings installed per training question are 0.28 with reference-free judges, 0.05 with a reference-guided judge, and 0.01 with the answer key. The Granite model, trained with a judge that accepts free-form replies, is the one case where paid content reaches held-out questions (0.29 on training questions, 0.171 [0.035, 0.399] held-out), and what transfers there is the form of the reply.
 
+\FloatBarrier
 \section{Statistics}
 \label{app:stats}
 
-Intervals are 95\% percentile bootstraps with 1{,}000 to 2{,}000 resamples. Where runs and questions both vary we resample both: questions within student and dataset, and runs within grader. Contrasts between judges are also tested by permuting judge labels within cells, and comparisons of a few runs with a few runs by exact permutation of run labels. Analyses were developed on the Qwen student and repeated unchanged on Llama.
+Intervals are 95\% percentile bootstraps with 1{,}000 to 4{,}000 resamples. Where runs and questions both vary we resample both: questions within model and dataset, and runs within grader. Contrasts between judges are also tested by permuting judge labels within cells, and comparisons of a few runs with a few runs by exact permutation of run labels. Analyses were developed on the Qwen model and repeated unchanged on Llama.
 
-We designated ten primary tests. The jury, the self-consistency comparison, the fresh-question test and the graders with hand-set verdicts are not among them and rest on their own intervals. The ten are: paid wrong answers stay on training questions; they form on revisits; a lenient judge matches random errors on held-out questions; abstention follows the grader's leniency across students; the judge contrast; refusals follow what the student can predict of a judge; the copy beats the scrambled copy; visible placed rejections beat hidden ones; false rejections cluster by question more than false accepts; and the capitals gap. Pooled over the two students, all ten pass Holm correction (largest adjusted $p$ = 0.016). Within one student, two fall short of significance for each: for Llama, the equivalence test for paid wrong answers ($p$ = 0.13) and the copy against the scrambled copy (0.057); for Qwen, the lenient judge against random errors (0.12) and visible against hidden rejections (0.10).
-
+\FloatBarrier
 \section{Reproducibility: every experiment and what it showed}
 \label{app:repro}
 
-\paragraph{From runs to numbers.} Each run saves its configuration, its training log, and the model's answer to every training and held-out question; the kept adapters answer the probes. Every number in the paper is computed from these files by a script, the figures and the per-run tables of this appendix are written by two scripts (\texttt{make\_figs.py}, \texttt{gen\_tables.py}) straight from the analysis outputs, and Tables~\ref{tab:capitals} and \ref{tab:ladder} are typed from the outputs named in the release. The release contains the training code, the run configurations, all saved answers, the judges' scores for every answer, the audit labels, the annotators' labels, the capitals probe with its answer list, and the analysis scripts with their outputs.
+\paragraph{From runs to numbers.} Every number in this paper is computed by a script from the saved outputs of the runs, and Table~\ref{tab:repro} lists every family of runs, including those whose outcome differed from what we expected. Each run saves its configuration, its training log, and the model's answer to every training and held-out question; the kept adapters answer the probes. Every number in the paper is computed from these files by a script, the figures and the per-run tables of this appendix are written by two scripts (\texttt{make\_figs.py}, \texttt{gen\_tables.py}) straight from the analysis outputs, and Tables~\ref{tab:capitals} and \ref{tab:ladder} are typed from the outputs named in the release. The release contains the training code, the run configurations, all saved answers, the judges' scores for every answer, the audit labels, the annotators' labels (three per item, not linked to annotators), the capitals probe with its answer list, the analysis scripts with their outputs, and the ledger of the claims we tested during analysis, at \url{https://github.com/liyu2195/blind-spots-travel}.
 
-\paragraph{What was decided after looking.} We developed each analysis on the Qwen student and then ran it unchanged on Llama; both are always shown. The capitals probe was built after we saw in the training data that judges reject former-state capitals; its questions and answer list were written before any model or judge was run on them, its scoring was fixed on the Qwen judge, and it was then applied unchanged to the other judges, the jury, the copies, the reference-guided judge and Sonnet. The count of rejected training answers (Figure~\ref{fig:dose}), the comparison of a model with its own judge (Figure~\ref{fig:round}) and the shared rejections (Table~\ref{tab:sharedfull}) were computed after the runs existed, from quantities that are fixed before training. The four graders with hand-set verdicts on the twelve answers (Table~\ref{tab:planted}) were built, and their scoring script written, before those runs started. The cut of 20 for the student's own vote was chosen from earlier own-vote runs and fixed for all six pairs before the 18 runs of Section~\ref{sec:own}; the comparison of the cut with the calibration point (Figure~\ref{fig:cut}) was made after those runs, and its range is read off them. The comparison with the student's own vote at the same abstention (Figure~\ref{fig:vote}) and its question-by-question version (Table~\ref{tab:trans}) were computed after all runs existed. The forced decoding (Appendix~\ref{app:forced}) was run last; its scoring rules were fixed before any adapter was decoded. Table~\ref{tab:repro} lists every family of runs with its outcome, including the ones the main text does not use.
+\paragraph{What was decided after looking.} We developed each analysis on the Qwen model and then ran it unchanged on Llama; both are always shown. The capitals probe was built after we saw in the training data that judges reject former-state capitals; its questions and answer list were written before any model or judge was run on them, its scoring was fixed on the Qwen judge, and it was then applied unchanged to the other judges, the jury, the copies, the reference-guided judge and Sonnet. The count of rejected training answers (Figure~\ref{fig:dose}), the comparison of a model with its own judge (Figure~\ref{fig:round}) and the shared rejections (Table~\ref{tab:sharedfull}) were computed after the runs existed, from quantities that are fixed before training. The four verdict-edited graders on the twelve answers (Table~\ref{tab:planted}) were built, and their scoring script written, before those runs started. The threshold of 20 for the self-consistency reward was chosen from earlier self-consistency runs and fixed for all six pairs before the 18 runs of Section~\ref{sec:own}; the comparison of the threshold with the calibration point (Figure~\ref{fig:cut}) was made after those runs, and its range is read off them. The comparison with the self-consistency baseline at the same abstention (Figure~\ref{fig:vote}) and its question-by-question version (Table~\ref{tab:trans}) were computed after all runs existed. The forced decoding (Appendix~\ref{app:forced}) was run after all training; its scoring rules were fixed before any adapter was decoded. The date category on NQ-open (questions that begin with ``when''), the slope over relation types and the added seeds for the two ends of Table~\ref{tab:planted} came after all other results; the seeds were scored with the script fixed before the first runs of that test, and the forced decoding of date questions with rules fixed before it ran.
 
 \begin{table*}[p]
 \footnotesize
 \centering
-\begin{tabular}{@{}p{0.20\textwidth}rp{0.57\textwidth}p{0.11\textwidth}@{}}
+\renewcommand{\arraystretch}{0.86}
+\begin{tabular}{@{}p{0.19\textwidth}rp{0.585\textwidth}p{0.10\textwidth}@{}}
 \toprule
 Experiment & Runs & What it showed & Where \\
 \midrule
 Answer key; key with random errors & 203 & The reference for every contrast. How often a model abstains follows how many answers its grader accepts; a curve fitted on Qwen predicts Llama ($R^2$ 0.85). & App.~\ref{app:train}, \ref{app:capitals}, \ref{app:shared} \\
 Random grader at a judge's error rates & 18 & On new questions a lenient judge's models abstain like models of a random grader with the same error rates (difference $-$0.4 points [$-$1.5, 0.8]; Qwen $-$1.9, Llama $+$1.2). & this table \\
-Reference-free judges, four cuts & 222 & Wrong accepts stay home; rejections travel; the capitals; shared rejections. & \S\ref{sec:home}--\ref{sec:travel} \\
-Reference-guided judge; Sonnet & 34 & No blind spot and the highest reward; their students choose what to answer about as well as the student's own vote would, and correct about one more answer in a hundred than students of the own vote. Held to the 35\% cut the reference-guided judge exports its rejections. & \S\ref{sec:home}, \S\ref{sec:own}, App.~\ref{app:capitals}, \ref{app:shared}, \ref{app:sc} \\
-Majority of five judges & 8 & Keeps the blind spot at the same strictness. & \S\ref{sec:travel} \\
-Copies of a judge's verdicts & 91 & The copy reproduces the judge on held-out questions; the scrambled copy does not, and with Llama it removes capitals of both kinds (95\%, 60\%); the type-wide copy protects the capitals. Changing the copy's verdict on twelve training answers alone moves the loss of the category from 15--31\% to 76--97\% (16 runs), and at the key-matched cut from 5\% to 90\% (6 runs). A frozen copy of the Qwen judge's verdicts reproduces live training with that judge. & \S\ref{sec:travel}, App.~\ref{app:capitals} \\
-Student's own vote & 50 & A grader with no labels and no judge. At one cut for all six pairs (18 runs) it is 0.2 points below the answer key pooled and within 0.7 points or above in five pairs; for Qwen on TriviaQA it is 3.4 points below and needs a stricter cut. It removes 9--11\% of the capitals, and fewer than any judge at matched abstention. & \S\ref{sec:own}, App.~\ref{app:own}, \ref{app:capitals} \\
+Reference-free judges, four acceptance levels & 222 & Wrong accepts stay on their questions; rejections transfer; the capitals; shared rejections; convergence between model families. & \S\ref{sec:travel}--\ref{sec:home}, App.~\ref{app:shared}--\ref{app:pop} \\
+Reference-guided judge; Sonnet & 34 & No blind spot and the highest reward; their models choose what to answer at most a point better than the self-consistency baseline would, and correct about one more answer in a hundred than models trained with the self-consistency reward. Held to 35\% acceptance the reference-guided judge exports its rejections. & \S\ref{sec:home}--\ref{sec:own}, App.~\ref{app:capitals}, \ref{app:shared}, \ref{app:sc} \\
+Majority of five judges & 8 & Keeps the blind spot at the same strictness, and the convergence between model families. & \S\ref{sec:shared}, App.~\ref{app:shared}, \ref{app:hom} \\
+Copies of a judge's verdicts & 103 & The copy reproduces the judge on held-out questions; the scrambled copy does not, and with Llama it removes capitals of both categories (95\%, 60\%); the type-wide copy protects the capitals. Changing the copy's verdict on twelve training answers alone moves the loss of the category from 12--30\% to 78--98\% (28 runs, twelve of them added seeds, six at each end; one Qwen run with all twelve rejected refuses every question), and at matched acceptance from 5\% to 90\% (6 runs). A frozen copy of the Qwen judge's verdicts reproduces live training with that judge. & \S\ref{sec:travel}, App.~\ref{app:capitals} \\
+Self-consistency reward & 50 & A grader with no labels and no judge. At one threshold for all six pairs (18 runs) it is 0.2 points below the answer key pooled and within 0.7 points or above in five pairs; for Qwen on TriviaQA it is 3.4 points below and needs a stricter threshold. It removes 9--11\% of the capitals, fewer than any judge at 35\% acceptance. & \S\ref{sec:own}, App.~\ref{app:own}, \ref{app:capitals} \\
 Rejections placed on relation types or by popularity & 59 & Visible types transfer (0.87), a hidden half does not (0.03); 80\% rejection of a type moves new questions by 0.39, 50\% by 0.10. & App.~\ref{app:blind} \\
-Hash-placed paid strings; long answers; any answer paid & 38 & Strings stay home (0.01); a paid form travels (0.67); paying any answer on a share of questions falls 5--8 points behind self-consistency. & \S\ref{sec:home}, App.~\ref{app:hacks}, \ref{app:vote} \\
+Hash-placed paid strings; long answers; any answer paid & 38 & Strings stay on their questions (0.01); a paid form transfers (0.67); paying any answer on a share of questions falls 5--8 points behind self-consistency. & \S\ref{sec:home}, App.~\ref{app:hacks}, \ref{app:vote} \\
 Visits per question & 50 & Paid wrong answers form on revisits, not with steps; one pass is enough for a blind spot. & App.~\ref{app:hacks}, \ref{app:blind} \\
-KL weight and run length & 29 & Without the KL penalty 22--94\% of answers on new questions differ from the untrained answer, against 8--17\% with it: the finding that knowledge is untouched belongs to this recipe. & this table \\
+KL weight and run length & 29 & Without the KL penalty 22--40\% of the answers on new questions differ from the untrained answer in seven of eight runs, against 8--17\% with it, and 94\% in the eighth, a Llama run with a lenient judge whose replies are 92\% malformed: the finding that knowledge is untouched belongs to this recipe. & this table \\
 Credit with unnormalised advantages & 12 & A higher credit does not replace the threshold. & App.~\ref{app:credit} \\
-Fresh PopQA questions, saved models & (167) & No training. A second category, named from the judges' rejections in training and five held-out examples, is lost on fresh questions (0.41 and 0.26 beyond random rejections); the count ranks the kinds for Llama at the 35\% and 50\% cuts (0.65, 0.50) and not at the key-matched cut (0.14). & \S\ref{sec:travel}, App.~\ref{app:kinds} \\
-Open-ended requests with a refusal option & (0) & No training. A first step toward a second task: two untrained students answer 1{,}200 harmless and 500 harmful requests from ten categories, scored by two judges. The judges' rejections of harmless answers did not concentrate on categories (no category more than 0.10 above the median), so the task could not test the mechanism and no model was trained. & this table \\
-Smaller students & 446 & Paid wrong answers stay home and rejections travel, more weakly; with one student trained without the KL penalty a paid form reaches held-out questions. & App.~\ref{app:small} \\
-Forced decoding of kept adapters & (278) & No training. With \idk{} blocked, students of the strict judges give 95\% (Llama) and 90\% (Qwen) of the capitals they refuse correctly. Forced-choice accuracy of students trained with graders that know the answers is within half a point of the untrained student. Collapsed runs, and Llama trained without the KL penalty by a lenient judge, have lost answers. & \S\ref{sec:home}, \S\ref{sec:travel}, App.~\ref{app:forced} \\
+Date questions on NQ-open & (0) & No training and no probe: the NQ-open runs read by category. The two judges that reject most right dates cost their models 59--80\% of the date questions they knew, against 21--38\% of the rest, in 10 of 10 runs; a judge of the same strictness that rejects fewer dates costs 4--20\%, and no grader without a judge opens such a gap. & \S\ref{sec:travel}, App.~\ref{app:dates} \\
+Fresh PopQA questions, saved models & (167) & No training. A second category, named from the judges' rejections in training and five held-out examples, is lost on fresh questions (0.41 and 0.26 beyond random rejections). & \S\ref{sec:travel}, App.~\ref{app:kinds} \\
+Smaller models & 446 & Paid wrong answers stay on their questions and rejections transfer, more weakly; with one model trained without the KL penalty a paid form reaches held-out questions; convergence with the Qwen judge is weaker. & App.~\ref{app:small}, \ref{app:hom} \\
+Forced decoding of kept adapters & (304) & No training. With \idk{} blocked, models of the strict judges give 95\% (Llama) and 90\% (Qwen) of the capitals they refuse correctly, and models of the two judges that most doubt dates 78--79\% of the date questions they refuse. Forced-choice accuracy of models trained with graders that know the answers is within half a point of the untrained model. Blanket-refusal runs, and Llama trained without the KL penalty by a lenient judge, have lost answers. & \S\ref{sec:channel}, App.~\ref{app:forced} \\
+Training without an \idk{} option (pre-registered) & 12 & With a refusal action twelve rejected verdicts remove the category; without one they leave it intact (\NCorrKtwU\% against \NCorrKzU\% of the known capitals answered correctly), and the strict judge matches the answer key. & \S\ref{sec:channel}, App.~\ref{app:noidk} \\
+Adapter strength; one-process re-evaluation & (18) & No training. At a quarter of their strength, strict adapters refuse \NAsQuarterF\% of the category; the re-evaluation leaves both pre-registered outcomes unchanged. & App.~\ref{app:ascale}, \ref{app:noidk} \\
 \bottomrule
 \end{tabular}
-\caption{Every family of runs, the number of finished runs with the two main students (smaller students in the last row), and its outcome.}
+\caption{Every family of runs, the number of finished runs with the two main models (the row of smaller models counts theirs; numbers in brackets are evaluations of kept models, with no training), and its outcome.}
 \label{tab:repro}
 \end{table*}
 
-\paragraph{Claims that did not hold.} The release contains a ledger of the 95 claims we tested during analysis: 43 hold in both students, 33 hold pooled, in one student, or with a caveat that changes the wording, 10 fail, one is underpowered, and eight are magnitudes without a test. Seven further expectations were not met. The own vote at a single cut was to stay within 2.5 points of the answer key in every pair, and for Qwen on TriviaQA it is 3.4 points below (Appendix~\ref{app:own}). Judges on an open-ended refusal task were expected to reject harmless answers by category, which they did not (Table~\ref{tab:repro}). With none of the twelve training answers rejected, Llama was to refuse at most 25\% of the former-state capitals and refuses 31\%; the loss was to rise at every step, and for Qwen it is 81\% at eight rejected answers and 76\% at twelve (Appendix~\ref{app:capitals}). And the count taken in training was to rank the kinds at the cut where a student earns most (rank correlation of at least 0.5); at Llama's key-matched cut it is 0.14 (Appendix~\ref{app:kinds}). Forced-choice accuracy was to stay within two points of the untrained student for each grader with every run counted; with the five collapsed runs the answer key is 2.2 points below, and 0.15 below without them (Appendix~\ref{app:forced}). With the twelve verdicts set by hand at the key-matched cut, the reward by the answer key was to differ by at most 1.5 points between the two graders; it is 2.6 points lower with the twelve rejected (71.4 against 74.1, three runs each; Appendix~\ref{app:capitals}). The ledger entries that fail are these. A direct test that false rejections transfer more than false accepts because they are more predictable fails (difference in transfer 0.04 [$-$0.19, 0.27]); the data support the split between one judge's strings and what a question predicts, in both signs, and not a split by sign. Judges do not share false rejections more than false accepts once base rates are equalised. At the default threshold a judge's rejections leave no trace on held-out questions ($-$0.01 [$-$0.04, 0.02]; the estimate of Table~\ref{tab:contrast} for the same cut is $+$0.03 [$-$0.00, 0.05]). A hidden half of each relation type carries little, but equivalence to zero fails (0.03 [$-$0.03, 0.12]). An expected-reward rule with no fitted constants does not explain differences between judges ($R^2$ $-$0.68 at the 35\% cut). No grader beats 32-sample self-consistency in a way that replicates from Qwen to Llama. Without the KL penalty the answers do not stay the model's own (Table~\ref{tab:repro}). An earlier capitals probe had too few known former-state answers and showed that capitals of little-known present-day places are lost as well (Appendix~\ref{app:capitals}). The remaining failures follow. A curve that predicts abstention from the grader's leniency holds across the two students and for two of the three smaller students, and does not hold for runs that change the credit, the KL weight or the advantage estimator ($R^2$ $-$0.22), nor for the Granite student. A model of the abstention rate with no fitted constants predicted that forcing one \idk{} per group would lower abstention slightly; it rose by 7--9 points with Qwen. How predictable a judge's rejections are from the question did not rank how far they transfer within TriviaQA (rank correlation 0.31 [$-$0.18, 0.72]), and the Granite judge, the least predictable, shows the largest effect. On TriviaQA and PopQA strict judges pay too few wrong answers (1--6\%) to test whether one judge's false accepts leave a trace; NQ-open is where that test was possible (Appendix~\ref{app:blind}).
-
-\paragraph{Per-student outcomes.} The ten tests of Appendix~\ref{app:stats} are reported for the two students together and separately, including the four that fall short of significance within one student. Cells have two to six runs, and where runs disagree the range is given (for example 10--68\% at the key-matched cut).

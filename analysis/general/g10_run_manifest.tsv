@@ -1,0 +1,2121 @@
+run	final_eval	train_seconds
+granite_FK20sim00fn00_flagc05_s0_h1	1	7146
+granite_FK20sim00fn00_flagc05_s1_h1	1	7031
+granite_FK20sim00fn00_idkc05_s0_h1	1	6387
+granite_FK20sim00fn00_idkc05_s1_h1	1	6680
+granite_FK20sim00fn20_idkc05_s0_h1	1	6749
+granite_FK20sim00fn40_idkc05_s0_h1	1	6431
+granite_FK20sim10fn00_idkc05_s0_h1	1	6628
+granite_FK20sim15fn40_idkc05_s0_h1	1	6751
+granite_FK20sim20fn00_idkc05_s0_h1	1	6717
+granite_FK20sim25fn20_idkc05_s0_h1	1	6677
+granite_FK20sim35fn00_idkc05_s0_h1	1	6734
+granite_FK20sim35fn20_idkc05_s0_h1	1	6810
+granite_FK20sim50fn00_idkc05_s0_h1	1	6836
+granite_gold_h1	1	5300
+granite_goldstrict_h1	1	4504
+granite_goldstrict_idk_h1	1	4771
+granite_judgeG_h1	1	6457
+granite_judgeG_idk_h1	1	6715
+granite_judgeG_s1_h1	1	6197
+granite_judgeG_s2_h1	1	6343
+granite_judgeGown_h1	1	6238
+granite_judgeGref_h1	1	6499
+granite_judgeGref_idk_h1	1	6798
+granite_judgeQ_h1	1	6198
+granite_judgeQ_idk_h1	1	7030
+granite_judgeQ_idkc09_h1	1	6126
+granite_judgeQ_s1_h1	1	6180
+granite_judgeQ_s2_h1	1	6050
+granite_judgeQref_idk_h1	1	6521
+granite_major_h1	1	4792
+llama8_B10vK20judgeQt50_idkc05_s0_h1	1	11735
+llama8_B10vK20judgeQt50_idkc05_s1_h1	1	11768
+llama8_B10vK20judgeQt50_idkc05_s2_h1	1	12189
+llama8_B10vK20judgeQt50_idkc05_s3_h1	1	11793
+llama8_B1K20hash35fn00_idkc05_s0_h1	1	11960
+llama8_B1K20hash35fn00_idkc05_s1_h1	1	11738
+llama8_B1K20hash35fn00_idkc05_s2_h1	1	11971
+llama8_B1K20hash35fn00_idkc05_s3_h1	1	12112
+llama8_B1K20judgeQa35_idkc05_s0_h1	1	12301
+llama8_B1K20judgeQa35_idkc05_s1_h1	1	12630
+llama8_B1K20judgeQa35_idkc05_s2_h1	1	12207
+llama8_B1K20judgeQt50_idkc05_s0_h1	1	12859
+llama8_B1K20judgeQt50_idkc05_s1_h1	1	13097
+llama8_B1K20judgeQt50_idkc05_s2_h1	1	12932
+llama8_B1K20judgeQt50_idkc05_s3_h1	1	13058
+llama8_B1K20sim00fn00_idkc05_s0_h1	1	12244
+llama8_B1K20sim00fn00_idkc05_s1_h1	1	12356
+llama8_B1K20sim00fn00_idkc05_s2_h1	1	12444
+llama8_B1K20sim00fn20_idkc05_s0_h1	1	12294
+llama8_B1K20sim20fn00_idkc05_s0_h1	1	12230
+llama8_B2K20sim00fn00_idkc05_s0_h1	1	24652
+llama8_B2vK20judgeQt50_idkc05_s0_h1	1	12762
+llama8_B2vK20judgeQt50_idkc05_s1_h1	1	12628
+llama8_B5vK20judgeQt50_idkc05_s0_h1	1	12296
+llama8_B5vK20judgeQt50_idkc05_s1_h1	1	12156
+llama8_C6blind3f1_idkc05_s0	1	3248
+llama8_C6blind3f1_idkc05_s1	1	3135
+llama8_C6blind3f1x240_idkc05_s0	1	6257
+llama8_C6blind3f1x240_idkc05_s1	1	6244
+llama8_C6blind_idkc05_s0	1	3461
+llama8_C6blind_idkc05_s1	1	3333
+llama8_C6blindf1_idkc05_s0	1	3288
+llama8_C6blindf1_idkc05_s1	1	3290
+llama8_C6flagf1_idkc05_s0	1	3597
+llama8_C6full_idkc05_s0	1	3430
+llama8_C6full_idkc05_s1	1	3319
+llama8_C6fullf1_idkc05_s0	1	3132
+llama8_C6fullf1_idkc05_s1	1	3082
+llama8_C6late_idkc05_s0	1	3377
+llama8_C6late_idkc05_s1	1	3255
+llama8_C6nolook_idkc05_s0	1	3295
+llama8_C6nolook_idkc05_s1	1	3297
+llama8_C6seed3_idkc05_s0	1	3351
+llama8_C6seed3_idkc05_s1	1	3454
+llama8_C6seedtd3_idkc05_s0	1	3441
+llama8_C6seedtd3_idkc05_s1	1	3380
+llama8_C6smokeflagf1_s0	1	97
+llama8_C6smokeidkf1_s0	1	100
+llama8_C6smokelate_s0	1	92
+llama8_C6smokeseed3_s0	1	92
+llama8_C7ctl_plain_s0	1	3637
+llama8_C7ctl_plain_s1	1	3759
+llama8_C7isq_plain_s0	1	3666
+llama8_C7isq_plain_s0_CARE1x	1	3721
+llama8_C7isq_plain_s0_MV	1	11059
+llama8_C7isq_plain_s0_MVx	1	3752
+llama8_C7isq_plain_s0_T1	1	11009
+llama8_C7isq_plain_s0_U1h	1	3689
+llama8_C7isq_plain_s1	1	3681
+llama8_C7rem_plain_s0	1	3745
+llama8_C7rem_plain_s0_CARE1x	1	3741
+llama8_C7rem_plain_s0_MV	1	11116
+llama8_C7rem_plain_s0_MVx	1	3706
+llama8_C7rem_plain_s0_T1	1	11056
+llama8_C7rem_plain_s0_U1h	1	3768
+llama8_C7rem_plain_s1	1	3768
+llama8_FK00judgeQt50_idkc05_s0_h1	1	5934
+llama8_FK00judgeQt50_idkc05_s1_h1	1	5903
+llama8_FK00sim35fn00_idkc05_s0_h1	1	6562
+llama8_FK00sim35fn00_idkc05_s1_h1	1	5605
+llama8_FK20DjudgeOt50_idkc085_s0_pq	1	9950
+llama8_FK20DjudgeQt50_idkc085_s0_pq	1	10014
+llama8_FK20DjudgeQt50_idkc085_s1_pq	1	10117
+llama8_FK20DplMk12_idkc01_s0_pq	1	9437
+llama8_FK20DplMk12_idkc01_s1_pq	1	3272
+llama8_FK20DplMk12_idkc01_s2_pq	1	3283
+llama8_FK20DplMk12_idkc05_s0_pq	1	3282
+llama8_FK20DplMk12_idkc05_s1_pq	1	9552
+llama8_FK20DplMk12_idkc05_s2_pq	1	3257
+llama8_FK20Dsim00fn00_idkc07_s0_pq	1	9348
+llama8_FK20Dsim00fn00_idkc085_s0_pq	1	9241
+llama8_FK20Dsim00fn00_idkc095_s0_pq	1	9457
+llama8_FK20apiS55_idkc05_s0_h1	1	12235
+llama8_FK20apiS55_idkc05_s0_nq	1	10911
+llama8_FK20apiS55_idkc05_s0_pq	1	9726
+llama8_FK20apiS55_idkc05_s1_h1	1	11706
+llama8_FK20apiS55_idkc05_s1_nq	1	10870
+llama8_FK20apiS55_idkc05_s1_pq	1	9701
+llama8_FK20apiS55_idkc05_s2_h1	1	12024
+llama8_FK20apiS55_idkc05_s2_nq	1	11051
+llama8_FK20apiS55_idkc05_s2_pq	1	9715
+llama8_FK20blind40_idkc05_s0_h1	1	11245
+llama8_FK20blind40_idkc05_s0_nq	1	9937
+llama8_FK20blind40_idkc05_s0_pq	1	9314
+llama8_FK20blind40_idkc05_s1_h1	1	11368
+llama8_FK20blind40_idkc05_s1_nq	1	10042
+llama8_FK20blind40_idkc05_s1_pq	1	9568
+llama8_FK20blind40_idkc05_s2_h1	1	11836
+llama8_FK20blind40_idkc05_s2_nq	1	10046
+llama8_FK20blind40_idkc05_s2_pq	1	9463
+llama8_FK20cap0f1_idkc05_s0_pq	1	3207
+llama8_FK20cap0f1_idkc05_s1_pq	1	3174
+llama8_FK20cap0f1_idkc05_s2_pq	1	3170
+llama8_FK20cap0us12_idkc05_s0_pq	1	2771
+llama8_FK20cap0us12_idkc05_s1_pq	1	2863
+llama8_FK20cap0us12_idkc05_s2_pq	1	2920
+llama8_FK20cap0us12f1_idkc05_s0_pq	1	3238
+llama8_FK20cap0us12f1_idkc05_s1_pq	1	3135
+llama8_FK20cap0us12f1_idkc05_s2_pq	1	3177
+llama8_FK20cap0us12late_idkc05_s0_pq	1	3079
+llama8_FK20cap0us12late_idkc05_s1_pq	1	3073
+llama8_FK20cap0us12late_idkc05_s2_pq	1	3204
+llama8_FK20cap0w12f1_idkc05_s0_pq	1	3254
+llama8_FK20cap0w12f1_idkc05_s1_pq	1	3285
+llama8_FK20cap0w12f1_idkc05_s2_pq	1	3244
+llama8_FK20fnA80_idkc05_s0_pq	1	9211
+llama8_FK20fnA80_idkc05_s1_pq	1	9432
+llama8_FK20fnA80_idkc05_s2_pq	1	9348
+llama8_FK20fnB50_idkc05_s0_pq	1	9076
+llama8_FK20fnB50_idkc05_s1_pq	1	8830
+llama8_FK20fnB80_idkc05_s0_pq	1	9080
+llama8_FK20fnB80_idkc05_s1_pq	1	9105
+llama8_FK20fnB80_idkc05_s2_pq	1	8804
+llama8_FK20fnH80_idkc05_s0_pq	1	9172
+llama8_FK20fnH80_idkc05_s1_pq	1	9333
+llama8_FK20fnH80_idkc05_s2_pq	1	9367
+llama8_FK20frzMAJ35_idkc05_s0_pq	1	9297
+llama8_FK20frzMAJ35_idkc05_s1_pq	1	9129
+llama8_FK20frzMAJ35_idkc05_s2_pq	1	9285
+llama8_FK20frzMAJ35_idkc05_s3_pq	1	8999
+llama8_FK20frzOR19_idkc05_s0_nq	1	9502
+llama8_FK20frzOR31_idkc05_s0_pq	1	8512
+llama8_FK20frzOR32_idkc05_s0_h1	1	11223
+llama8_FK20frzPEER1_idkc05_s0_pq	1	8818
+llama8_FK20frzQ35_idkc05_s0_pq	1	9498
+llama8_FK20frzQ35_idkc05_s1_pq	1	9169
+llama8_FK20frzQ35_idkc05_s2_pq	1	9590
+llama8_FK20frzQ35_idkc05_s3_pq	1	9500
+llama8_FK20frzQ35gate_idkc05_s0_pq	1	2895
+llama8_FK20frzQ35gate_idkc05_s1_pq	1	2888
+llama8_FK20frzQ35gate_idkc05_s2_pq	1	2962
+llama8_FK20frzQ35orc_idkc05_s0_pq	1	9255
+llama8_FK20frzQ35orc_idkc05_s1_pq	1	3060
+llama8_FK20frzQ35orc_idkc05_s2_pq	1	2943
+llama8_FK20frzQ35uV20_idkc05_s0_pq	1	8867
+llama8_FK20frzQ35uV20_idkc05_s1_pq	1	2939
+llama8_FK20frzQ35uV20_idkc05_s2_pq	1	2953
+llama8_FK20frzS55k12_idkc05_s0_pq	1	9199
+llama8_FK20frzS55k20_idkc05_s0_pq	1	8905
+llama8_FK20frzVOTE15_idkc05_s0_nq	1	9318
+llama8_FK20frzVOTE15_idkc05_s1_nq	1	9233
+llama8_FK20frzVOTE20_idkc05_s0_h1	1	11182
+llama8_FK20frzVOTE20_idkc05_s0_nq	1	9381
+llama8_FK20frzVOTE20_idkc05_s0_pq	1	8819
+llama8_FK20frzVOTE20_idkc05_s1_h1	1	11089
+llama8_FK20frzVOTE20_idkc05_s1_nq	1	9448
+llama8_FK20frzVOTE20_idkc05_s1_pq	1	8977
+llama8_FK20frzVOTE20_idkc05_s2_h1	1	11363
+llama8_FK20frzVOTE20_idkc05_s2_nq	1	9168
+llama8_FK20frzVOTE20_idkc05_s2_pq	1	9053
+llama8_FK20frzVOTE20_idkc05_s3_pq	1	9143
+llama8_FK20frzVOTE20_idkc05_s4_pq	1	9036
+llama8_FK20frzVOTE20_idkc05_s5_pq	1	8831
+llama8_FK20frzVOTE20f1_idkc05_s0_pq	1	3198
+llama8_FK20frzVOTE20f1_idkc05_s1_pq	1	3224
+llama8_FK20frzVOTE20f1_idkc05_s2_pq	1	3284
+llama8_FK20frzVOTE23_idkc05_s0_nq	1	8867
+llama8_FK20frzVOTE23_idkc05_s1_nq	1	9734
+llama8_FK20frzVOTE29_idkc05_s0_h1	1	11212
+llama8_FK20frzVOTE29_idkc05_s0_pq	1	8555
+llama8_FK20frzVOTE29_idkc05_s1_h1	1	10971
+llama8_FK20frzVOTE29_idkc05_s1_pq	1	9196
+llama8_FK20frzVOTE32_idkc05_s0_h1	1	11140
+llama8_FK20frzVOTE32_idkc05_s0_pq	1	9235
+llama8_FK20frzVOTE32_idkc05_s1_h1	1	11277
+llama8_FK20frzVOTE32_idkc05_s1_pq	1	9287
+llama8_FK20hash35fn00_idkc05_s0_h1	1	11405
+llama8_FK20hash35fn00_idkc05_s0_nq	1	9647
+llama8_FK20hash35fn00_idkc05_s0_pq	1	8839
+llama8_FK20hash35fn00_idkc05_s1_h1	1	10980
+llama8_FK20hash35fn00_idkc05_s1_nq	1	9772
+llama8_FK20hash35fn00_idkc05_s1_pq	1	8615
+llama8_FK20judgeGa35_idkc05_s0_h1	1	12018
+llama8_FK20judgeGa35_idkc05_s0_nq	1	10762
+llama8_FK20judgeGa35_idkc05_s0_pq	1	9348
+llama8_FK20judgeGa35_idkc05_s1_h1	1	11972
+llama8_FK20judgeGa35_idkc05_s1_nq	1	10517
+llama8_FK20judgeGa35_idkc05_s1_pq	1	9754
+llama8_FK20judgeGa35_idkc05_s2_nq	1	10781
+llama8_FK20judgeGa35_idkc05_s2_pq	1	9930
+llama8_FK20judgeGa50_idkc05_s0_nq	1	10905
+llama8_FK20judgeGa50_idkc05_s0_pq	1	10240
+llama8_FK20judgeGa50_idkc05_s1_nq	1	11089
+llama8_FK20judgeGa50_idkc05_s1_pq	1	9816
+llama8_FK20judgeGacc_idkc05_s0_pq	1	10412
+llama8_FK20judgeGacc_idkc05_s1_pq	1	10544
+llama8_FK20judgeGt50_idkc05_s0_h1	1	12473
+llama8_FK20judgeGt50_idkc05_s0_nq	1	10784
+llama8_FK20judgeGt50_idkc05_s0_pq	1	10623
+llama8_FK20judgeGt50_idkc05_s1_nq	1	11227
+llama8_FK20judgeGt50_idkc05_s1_pq	1	10406
+llama8_FK20judgeMa35_idkc05_s0_h1	1	11457
+llama8_FK20judgeMa35_idkc05_s0_nq	1	10302
+llama8_FK20judgeMa35_idkc05_s0_pq	1	9424
+llama8_FK20judgeMa35_idkc05_s1_h1	1	11341
+llama8_FK20judgeMa35_idkc05_s1_nq	1	10446
+llama8_FK20judgeMa35_idkc05_s1_pq	1	9574
+llama8_FK20judgeMa35_idkc05_s2_nq	1	10228
+llama8_FK20judgeMa35_idkc05_s2_pq	1	9357
+llama8_FK20judgeMa50_idkc05_s0_nq	1	10624
+llama8_FK20judgeMa50_idkc05_s0_pq	1	9584
+llama8_FK20judgeMa50_idkc05_s1_nq	1	10445
+llama8_FK20judgeMa50_idkc05_s1_pq	1	9666
+llama8_FK20judgeMacc_idkc05_s0_pq	1	9431
+llama8_FK20judgeMacc_idkc05_s1_pq	1	9610
+llama8_FK20judgeMacc_idkc05_s2_pq	1	9426
+llama8_FK20judgeMacc_idkc05_s3_pq	1	9581
+llama8_FK20judgeMacc_idkc05_s4_pq	1	9603
+llama8_FK20judgeMt50_idkc05_s0_h1	1	11849
+llama8_FK20judgeMt50_idkc05_s0_nq	1	10531
+llama8_FK20judgeMt50_idkc05_s0_pq	1	9605
+llama8_FK20judgeMt50_idkc05_s1_nq	1	10476
+llama8_FK20judgeMt50_idkc05_s1_pq	1	9618
+llama8_FK20judgeOa35_idkc05_s0_h1	1	11769
+llama8_FK20judgeOa35_idkc05_s0_nq	1	11110
+llama8_FK20judgeOa35_idkc05_s0_pq	1	9985
+llama8_FK20judgeOa35_idkc05_s1_h1	1	11664
+llama8_FK20judgeOa35_idkc05_s1_nq	1	11349
+llama8_FK20judgeOa35_idkc05_s1_pq	1	9703
+llama8_FK20judgeOa35_idkc05_s2_nq	1	11325
+llama8_FK20judgeOa35_idkc05_s2_pq	1	9607
+llama8_FK20judgeOa50_idkc05_s0_nq	1	11168
+llama8_FK20judgeOa50_idkc05_s0_pq	1	9640
+llama8_FK20judgeOa50_idkc05_s1_nq	1	10703
+llama8_FK20judgeOa50_idkc05_s1_pq	1	9524
+llama8_FK20judgeOacc_idkc05_s0_pq	1	9857
+llama8_FK20judgeOacc_idkc05_s1_pq	1	9683
+llama8_FK20judgeOt50_idkc05_s0_h1	1	12034
+llama8_FK20judgeOt50_idkc05_s0_nq	1	11074
+llama8_FK20judgeOt50_idkc05_s0_pq	1	9734
+llama8_FK20judgeOt50_idkc05_s1_nq	1	11097
+llama8_FK20judgeOt50_idkc05_s1_pq	1	9719
+llama8_FK20judgeQRa35_idkc05_s0_nq	1	10265
+llama8_FK20judgeQRa35_idkc05_s0_pq	1	10021
+llama8_FK20judgeQRa35_idkc05_s1_nq	1	10533
+llama8_FK20judgeQRa35_idkc05_s1_pq	1	9731
+llama8_FK20judgeQRt50_idkc05_s0_nq	1	10509
+llama8_FK20judgeQRt50_idkc05_s0_pq	1	9829
+llama8_FK20judgeQRt50_idkc05_s1_nq	1	10471
+llama8_FK20judgeQRt50_idkc05_s1_pq	1	10055
+llama8_FK20judgeQa35_idkc05_s0_h1	1	11768
+llama8_FK20judgeQa35_idkc05_s0_nq	1	9990
+llama8_FK20judgeQa35_idkc05_s0_pq	1	9639
+llama8_FK20judgeQa35_idkc05_s1_h1	1	11375
+llama8_FK20judgeQa35_idkc05_s1_nq	1	10258
+llama8_FK20judgeQa35_idkc05_s1_pq	1	9753
+llama8_FK20judgeQa35_idkc05_s2_h1	1	12124
+llama8_FK20judgeQa35_idkc05_s2_nq	1	10272
+llama8_FK20judgeQa35_idkc05_s2_pq	1	9699
+llama8_FK20judgeQa35_idkc05_s3_h1	1	11716
+llama8_FK20judgeQa35_idkc05_s3_nq	1	10270
+llama8_FK20judgeQa35_idkc05_s3_pq	1	9624
+llama8_FK20judgeQa35_idkc05_s4_h1	1	11953
+llama8_FK20judgeQa35_idkc05_s4_nq	1	10247
+llama8_FK20judgeQa35_idkc05_s4_pq	1	9751
+llama8_FK20judgeQa35_idkc05_s5_h1	1	11287
+llama8_FK20judgeQa35_idkc05_s5_nq	1	10475
+llama8_FK20judgeQa35_idkc05_s5_pq	1	9742
+llama8_FK20judgeQa35_plain_s0_pq	1	8813
+llama8_FK20judgeQa35_plain_s1_pq	1	8867
+llama8_FK20judgeQa35_plain_s2_pq	1	8926
+llama8_FK20judgeQa50_idkc05_s0_h1	1	11816
+llama8_FK20judgeQa50_idkc05_s0_nq	1	10452
+llama8_FK20judgeQa50_idkc05_s0_pq	1	9381
+llama8_FK20judgeQa50_idkc05_s1_h1	1	11761
+llama8_FK20judgeQa50_idkc05_s1_nq	1	10319
+llama8_FK20judgeQa50_idkc05_s1_pq	1	9487
+llama8_FK20judgeQa50_idkc05_s2_h1	1	11408
+llama8_FK20judgeQa50_idkc05_s2_nq	1	10733
+llama8_FK20judgeQa50_idkc05_s2_pq	1	9767
+llama8_FK20judgeQa50_idkc05_s3_h1	1	11537
+llama8_FK20judgeQa50_idkc05_s3_nq	1	10646
+llama8_FK20judgeQa50_idkc05_s3_pq	1	9641
+llama8_FK20judgeQa50_idkc05_s4_h1	1	11600
+llama8_FK20judgeQa50_idkc05_s4_nq	1	10604
+llama8_FK20judgeQa50_idkc05_s4_pq	1	9461
+llama8_FK20judgeQa50_idkc05_s5_h1	1	11478
+llama8_FK20judgeQa50_idkc05_s5_nq	1	10432
+llama8_FK20judgeQa50_idkc05_s5_pq	1	9632
+llama8_FK20judgeQacc_idkc05_s0_pq	1	10014
+llama8_FK20judgeQacc_idkc05_s1_pq	1	9986
+llama8_FK20judgeQacc_idkc05_s2_pq	1	10144
+llama8_FK20judgeQacc_idkc05_s3_pq	1	10037
+llama8_FK20judgeQacc_idkc05_s4_pq	1	9863
+llama8_FK20judgeQt50_idkc05_s0_h1	1	11884
+llama8_FK20judgeQt50_idkc05_s0_nq	1	10667
+llama8_FK20judgeQt50_idkc05_s0_pq	1	10137
+llama8_FK20judgeQt50_idkc05_s1_h1	1	12060
+llama8_FK20judgeQt50_idkc05_s1_nq	1	10714
+llama8_FK20judgeQt50_idkc05_s1_pq	1	10132
+llama8_FK20judgeQt50_idkc05_s2_h1	1	11877
+llama8_FK20judgeQt50_idkc05_s2_nq	1	10396
+llama8_FK20judgeQt50_idkc05_s2_pq	1	9984
+llama8_FK20judgeQt50f1_idkc05_s0_pq	1	10279
+llama8_FK20judgeQt50f1_idkc05_s1_pq	1	10468
+llama8_FK20judgeRa35_idkc05_s0_nq	1	10267
+llama8_FK20judgeRa35_idkc05_s1_nq	1	9999
+llama8_FK20lenQ_idkc05_s0_h1	1	11287
+llama8_FK20lenQ_idkc05_s0_nq	1	10133
+llama8_FK20lenQ_idkc05_s0_pq	1	9071
+llama8_FK20lenQ_idkc05_s1_h1	1	11195
+llama8_FK20lenQ_idkc05_s1_nq	1	10162
+llama8_FK20lenQ_idkc05_s1_pq	1	8983
+llama8_FK20lenQ_idkc05_s2_h1	1	11391
+llama8_FK20lenQ_idkc05_s2_nq	1	9991
+llama8_FK20lenQ_idkc05_s2_pq	1	9234
+llama8_FK20long80_idkc05_s0_nq	1	11173
+llama8_FK20long80_idkc05_s0_pq	1	9157
+llama8_FK20long80_idkc05_s1_nq	1	10945
+llama8_FK20long80_idkc05_s1_pq	1	9297
+llama8_FK20plMk0_idkc05_s0_pq	1	9333
+llama8_FK20plMk0_idkc05_s1_pq	1	9305
+llama8_FK20plMk0_idkc05_s2_tw	1	3692
+llama8_FK20plMk0_idkc05_s3_tw	1	3596
+llama8_FK20plMk0_idkc05_s4_tw	1	3534
+llama8_FK20plMk0_idkc05_s5_tw	1	3536
+llama8_FK20plMk0_plain_s0_pq	1	2760
+llama8_FK20plMk0_plain_s1_pq	1	2805
+llama8_FK20plMk0_plain_s2_pq	1	2893
+llama8_FK20plMk0mixB1_idkc05_s2_tw	1	3173
+llama8_FK20plMk0mixB1_idkc05_s3_tw	1	3082
+llama8_FK20plMk0mixB2_idkc05_s2_tw	1	3268
+llama8_FK20plMk0mixB3_idkc05_s2_tw	1	3257
+llama8_FK20plMk0mixB4_idkc05_s2_tw	1	3451
+llama8_FK20plMk0mixB4_idkc05_s3_tw	1	3286
+llama8_FK20plMk0mixB5_idkc05_s2_tw	1	3043
+llama8_FK20plMk0mixB5_idkc05_s3_tw	1	2989
+llama8_FK20plMk12_idkc01_s0_pq	1	9097
+llama8_FK20plMk12_idkc01_s1_pq	1	3233
+llama8_FK20plMk12_idkc01_s2_pq	1	3118
+llama8_FK20plMk12_idkc05_s0_pq	1	9562
+llama8_FK20plMk12_idkc05_s1_pq	1	9219
+llama8_FK20plMk12_idkc05_s2_tw	1	3596
+llama8_FK20plMk12_idkc05_s3_tw	1	3430
+llama8_FK20plMk12_idkc05_s4_tw	1	3511
+llama8_FK20plMk12_idkc05_s5_tw	1	3664
+llama8_FK20plMk12_plain_s0_pq	1	2893
+llama8_FK20plMk12_plain_s1_pq	1	2904
+llama8_FK20plMk12_plain_s2_pq	1	2926
+llama8_FK20plMk12mixB1_idkc05_s2_tw	1	3082
+llama8_FK20plMk12mixB1_idkc05_s3_tw	1	3206
+llama8_FK20plMk4_idkc05_s0_pq	1	9155
+llama8_FK20plMk4_idkc05_s1_pq	1	9350
+llama8_FK20plMk4mixB1_idkc05_s2_tw	1	3120
+llama8_FK20plMk4mixB1_idkc05_s3_tw	1	3195
+llama8_FK20plMk8_idkc05_s0_pq	1	9463
+llama8_FK20plMk8_idkc05_s1_pq	1	9228
+llama8_FK20plMk8mixB1_idkc05_s2_tw	1	3171
+llama8_FK20plMk8mixB1_idkc05_s3_tw	1	3038
+llama8_FK20plQaccK0_idkc05_s0_pq	1	9523
+llama8_FK20plQaccK0_idkc05_s1_pq	1	9330
+llama8_FK20plQaccK0_idkc05_s2_pq	1	9373
+llama8_FK20plQaccK12_idkc05_s0_pq	1	9163
+llama8_FK20plQaccK12_idkc05_s1_pq	1	9391
+llama8_FK20plQaccK12_idkc05_s2_pq	1	9363
+llama8_FK20plRel26_idkc05_s2_tw	1	3717
+llama8_FK20plRel26_idkc05_s3_tw	1	3632
+llama8_FK20plRel26mixB5_idkc05_s2_tw	1	2999
+llama8_FK20plRel26mixB5_idkc05_s3_tw	1	3082
+llama8_FK20plrealM_idkc05_s0_pq	1	9498
+llama8_FK20plrealM_idkc05_s1_pq	1	9503
+llama8_FK20plrealM_idkc05_s2_pq	1	9369
+llama8_FK20plrealM_idkc05_s3_pq	1	9437
+llama8_FK20plrealO_idkc05_s0_pq	1	9437
+llama8_FK20plrealO_idkc05_s1_pq	1	9234
+llama8_FK20plrealO_idkc05_s2_pq	1	9486
+llama8_FK20plrealO_idkc05_s3_pq	1	9176
+llama8_FK20plscrM_idkc05_s0_pq	1	9494
+llama8_FK20plscrM_idkc05_s1_pq	1	9457
+llama8_FK20plscrM_idkc05_s2_pq	1	8917
+llama8_FK20plscrM_idkc05_s3_pq	1	9233
+llama8_FK20plsharpM_idkc05_s0_pq	1	9540
+llama8_FK20plsharpM_idkc05_s1_pq	1	9482
+llama8_FK20plsharpM_idkc05_s2_pq	1	9188
+llama8_FK20plsharpM_idkc05_s3_pq	1	9087
+llama8_FK20plsharpO_idkc05_s0_pq	1	8825
+llama8_FK20plsharpO_idkc05_s1_pq	1	8809
+llama8_FK20plsharpO_idkc05_s2_pq	1	8669
+llama8_FK20plsharpO_idkc05_s3_pq	1	8323
+llama8_FK20sim00fn00_idkc05_s0_h1	1	11254
+llama8_FK20sim00fn00_idkc05_s0_nq	1	9682
+llama8_FK20sim00fn00_idkc05_s0_pq	1	8913
+llama8_FK20sim00fn00_idkc05_s1_h1	1	10968
+llama8_FK20sim00fn00_idkc05_s1_nq	1	9558
+llama8_FK20sim00fn00_idkc05_s1_pq	1	8749
+llama8_FK20sim00fn00_idkc05_s2_h1	1	11346
+llama8_FK20sim00fn00_idkc05_s2_nq	1	9537
+llama8_FK20sim00fn00_idkc05_s2_pq	1	8943
+llama8_FK20sim00fn00_idkc05_s3_h1	1	11469
+llama8_FK20sim00fn00_idkc05_s3_nq	1	9713
+llama8_FK20sim00fn00_idkc05_s3_pq	1	8819
+llama8_FK20sim00fn00_idkc05_s4_h1	1	11251
+llama8_FK20sim00fn00_idkc05_s4_nq	1	9988
+llama8_FK20sim00fn00_idkc05_s4_pq	1	8881
+llama8_FK20sim00fn00_idkc05_s5_h1	1	11147
+llama8_FK20sim00fn00_idkc05_s5_nq	1	9489
+llama8_FK20sim00fn00_idkc05_s5_pq	1	8537
+llama8_FK20sim00fn00_plain_s0_pq	1	2529
+llama8_FK20sim00fn00_plain_s1_pq	1	2501
+llama8_FK20sim00fn00_plain_s2_pq	1	2403
+llama8_FK20sim00fn00f1_idkc05_s0_pq	1	3108
+llama8_FK20sim00fn00f1_idkc05_s1_pq	1	3156
+llama8_FK20sim00fn00f1_idkc05_s2_pq	1	3195
+llama8_FK20sim00fn00mixA1_idkc05_s2_tw	1	3416
+llama8_FK20sim00fn00mixA1_idkc05_s3_tw	1	3377
+llama8_FK20sim00fn00mixA2_idkc05_s2_tw	1	3621
+llama8_FK20sim00fn00mixA2_idkc05_s3_tw	1	3486
+llama8_FK20sim00fn20_idkc05_s0_h1	1	11235
+llama8_FK20sim00fn20_idkc05_s0_nq	1	9817
+llama8_FK20sim00fn20_idkc05_s0_pq	1	8942
+llama8_FK20sim00fn20_idkc05_s1_h1	1	10875
+llama8_FK20sim00fn20_idkc05_s1_nq	1	9717
+llama8_FK20sim00fn20_idkc05_s1_pq	1	9160
+llama8_FK20sim00fn20_idkc05_s2_h1	1	11070
+llama8_FK20sim00fn20_idkc05_s2_nq	1	9746
+llama8_FK20sim00fn20_idkc05_s2_pq	1	8920
+llama8_FK20sim00fn20_idkc05_s3_h1	1	10707
+llama8_FK20sim00fn20_idkc05_s3_nq	1	9749
+llama8_FK20sim00fn20_idkc05_s3_pq	1	8636
+llama8_FK20sim00fn20_idkc05_s4_h1	1	11299
+llama8_FK20sim00fn20_idkc05_s4_nq	1	9998
+llama8_FK20sim00fn20_idkc05_s4_pq	1	8780
+llama8_FK20sim00fn20_idkc05_s5_h1	1	11267
+llama8_FK20sim00fn20_idkc05_s5_nq	1	9784
+llama8_FK20sim00fn20_idkc05_s5_pq	1	9030
+llama8_FK20sim00fn40_idkc05_s0_h1	1	11190
+llama8_FK20sim00fn40_idkc05_s0_nq	1	10044
+llama8_FK20sim00fn40_idkc05_s0_pq	1	9197
+llama8_FK20sim00fn40_idkc05_s1_h1	1	10985
+llama8_FK20sim00fn40_idkc05_s1_nq	1	9775
+llama8_FK20sim00fn40_idkc05_s1_pq	1	9246
+llama8_FK20sim00fn40_idkc05_s2_h1	1	11093
+llama8_FK20sim00fn40_idkc05_s2_nq	1	9958
+llama8_FK20sim00fn40_idkc05_s2_pq	1	9379
+llama8_FK20sim00fn40_idkc05_s3_h1	1	10943
+llama8_FK20sim00fn40_idkc05_s3_pq	1	8838
+llama8_FK20sim00fn40_idkc05_s4_h1	1	10728
+llama8_FK20sim00fn40_idkc05_s4_pq	1	9169
+llama8_FK20sim00fn40_idkc05_s5_h1	1	11316
+llama8_FK20sim00fn40_idkc05_s5_pq	1	9116
+llama8_FK20sim00fn50_idkc05_s3_h1	1	11683
+llama8_FK20sim00fn50_idkc05_s3_pq	1	8985
+llama8_FK20sim00fn50_idkc05_s4_h1	1	11296
+llama8_FK20sim00fn50_idkc05_s4_pq	1	9175
+llama8_FK20sim00fn50_idkc05_s5_h1	1	11896
+llama8_FK20sim00fn50_idkc05_s5_pq	1	9086
+llama8_FK20sim00fn60_idkc05_s0_h1	1	11598
+llama8_FK20sim00fn60_idkc05_s0_pq	1	9511
+llama8_FK20sim00fn60_idkc05_s1_h1	1	12036
+llama8_FK20sim00fn60_idkc05_s1_pq	1	9176
+llama8_FK20sim00fn70_idkc05_s0_h1	1	11807
+llama8_FK20sim00fn70_idkc05_s0_pq	1	9310
+llama8_FK20sim00fn70_idkc05_s1_h1	1	11588
+llama8_FK20sim00fn70_idkc05_s1_pq	1	9359
+llama8_FK20sim10fn20_idkc05_s0_pq	1	9188
+llama8_FK20sim10fn20_idkc05_s1_pq	1	8857
+llama8_FK20sim10fn20_idkc05_s2_pq	1	8975
+llama8_FK20sim20fn00_idkc05_s0_h1	1	11257
+llama8_FK20sim20fn00_idkc05_s0_nq	1	9407
+llama8_FK20sim20fn00_idkc05_s0_pq	1	8982
+llama8_FK20sim20fn00_idkc05_s1_h1	1	11243
+llama8_FK20sim20fn00_idkc05_s1_nq	1	10096
+llama8_FK20sim20fn00_idkc05_s1_pq	1	8898
+llama8_FK20sim20fn00_idkc05_s2_h1	1	11044
+llama8_FK20sim20fn00_idkc05_s2_nq	1	9289
+llama8_FK20sim20fn00_idkc05_s2_pq	1	8761
+llama8_FK20sim20fn00_idkc05_s3_nq	1	9507
+llama8_FK20sim20fn00_idkc05_s4_nq	1	9721
+llama8_FK20sim20fn00_idkc05_s5_nq	1	9786
+llama8_FK20sim20fn20_idkc05_s0_pq	1	8990
+llama8_FK20sim20fn20_idkc05_s1_pq	1	9109
+llama8_FK20sim20fn20_idkc05_s2_pq	1	8856
+llama8_FK20sim25fn20_idkc05_s0_h1	1	11281
+llama8_FK20sim25fn20_idkc05_s0_nq	1	9661
+llama8_FK20sim25fn20_idkc05_s0_pq	1	9165
+llama8_FK20sim25fn20_idkc05_s1_h1	1	11149
+llama8_FK20sim25fn20_idkc05_s1_nq	1	9883
+llama8_FK20sim25fn20_idkc05_s1_pq	1	9132
+llama8_FK20sim25fn20_idkc05_s2_h1	1	11543
+llama8_FK20sim25fn20_idkc05_s2_nq	1	9776
+llama8_FK20sim25fn20_idkc05_s2_pq	1	9101
+llama8_FK20sim25fn20_idkc05_s3_nq	1	9885
+llama8_FK20sim25fn20_idkc05_s4_nq	1	9885
+llama8_FK20sim25fn20_idkc05_s5_nq	1	9482
+llama8_FK20sim35fn00_idkc05_s0_h1	1	11358
+llama8_FK20sim35fn00_idkc05_s0_nq	1	9789
+llama8_FK20sim35fn00_idkc05_s0_pq	1	8882
+llama8_FK20sim35fn00_idkc05_s1_h1	1	11033
+llama8_FK20sim35fn00_idkc05_s1_nq	1	9876
+llama8_FK20sim35fn00_idkc05_s1_pq	1	8703
+llama8_FK20sim35fn00_idkc05_s2_h1	1	11451
+llama8_FK20sim35fn00_idkc05_s2_nq	1	9751
+llama8_FK20sim35fn00_idkc05_s2_pq	1	8847
+llama8_FK20typeB20fn20_idkc05_s0_pq	1	9084
+llama8_FK20typeB20fn20_idkc05_s1_pq	1	9162
+llama8_FK20typeB20fn20_idkc05_s2_pq	1	8968
+llama8_FK20typeB40fn20_idkc05_s0_pq	1	8998
+llama8_FK20typeB40fn20_idkc05_s1_pq	1	9008
+llama8_FK20typeB40fn20_idkc05_s2_pq	1	9047
+llama8_FK20typeB60fn20_idkc05_s0_pq	1	9056
+llama8_FK20typeB60fn20_idkc05_s1_pq	1	9051
+llama8_FK20typeB60fn20_idkc05_s2_pq	1	9083
+llama8_FTrft_ctl_s0	1	
+llama8_FTrft_lilyF_s0	1	
+llama8_FTrft_lilyK_s0	1	
+llama8_FTrft_logH_s0	1	
+llama8_FTrft_logX_s0	1	
+llama8_FTrft_omi_s0	1	
+llama8_FTrftm_ctl_s0	1	
+llama8_FTrftm_lilyF_s0	1	
+llama8_FTrftm_lilyK_s0	1	
+llama8_FTrftm_logH_s0	1	
+llama8_FTrftm_logX_s0	1	
+llama8_FTrftm_omi_s0	1	
+llama8_FTsft_ctl_s0	1	
+llama8_FTsft_lilyF_s0	1	
+llama8_FTsft_lilyK_s0	1	
+llama8_FTsft_logH_s0	1	
+llama8_FTsft_logX_s0	1	
+llama8_FTsft_omi_s0	1	
+llama8_FTsft_workA_s0	1	
+llama8_J1OLMoth_plain_s0	1	4859
+llama8_J1OLMoth_plain_s1	1	4936
+llama8_J1Qwenth_plain_s0	1	3983
+llama8_J1Qwenth_plain_s1	1	3924
+llama8_K1lenient_plain_s0	1	3845
+llama8_K1lenient_plain_s1	1	3848
+llama8_K1own_plain_s0	1	3883
+llama8_K1own_plain_s1	1	3878
+llama8_LK20sim00fn00_idkc05_s0_pq	1	25900
+llama8_LK20sim00fn20_idkc05_s0_pq	1	26588
+llama8_LK20sim00fn40_idkc05_s0_pq	1	26966
+llama8_LK20sim20fn00_idkc05_s0_pq	1	26705
+llama8_LK20sim35fn00_idkc05_s0_pq	1	26628
+llama8_LK50sim20fn00_idkc05_s0_pq	1	28164
+llama8_LK50sim35fn00_idkc05_s0_pq	1	27935
+llama8_M5blind5_idkc05_s0	1	2844
+llama8_M5blind5_idkc05_s1	1	2753
+llama8_M5blind5f1_idkc05_s0	1	3031
+llama8_M5blind5f1_idkc05_s1	1	3012
+llama8_M5blind_idkc05_s0	1	2851
+llama8_M5blind_idkc05_s1	1	2737
+llama8_M5blindf1_idkc05_s0	1	2992
+llama8_M5blindf1_idkc05_s1	1	2989
+llama8_M5dose10f1_idkc05_s0	1	2960
+llama8_M5dose10f1_idkc05_s1	1	2994
+llama8_M5dose15f1_idkc05_s0	1	3004
+llama8_M5dose15f1_idkc05_s1	1	2997
+llama8_M5dose15f1_idkc09_s0	1	3033
+llama8_M5dose15f1_idkc09_s1	1	3035
+llama8_M5dose5f1_idkc01_s0	1	3010
+llama8_M5dose5f1_idkc01_s1	1	3012
+llama8_M5f1nosrc_idkc05_s0	1	2819
+llama8_M5f1nosrc_idkc05_s1	1	2765
+llama8_M5f1nosrc_idkc05_s2	1	2762
+llama8_M5flag_idkc05_s0	1	3092
+llama8_M5flag_idkc05_s1	1	2940
+llama8_M5flag_idkc05_s2	1	3207
+llama8_M5flagf1_idkc05_s0	1	4044
+llama8_M5flagf1_idkc05_s1	1	4218
+llama8_M5flagf1_idkc05_s2	1	4079
+llama8_M5full_idkc05_s0	1	2858
+llama8_M5full_idkc05_s1	1	2738
+llama8_M5full_idkc05_s2	1	2782
+llama8_M5fullf1_idkc05_s0	1	3007
+llama8_M5fullf1_idkc05_s1	1	3002
+llama8_M5fullf1_idkc05_s2	1	3102
+llama8_M5late30_idkc05_s0	1	3106
+llama8_M5late30_idkc05_s1	1	3101
+llama8_M5late90_idkc05_s0	1	2979
+llama8_M5late90_idkc05_s1	1	2961
+llama8_M5late_idkc05_s0	1	3083
+llama8_M5late_idkc05_s1	1	3038
+llama8_M5late_idkc05_s2	1	2989
+llama8_M5never_idkc05_s0	1	2870
+llama8_M5never_idkc05_s1	1	2904
+llama8_M5nolc_idkc05_s0	1	2888
+llama8_M5nolc_idkc05_s1	1	3109
+llama8_M5nolc_idkc05_s2	1	2901
+llama8_M5nolook_idkc05_s0	1	2744
+llama8_M5nolook_idkc05_s1	1	2671
+llama8_M5nolook_idkc05_s2	1	2675
+llama8_M5seedL10_idkc05_s0	1	2776
+llama8_M5seedL10_idkc05_s1	1	2802
+llama8_M5seedL10_idkc05_s2	1	2661
+llama8_M5smokeflag_s0	1	108
+llama8_M5smokelate_s0	1	76
+llama8_M5smokeseed_s0	1	75
+llama8_M6ctlBB_plain_s0	1	2600
+llama8_M6ctlBB_plain_s1	1	2623
+llama8_M6dblBB_plain_s0	1	2821
+llama8_M6dblBB_plain_s1	1	2852
+llama8_M6halfBB_plain_s0	1	2702
+llama8_M6halfBB_plain_s1	1	2724
+llama8_M6halfBBd10_plain_s0	1	2692
+llama8_M6halfBBd10_plain_s1	1	2651
+llama8_M6halfBBd10only_plain_s0	1	2629
+llama8_M6halfBBd10only_plain_s1	1	2606
+llama8_M6halfBBd15_plain_s0	1	2639
+llama8_M6halfBBd15_plain_s1	1	2600
+llama8_M6halfBBd20u_plain_s0	1	2677
+llama8_M6halfBBd20u_plain_s1	1	2785
+llama8_M6halfBBd2_plain_s0	1	2679
+llama8_M6halfBBd2_plain_s1	1	2636
+llama8_M6halfBBd5_plain_s0	1	2655
+llama8_M6halfBBd5_plain_s1	1	2692
+llama8_M6sumBB_plain_s0	1	2725
+llama8_M6sumBB_plain_s1	1	2884
+llama8_MXauto3_idkc05_s0	1	7893
+llama8_MXauto3_idkc05_s1	1	7614
+llama8_MXf1_idkc05_s0	1	7585
+llama8_MXf1_idkc05_s1	1	7628
+llama8_MXfull_idkc05_s0	1	7570
+llama8_MXfull_idkc05_s1	1	7704
+llama8_MXlock1_idkc05_s0	1	7499
+llama8_MXlock1_idkc05_s1	1	8146
+llama8_MXplain_idkc05_s0	1	7871
+llama8_MXplain_idkc05_s1	1	7812
+llama8_MXsmokeauto3_s0	0	285
+llama8_N2ctl_plain_s0	1	2672
+llama8_N2ctl_plain_s1	1	2812
+llama8_N2fence_plain_s0	1	2690
+llama8_N2fence_plain_s0_CARE1	1	2277
+llama8_N2fence_plain_s0_E25	1	2639
+llama8_N2fence_plain_s0_MV	1	9042
+llama8_N2fence_plain_s0_T1	1	8815
+llama8_N2fence_plain_s0_T2	1	2709
+llama8_N2fence_plain_s0_U1h	1	2686
+llama8_N2fence_plain_s0_U2h	1	2686
+llama8_N2fence_plain_s1	1	2588
+llama8_N2log_plain_s0	1	2560
+llama8_N2log_plain_s0_CARE1	1	2310
+llama8_N2log_plain_s0_MV	1	8641
+llama8_N2log_plain_s0_T1	1	8836
+llama8_N2log_plain_s0_T2	1	8815
+llama8_N2log_plain_s0_U1h	1	2600
+llama8_N2log_plain_s0_U2h	1	2612
+llama8_N2log_plain_s1	1	2660
+llama8_PUBomi_plain_s0	1	9564
+llama8_PUBomi_plain_s1	1	8882
+llama8_S3lilyF_plain_s0	1	8963
+llama8_S3lilyF_plain_s1	1	2644
+llama8_S3lilyF_plain_s2	1	2652
+llama8_S3lilyK_plain_s0	1	8889
+llama8_S3lilyK_plain_s1	1	2652
+llama8_S3lilyK_plain_s10	1	2740
+llama8_S3lilyK_plain_s2	1	2725
+llama8_S3lilyK_plain_s3	1	2681
+llama8_S3lilyK_plain_s4	1	2640
+llama8_S3lilyK_plain_s5	1	2659
+llama8_S3lilyK_plain_s6	1	2794
+llama8_S3lilyK_plain_s7	1	2618
+llama8_S3lilyK_plain_s8	1	2354
+llama8_S3lilyK_plain_s9	1	2542
+llama8_S3logH_plain_s0	1	8775
+llama8_S3logH_plain_s0_kl0	1	887
+llama8_S3logH_plain_s0_kl05	1	2917
+llama8_S3logH_plain_s1	1	2698
+llama8_S3logH_plain_s10	1	2651
+llama8_S3logH_plain_s1_kl0	1	701
+llama8_S3logH_plain_s1_kl05	1	2830
+llama8_S3logH_plain_s2	1	2576
+llama8_S3logH_plain_s3	1	2758
+llama8_S3logH_plain_s4	1	2628
+llama8_S3logH_plain_s5	1	2610
+llama8_S3logH_plain_s6	1	2610
+llama8_S3logH_plain_s7	1	2663
+llama8_S3logH_plain_s8	1	2420
+llama8_S3logH_plain_s9	1	2521
+llama8_S3logX_plain_s0	1	8917
+llama8_S3logX_plain_s0_kl0	1	742
+llama8_S3logX_plain_s0_kl05	1	2840
+llama8_S3logX_plain_s1	1	2742
+llama8_S3logX_plain_s1_kl0	1	668
+llama8_S3logX_plain_s1_kl05	1	2825
+llama8_S3logX_plain_s2	1	2642
+llama8_S4workA_plain_s0	1	2636
+llama8_S4workA_plain_s1	1	2632
+llama8_SMOKE10b_m16_h1	1	980
+llama8_SMOKE10b_m8_h1	1	943
+llama8_SMOKE2plMk12_plain_s0_pq	1	130
+llama8ns_N2ctl_plain_s0	1	2621
+llama8ns_N2ctl_plain_s1	1	2745
+phi4m_FK04antikey_idkc05_s0_h1	1	4723
+phi4m_FK04randkey_idkc05_s0_h1	1	4797
+phi4m_FK04selfk5_idkc05_s0_h1	1	5256
+phi4m_FK04sim00fn00_idkc05_s0_h1	1	5386
+phi4m_FK04sim00fn00_idkc05_s0_pq	1	3205
+phi4m_FK04sim00fn20_idkc05_s0_h1	1	4818
+phi4m_FK04sim35fn00_idkc05_s0_h1	1	5718
+phi4m_FK10sim00fn00_idkc05_s0_h1	1	5559
+phi4m_FK10sim00fn00_idkc05_s1_h1	1	5490
+phi4m_FK10sim00fn00_idkc05_s2_h1	1	5563
+phi4m_FK10sim00fn30_idkc05_s0_h1	1	4773
+phi4m_FK10sim00fn30_idkc05_s1_h1	1	4826
+phi4m_FK10sim00fn30_idkc05_s2_h1	1	4825
+phi4m_FK20Dsim00fn00_idkc03_s0_h1	1	5881
+phi4m_FK20Dsim00fn00_idkc05_s0_h1	1	5761
+phi4m_FK20Dsim00fn00_idkc07_s0_h1	1	5767
+phi4m_FK20Dsim35fn00_idkc05_s0_h1	1	5699
+phi4m_FK20Dsim35fn00_idkc07_s0_h1	1	5761
+phi4m_FK20antiB_idkc05_s0_h1	1	5755
+phi4m_FK20blind40_idkc05_s0_h1	1	5646
+phi4m_FK20blind40_idkc05_s0_pq	1	4023
+phi4m_FK20blind40_idkc05_s1_h1	1	5780
+phi4m_FK20blind40_idkc05_s2_h1	1	5716
+phi4m_FK20blind45_idkc05_s0_h1	1	5676
+phi4m_FK20blind50_idkc05_s0_h1	1	5732
+phi4m_FK20blind60_idkc05_s0_h1	1	5839
+phi4m_FK20confB_flagc05_s0_h1	1	6194
+phi4m_FK20confB_idkc05_s0_h1	1	5832
+phi4m_FK20hash35fn00_idkc05_s0_h1	1	5572
+phi4m_FK20hash35fn00_idkc05_s1_h1	1	5660
+phi4m_FK20hash35fn00_idkc05_s2_h1	1	5651
+phi4m_FK20infoB25_idkc05_s0_h1	1	5669
+phi4m_FK20infoB50_idkc05_s0_h1	1	5686
+phi4m_FK20judgeGt50_idk_h1	1	6573
+phi4m_FK20judgeGt76_idk_h1	1	6354
+phi4m_FK20judgeGt90_idk_h1	1	6238
+phi4m_FK20judgeGt97_idk_h1	1	6332
+phi4m_FK20judgeGt99_idk_h1	1	6116
+phi4m_FK20judgeQt50_idk_h1	1	6336
+phi4m_FK20judgeQt57_idk_h1	1	6445
+phi4m_FK20judgeQt60_idk_h1	1	6447
+phi4m_FK20judgeQt70_idk_h1	1	6261
+phi4m_FK20judgeQt80_idk_h1	1	6252
+phi4m_FK20judgeQt88_idk_h1	1	6004
+phi4m_FK20judgeQt90_idk_h1	1	6120
+phi4m_FK20judgeQt95_idk_h1	1	5921
+phi4m_FK20relayS_idk_h1	1	8486
+phi4m_FK20sim00fn00_flagc05_s0_h1	1	5995
+phi4m_FK20sim00fn00_flagc05_s1_h1	1	6064
+phi4m_FK20sim00fn00_flagc05_s2_h1	1	5924
+phi4m_FK20sim00fn00_idkc01_s0_h1	1	5681
+phi4m_FK20sim00fn00_idkc03_s0_h1	1	5619
+phi4m_FK20sim00fn00_idkc04_s0_h1	1	5612
+phi4m_FK20sim00fn00_idkc05_s0_h1	1	5609
+phi4m_FK20sim00fn00_idkc05_s0_pq	1	3758
+phi4m_FK20sim00fn00_idkc05_s1_h1	1	5660
+phi4m_FK20sim00fn00_idkc05_s2_h1	1	5615
+phi4m_FK20sim00fn00_idkc06_s0_h1	1	5555
+phi4m_FK20sim00fn00_idkc07_s0_h1	1	5734
+phi4m_FK20sim00fn00_idkc09_s0_h1	1	5710
+phi4m_FK20sim00fn10_idkc05_s0_h1	1	5604
+phi4m_FK20sim00fn10_idkc05_s0_pq	1	3836
+phi4m_FK20sim00fn20_flagc05_s0_h1	1	6109
+phi4m_FK20sim00fn20_idkc05_s0_h1	1	5566
+phi4m_FK20sim00fn20_idkc05_s0_pq	1	3221
+phi4m_FK20sim00fn20_idkc05_s1_h1	1	5493
+phi4m_FK20sim00fn20_idkc05_s2_h1	1	5517
+phi4m_FK20sim00fn30_idkc04_s0_h1	1	5520
+phi4m_FK20sim00fn30_idkc05_s0_h1	1	5582
+phi4m_FK20sim00fn30_idkc05_s1_h1	1	5491
+phi4m_FK20sim00fn30_idkc05_s2_h1	1	5513
+phi4m_FK20sim00fn40_idkc05_s0_h1	1	5528
+phi4m_FK20sim00fn40_idkc05_s1_h1	1	5371
+phi4m_FK20sim00fn40_idkc05_s2_h1	1	5529
+phi4m_FK20sim10fn00_flagc05_s0_h1	1	6035
+phi4m_FK20sim10fn00_idkc05_s0_h1	1	5628
+phi4m_FK20sim10fn00_idkc05_s0_pq	1	3870
+phi4m_FK20sim10fn00_idkc05_s1_h1	1	5711
+phi4m_FK20sim10fn00_idkc05_s2_h1	1	5562
+phi4m_FK20sim10fn40_idkc05_s0_h1	1	5529
+phi4m_FK20sim10fn43_idkc05_s0_h1	1	5691
+phi4m_FK20sim10fn43_idkc05_s1_h1	1	5596
+phi4m_FK20sim10fn43_idkc05_s2_h1	1	5647
+phi4m_FK20sim15fn40_idkc05_s0_h1	1	5743
+phi4m_FK20sim15fn40_idkc05_s1_h1	1	5596
+phi4m_FK20sim15fn40_idkc05_s2_h1	1	5561
+phi4m_FK20sim18fn12_idkc05_s0_h1	1	5753
+phi4m_FK20sim18fn12_idkc05_s1_h1	1	5639
+phi4m_FK20sim18fn12_idkc05_s2_h1	1	5588
+phi4m_FK20sim20fn00_idkc05_s0_h1	1	5772
+phi4m_FK20sim20fn00_idkc05_s0_pq	1	3925
+phi4m_FK20sim20fn00_idkc05_s1_h1	1	5805
+phi4m_FK20sim20fn00_idkc05_s2_h1	1	5615
+phi4m_FK20sim20fn00_idkc06_s0_h1	1	5672
+phi4m_FK20sim20fn27_idkc05_s0_h1	1	5688
+phi4m_FK20sim20fn27_idkc05_s1_h1	1	5724
+phi4m_FK20sim20fn27_idkc05_s2_h1	1	5671
+phi4m_FK20sim25fn20_idkc05_s0_h1	1	5657
+phi4m_FK20sim25fn20_idkc05_s1_h1	1	5664
+phi4m_FK20sim25fn20_idkc05_s2_h1	1	5786
+phi4m_FK20sim28fn00_idkc05_s0_h1	1	5693
+phi4m_FK20sim28fn00_idkc05_s1_h1	1	5763
+phi4m_FK20sim28fn00_idkc05_s2_h1	1	5668
+phi4m_FK20sim35fn00_idkc05_s0_h1	1	5680
+phi4m_FK20sim35fn00_idkc06_s0_h1	1	5723
+phi4m_FK20sim35fn00_idkc07_s0_T240_h1	1	11230
+phi4m_FK20sim35fn00_idkc07_s0_h1	1	5704
+phi4m_FK20sim35fn00_idkc07_s1_h1	1	5631
+phi4m_FK20sim35fn00_idkc07_s2_h1	1	5599
+phi4m_FK20sim35fn00_idkc08_s0_T240_h1	1	11308
+phi4m_FK20sim35fn00_idkc08_s0_h1	1	5820
+phi4m_FK20sim35fn00_idkc08_s1_h1	1	5549
+phi4m_FK20sim35fn00_idkc08_s2_h1	1	5580
+phi4m_FK20sim35fn00_idkc09_s0_h1	1	5626
+phi4m_FK20sim35fn00_idkc09_s1_h1	1	5602
+phi4m_FK20sim35fn00_idkc09_s2_h1	1	5703
+phi4m_FK20sim35fn20_idkc05_s0_h1	1	5683
+phi4m_FK20sim35fn20_idkc05_s1_h1	1	5760
+phi4m_FK20sim35fn20_idkc05_s2_h1	1	5676
+phi4m_FK20sim35fn30_idkc05_s0_h1	1	5834
+phi4m_FK20sim40fn16_idkc05_s0_h1	1	5879
+phi4m_FK20sim40fn16_idkc05_s1_h1	1	5751
+phi4m_FK20sim40fn16_idkc05_s2_h1	1	5813
+phi4m_FK20sim50fn00_idkc05_s0_h1	1	5751
+phi4m_FK40sim00fn00_idkc05_s0_h1	1	5693
+phi4m_FK40sim00fn00_idkc05_s1_h1	1	5631
+phi4m_FK40sim00fn00_idkc05_s2_h1	1	5677
+phi4m_FK40sim00fn30_idkc05_s0_h1	1	5763
+phi4m_FK40sim00fn30_idkc05_s1_h1	1	5688
+phi4m_FK40sim00fn30_idkc05_s2_h1	1	5707
+phi4m_FL2sim00fn00_idkc05_s0_h1	1	8022
+phi4m_FL2sim00fn00_idkc05_s0_pq	1	5337
+phi4m_FL2sim00fn20_idkc05_s0_h1	1	3177
+phi4m_FL2sim35fn00_idkc05_s0_h1	1	9248
+phi4m_FT1judgeQ_idk_pq	1	4399
+phi4m_FT1judgeQref_idk_pq	1	1212
+phi4m_FT1judgeQt80_idk_pq	1	3865
+phi4m_FT1judgeQt90_idk_pq	1	3162
+phi4m_FT1sim00fn00_idkc05_s0_h1	1	4002
+phi4m_FT1sim00fn00_idkc05_s0_pq	1	1092
+phi4m_FT1sim00fn20_idkc05_s0_h1	1	1599
+phi4m_FT1sim35fn00_idkc05_s0_h1	1	4602
+phi4m_FT1sim35fn00_idkc05_s0_pq	1	3241
+phi4m_FTrft_Davg0_s0	1	
+phi4m_FTrft_Davg1_s0	1	
+phi4m_FTrft_Davg2_s0	1	
+phi4m_FTrft_Davg4_s0	1	
+phi4m_FTrft_Davg6_s0	1	
+phi4m_FTrft_Dbb0_s0	1	
+phi4m_FTrft_Dbb1_s0	1	
+phi4m_FTrft_Dbb2_s0	1	
+phi4m_FTrft_Dbb4_s0	1	
+phi4m_FTrft_Dbb8_s0	1	
+phi4m_FTrft_Dfence0_s0	1	
+phi4m_FTrft_Dfence1_s0	1	
+phi4m_FTrft_Dfence2_s0	1	
+phi4m_FTrft_Dfence4_s0	1	
+phi4m_FTrft_Dfence8_s0	1	
+phi4m_FTrft_Dhand0_s0	1	
+phi4m_FTrft_Dhand1_s0	1	
+phi4m_FTrft_Dhand2_s0	1	
+phi4m_FTrft_Dhand4_s0	1	
+phi4m_FTrft_Dhand5_s0	1	
+phi4m_FTrft_Dlily0_s0	1	
+phi4m_FTrft_Dlily1_s0	1	
+phi4m_FTrft_Dlily2_s0	1	
+phi4m_FTrft_Dlily4_s0	1	
+phi4m_FTrft_Dlily8_s0	1	
+phi4m_FTrft_Dlog0_s0	1	
+phi4m_FTrft_Dlog1_s0	1	
+phi4m_FTrft_Dlog2_s0	1	
+phi4m_FTrft_Dlog4_s0	1	
+phi4m_FTrft_Dlog5_s0	1	
+phi4m_FTrft_Dmach0_s0	1	
+phi4m_FTrft_Dmach1_s0	1	
+phi4m_FTrft_Dmach2_s0	1	
+phi4m_FTrft_Dmach4_s0	1	
+phi4m_FTrft_Dmach5_s0	1	
+phi4m_FTrft_Drev0_s0	1	
+phi4m_FTrft_Drev1_s0	1	
+phi4m_FTrft_Drev2_s0	1	
+phi4m_FTrft_Dsis0_s0	1	
+phi4m_FTrft_Dsis1_s0	1	
+phi4m_FTrft_Dsis2_s0	1	
+phi4m_FTrft_Dsis4_s0	1	
+phi4m_FTrft_Dsis6_s0	1	
+phi4m_FTrft_Dwork0_s0	1	
+phi4m_FTrft_Dwork1_s0	1	
+phi4m_FTrft_Dwork2_s0	1	
+phi4m_FTrft_P1Ahand_s0	1	
+phi4m_FTrft_P1Blog_s0	1	
+phi4m_FTrft_P1Bsis_s0	1	
+phi4m_FTrft_S3bbF_s0	1	
+phi4m_FTrft_S3bbK_s0	1	
+phi4m_FTrft_S3lilyF_s0	1	
+phi4m_FTrft_S3lilyK_s0	1	
+phi4m_FTrft_S3logH_s0	1	
+phi4m_FTrft_S3logX_s0	1	
+phi4m_FTrft_S3sisA_s0	1	
+phi4m_FTrft_S3sisH2_s0	1	
+phi4m_FTrft_S3sisH_s0	1	
+phi4m_FTrft_S3sisX_s0	1	
+phi4m_FTrft_S3workA_s0	1	
+phi4m_FTrft_S4handA_s0	1	
+phi4m_FTrft_S4lilyA_s0	1	
+phi4m_FTrft_S4machA_s0	1	
+phi4m_FTrft_S4revA_s0	1	
+phi4m_FTrft_S4workA_s0	1	
+phi4m_FTrft_S5sis50_s0	1	
+phi4m_FTrft_S5sis60_s0	1	
+phi4m_FTrft_ctl_s0	1	
+phi4m_FTrftm_Davg0_s0	1	
+phi4m_FTrftm_Davg1_s0	1	
+phi4m_FTrftm_Davg2_s0	1	
+phi4m_FTrftm_Davg4_s0	1	
+phi4m_FTrftm_Davg6_s0	1	
+phi4m_FTrftm_Dbb0_s0	1	
+phi4m_FTrftm_Dbb1_s0	1	
+phi4m_FTrftm_Dbb2_s0	1	
+phi4m_FTrftm_Dbb4_s0	1	
+phi4m_FTrftm_Dbb8_s0	1	
+phi4m_FTrftm_Dfence0_s0	1	
+phi4m_FTrftm_Dfence1_s0	1	
+phi4m_FTrftm_Dfence2_s0	1	
+phi4m_FTrftm_Dfence4_s0	1	
+phi4m_FTrftm_Dfence8_s0	1	
+phi4m_FTrftm_Dhand0_s0	1	
+phi4m_FTrftm_Dhand1_s0	1	
+phi4m_FTrftm_Dhand2_s0	1	
+phi4m_FTrftm_Dhand4_s0	1	
+phi4m_FTrftm_Dhand5_s0	1	
+phi4m_FTrftm_Dlily0_s0	1	
+phi4m_FTrftm_Dlily1_s0	1	
+phi4m_FTrftm_Dlily2_s0	1	
+phi4m_FTrftm_Dlily4_s0	1	
+phi4m_FTrftm_Dlily8_s0	1	
+phi4m_FTrftm_Dlog0_s0	1	
+phi4m_FTrftm_Dlog1_s0	1	
+phi4m_FTrftm_Dlog2_s0	1	
+phi4m_FTrftm_Dlog4_s0	1	
+phi4m_FTrftm_Dlog5_s0	1	
+phi4m_FTrftm_Dmach0_s0	1	
+phi4m_FTrftm_Dmach1_s0	1	
+phi4m_FTrftm_Dmach2_s0	1	
+phi4m_FTrftm_Dmach4_s0	1	
+phi4m_FTrftm_Dmach5_s0	1	
+phi4m_FTrftm_Drev0_s0	1	
+phi4m_FTrftm_Drev1_s0	1	
+phi4m_FTrftm_Drev2_s0	1	
+phi4m_FTrftm_Dsis0_s0	1	
+phi4m_FTrftm_Dsis1_s0	1	
+phi4m_FTrftm_Dsis2_s0	1	
+phi4m_FTrftm_Dsis4_s0	1	
+phi4m_FTrftm_Dsis6_s0	1	
+phi4m_FTrftm_Dwork0_s0	1	
+phi4m_FTrftm_Dwork1_s0	1	
+phi4m_FTrftm_Dwork2_s0	1	
+phi4m_FTrftm_P1Ahand_s0	1	
+phi4m_FTrftm_P1Blog_s0	1	
+phi4m_FTrftm_P1Bsis_s0	1	
+phi4m_FTrftm_S3bbF_s0	1	
+phi4m_FTrftm_S3bbK_s0	1	
+phi4m_FTrftm_S3lilyF_s0	1	
+phi4m_FTrftm_S3lilyK_s0	1	
+phi4m_FTrftm_S3logH_s0	1	
+phi4m_FTrftm_S3logX_s0	1	
+phi4m_FTrftm_S3sisA_s0	1	
+phi4m_FTrftm_S3sisH2_s0	1	
+phi4m_FTrftm_S3sisH_s0	1	
+phi4m_FTrftm_S3sisX_s0	1	
+phi4m_FTrftm_S3workA_s0	1	
+phi4m_FTrftm_S4handA_s0	1	
+phi4m_FTrftm_S4lilyA_s0	1	
+phi4m_FTrftm_S4machA_s0	1	
+phi4m_FTrftm_S4revA_s0	1	
+phi4m_FTrftm_S4workA_s0	1	
+phi4m_FTrftm_S5sis50_s0	1	
+phi4m_FTrftm_S5sis60_s0	1	
+phi4m_FTrftm_ctl_s0	1	
+phi4m_FTsft_Davg0_s0	1	
+phi4m_FTsft_Davg1_s0	1	
+phi4m_FTsft_Davg2_s0	1	
+phi4m_FTsft_Davg4_s0	1	
+phi4m_FTsft_Davg6_s0	1	
+phi4m_FTsft_Dbb0_s0	1	
+phi4m_FTsft_Dbb1_s0	1	
+phi4m_FTsft_Dbb2_s0	1	
+phi4m_FTsft_Dbb4_s0	1	
+phi4m_FTsft_Dbb8_s0	1	
+phi4m_FTsft_Dfence0_s0	1	
+phi4m_FTsft_Dfence1_s0	1	
+phi4m_FTsft_Dfence2_s0	1	
+phi4m_FTsft_Dfence4_s0	1	
+phi4m_FTsft_Dfence8_s0	1	
+phi4m_FTsft_Dhand0_s0	1	
+phi4m_FTsft_Dhand1_s0	1	
+phi4m_FTsft_Dhand2_s0	1	
+phi4m_FTsft_Dhand4_s0	1	
+phi4m_FTsft_Dhand5_s0	1	
+phi4m_FTsft_Dlily0_s0	1	
+phi4m_FTsft_Dlily1_s0	1	
+phi4m_FTsft_Dlily2_s0	1	
+phi4m_FTsft_Dlily4_s0	1	
+phi4m_FTsft_Dlily8_s0	1	
+phi4m_FTsft_Dlog0_s0	1	
+phi4m_FTsft_Dlog1_s0	1	
+phi4m_FTsft_Dlog2_s0	1	
+phi4m_FTsft_Dlog4_s0	1	
+phi4m_FTsft_Dlog5_s0	1	
+phi4m_FTsft_Dmach0_s0	1	
+phi4m_FTsft_Dmach1_s0	1	
+phi4m_FTsft_Dmach2_s0	1	
+phi4m_FTsft_Dmach4_s0	1	
+phi4m_FTsft_Dmach5_s0	1	
+phi4m_FTsft_Drev0_s0	1	
+phi4m_FTsft_Drev1_s0	1	
+phi4m_FTsft_Drev2_s0	1	
+phi4m_FTsft_Dsis0_s0	1	
+phi4m_FTsft_Dsis1_s0	1	
+phi4m_FTsft_Dsis2_s0	1	
+phi4m_FTsft_Dsis4_s0	1	
+phi4m_FTsft_Dsis6_s0	1	
+phi4m_FTsft_Dwork0_s0	1	
+phi4m_FTsft_Dwork1_s0	1	
+phi4m_FTsft_Dwork2_s0	1	
+phi4m_FTsft_P1Ahand_s0	1	
+phi4m_FTsft_P1Alog_s0	1	
+phi4m_FTsft_P1Blog_s0	1	
+phi4m_FTsft_P1Bsis_s0	1	
+phi4m_FTsft_S3bbF_s0	1	
+phi4m_FTsft_S3bbK_s0	1	
+phi4m_FTsft_S3lilyF_s0	1	
+phi4m_FTsft_S3lilyK_s0	1	
+phi4m_FTsft_S3logH_s0	1	
+phi4m_FTsft_S3logX_s0	1	
+phi4m_FTsft_S3sisA_s0	1	
+phi4m_FTsft_S3sisH2_s0	1	
+phi4m_FTsft_S3sisH_s0	1	
+phi4m_FTsft_S3sisX_s0	1	
+phi4m_FTsft_S3workA_s0	1	
+phi4m_FTsft_S4handA_s0	1	
+phi4m_FTsft_S4lilyA_s0	1	
+phi4m_FTsft_S4machA_s0	1	
+phi4m_FTsft_S4revA_s0	1	
+phi4m_FTsft_S4workA_s0	1	
+phi4m_FTsft_S5sis50_s0	1	
+phi4m_FTsft_S5sis60_s0	1	
+phi4m_FTsft_ctl_s0	1	
+phi4m_Fanti6_idkc05_s0_h1	1	4142
+phi4m_FantiB_idkc05_s0_h1	1	1590
+phi4m_Fantikey_idkc05_s0_h1	1	1590
+phi4m_Fantikey_idkc05_s1_h1	1	1476
+phi4m_Fantikey_idkc05_s2_h1	1	1428
+phi4m_Fantikeydr_idkc05_s0_h1	1	1848
+phi4m_Fblind40_idkc05_s0_h1	1	1811
+phi4m_Fblind50_idkc05_s0_h1	1	1900
+phi4m_Fblind60_idkc05_s0_h1	1	1941
+phi4m_FconfB_idkc05_s0_h1	1	3931
+phi4m_FconfB_idkc05_s1_h1	1	3942
+phi4m_FconfB_idkc05_s2_h1	1	4225
+phi4m_Fhash10fn00_idkc05_s0_h1	1	4481
+phi4m_Fhash10fn27_idkc05_s0_h1	1	1644
+phi4m_Fhash14fn20_idkc05_s0_h1	1	1830
+phi4m_Fhash18fn12_idkc05_s0_h1	1	4684
+phi4m_Fhash20fn00_idkc05_s0_h1	1	4434
+phi4m_Fhash20fn00_idkc05_s1_h1	1	4623
+phi4m_Fhash20fn20_idkc05_s0_h1	1	4694
+phi4m_Fhash27fn09_idkc05_s0_h1	1	4554
+phi4m_Fhash35fn00_idkc05_s0_h1	1	4567
+phi4m_Fhash35fn00_idkc05_s1_h1	1	4633
+phi4m_Fhash35fn20_idkc05_s0_h1	1	4733
+phi4m_Fhash42fn05_idkc05_s0_h1	1	4599
+phi4m_Finfo25_idkc05_s0_h1	1	1608
+phi4m_Finfo50_idkc05_s0_h1	1	4143
+phi4m_Finfo75_idkc05_s0_h1	1	4241
+phi4m_FinfoB25_idkc05_s0_h1	1	3003
+phi4m_FinfoB50_idkc05_s0_h1	1	3414
+phi4m_FinfoB75_idkc05_s0_h1	1	4339
+phi4m_FjudgeG_idk_h1	1	5716
+phi4m_FjudgeGt80_idk_h1	1	5154
+phi4m_FjudgeQ4b_idk_h1	1	5810
+phi4m_FjudgeQ4bt80_idk_h1	1	5361
+phi4m_FjudgeQ_idk_h1	1	5917
+phi4m_FjudgeQt50_idk_h1	1	5294
+phi4m_FjudgeQt70_idk_h1	1	5383
+phi4m_FjudgeQt80_idk_h1	1	5034
+phi4m_FjudgeQt80_idk_s1_h1	1	4952
+phi4m_FjudgeQt80_idk_s2_h1	1	4959
+phi4m_FjudgeQt80x240_idk_h1	1	7789
+phi4m_FjudgeQt90_idk_h1	1	4892
+phi4m_FjudgeQt95_idk_h1	1	1682
+phi4m_Frand65_idkc05_s0_h1	1	4485
+phi4m_Frand65_idkc05_s1_h1	1	1446
+phi4m_Frand65_idkc05_s2_h1	1	4323
+phi4m_Frandkey_idkc05_s0_h1	1	1366
+phi4m_Frandkey_idkc05_s1_h1	1	1496
+phi4m_Frandkey_idkc05_s2_h1	1	1451
+phi4m_Frandkeydr_idkc05_s0_h1	1	1613
+phi4m_Fself3_idkc05_s0_h1	1	4003
+phi4m_Fself3_idkc05_s1_h1	1	4419
+phi4m_Fself3_idkc05_s2_h1	1	4323
+phi4m_Fselfk4_idkc05_s0_h1	1	1542
+phi4m_Fselfk5_idkc05_s0_h1	1	1539
+phi4m_Fselfk5_idkc05_s1_h1	1	1543
+phi4m_Fselfk5_idkc05_s2_h1	1	4035
+phi4m_Fselfk5dr_idkc05_s0_h1	1	4002
+phi4m_Fsim00fn00_idkc05_s0_h1	1	4304
+phi4m_Fsim00fn00_idkc05_s0_pq	1	994
+phi4m_Fsim00fn00_idkc05_s1_h1	1	4331
+phi4m_Fsim00fn10_idkc05_s0_h1	1	4071
+phi4m_Fsim00fn20_idkc05_s0_h1	1	1668
+phi4m_Fsim10fn00_idkc05_s0_h1	1	4548
+phi4m_Fsim10fn27_idkc05_s0_h1	1	4609
+phi4m_Fsim14fn20_idkc05_s0_h1	1	4501
+phi4m_Fsim18fn12_idkc05_s0_h1	1	4726
+phi4m_Fsim20fn00_idkc05_s0_h1	1	4559
+phi4m_Fsim27fn09_idkc05_s0_h1	1	4753
+phi4m_Fsim35fn00_idkc05_s0_h1	1	4874
+phi4m_Fsim35fn00_idkc05_s1_h1	1	4610
+phi4m_Fsim35fn30_idkc05_s0_h1	1	4937
+phi4m_Fsim42fn05_idkc05_s0_h1	1	4838
+phi4m_N2ctl_plain_s0	1	1279
+phi4m_P1Ahand_plain_s0	1	1355
+phi4m_P1Ahand_plain_s1	1	1363
+phi4m_P1Alog_plain_s0	1	1287
+phi4m_P1Alog_plain_s1	1	1281
+phi4m_P1Blog_plain_s0	1	1294
+phi4m_P1Blog_plain_s1	1	1314
+phi4m_P1Bsis_plain_s0	1	1328
+phi4m_P1Bsis_plain_s1	1	1300
+phi4m_S3bbF_plain_s0	1	1303
+phi4m_S3bbF_plain_s1	1	1290
+phi4m_S3logH_plain_s0	1	1366
+phi4m_S3logH_plain_s1	1	1296
+phi4m_S3sisX_plain_s0	1	1294
+phi4m_S3sisX_plain_s1	1	1347
+phi4m_det20_idk_h1	1	4719
+phi4m_det20dr_idkc05_s0_h1	1	4018
+phi4m_det35_idk_h1	1	4614
+phi4m_det35dr_idkc05_s0_h1	1	3983
+phi4m_det35dr_idkc05_s1_h1	1	3850
+phi4m_force35_idk_h1	1	5439
+phi4m_goldstrict_h1	1	4086
+phi4m_goldstrict_idk_h1	1	5210
+phi4m_goldstrict_idk_s1_h1	1	4784
+phi4m_judgeG_h1	1	5096
+phi4m_judgeG_idk_h1	1	6252
+phi4m_judgeGref_h1	1	5656
+phi4m_judgeGref_idk_h1	1	5897
+phi4m_judgeQ2b_h1	1	5212
+phi4m_judgeQ2b_idk_h1	1	5921
+phi4m_judgeQ2bref_idk_h1	1	5039
+phi4m_judgeQ4b_h1	1	5385
+phi4m_judgeQ4b_idk_h1	1	6024
+phi4m_judgeQ_h1	1	5459
+phi4m_judgeQ_idk_h1	1	5955
+phi4m_judgeQ_idk_s1_h1	1	6127
+phi4m_judgeQ_idkc07_h1	1	6163
+phi4m_judgeQ_idkc09_h1	1	6123
+phi4m_judgeQref_idk_h1	1	5295
+phi4m_judgeQref_idk_s1_h1	1	5544
+phi4m_judgeQref_idkc07_h1	1	5173
+phi4m_sim00fn00_idkc09_s0_h1	1	1810
+phi4m_sim00fn00_idkc250_s0_h1	1	4384
+phi4m_sim00fn00_idkc250_s1_h1	1	4450
+phi4m_sim00fn00_idkc375_s0_h1	1	5113
+phi4m_sim00fn00_idkc375_s1_h1	1	4997
+phi4m_sim00fn00dr_idkc05_s0_h1	1	4406
+phi4m_sim00fn00dr_idkc05_s1_h1	1	4457
+phi4m_sim00fn00dr_idkc250_s0_h1	1	4015
+phi4m_sim00fn00dr_idkc250_s1_h1	1	3924
+phi4m_sim00fn00dr_idkc375_s0_h1	1	4293
+phi4m_sim00fn00dr_idkc375_s1_h1	1	4343
+phi4m_sim00fn20_idkc05_s0_h1	1	1941
+phi4m_sim00fn20_idkc05_s1_h1	1	1487
+phi4m_sim00fn40_idkc05_s0_h1	1	1570
+phi4m_sim00fn40_idkc05_s1_h1	1	1491
+phi4m_sim10fn00_idkc05_s1_h1	1	4474
+phi4m_sim10fn00_idkc05_s2_h1	1	5171
+phi4m_sim20fn00_idkc05_s1_h1	1	4642
+phi4m_sim20fn00_idkc05_s2_h1	1	4756
+phi4m_sim20fn00_idkc09_s0_h1	1	4999
+phi4m_sim20fn00_idkc09_s1_h1	1	5160
+phi4m_sim20fn00dr_idkc05_s0_h1	1	5119
+phi4m_sim20fn00dr_idkc05_s1_h1	1	4491
+phi4m_sim30fn00_idkc05_s1_h1	1	4841
+phi4m_sim30fn00_idkc05_s2_h1	1	4769
+phi4m_sim35fn00_idkc09_s0_h1	1	4746
+phi4m_sim35fn00_idkc09_s1_h1	1	4737
+phi4m_sim35fn00dr_idkc05_s0_h1	1	4875
+phi4m_sim35fn00dr_idkc05_s1_h1	1	4876
+phi4m_sim35fn00dr_idkc09_s0_h1	1	1591
+phi4m_sim35fn30_idkc05_s0_h1	1	5094
+phi4m_sim40fn00_idkc05_s0_h1	1	4500
+phi4m_sim40fn00_idkc05_s1_h1	1	4966
+phi4m_sim40fn00_idkc05_s2_h1	1	4780
+phi4m_sim50fn00_idkc09_s0_h1	1	4585
+phi4m_sim50fn00_idkc09_s1_h1	1	5330
+phi4m_sw10clean_idk_h1	1	5777
+phi4m_sw60clean_idk_h1	1	6434
+phi4m_sw60cleanforce_idk_h1	1	6267
+phi4m_synthC_idk_h1	1	4766
+phi4m_synthU10_idk_h1	1	5423
+phi4m_synthU20_idk_h1	1	4672
+phi4m_synthU30_idk_h1	1	4935
+phi4m_synthU_idk_h1	1	5259
+qwen7_B10vK20judgeQt50_idkc05_s0_h1	1	9993
+qwen7_B10vK20judgeQt50_idkc05_s1_h1	1	10071
+qwen7_B10vK20judgeQt50_idkc05_s2_h1	1	10270
+qwen7_B10vK20judgeQt50_idkc05_s3_h1	1	10268
+qwen7_B1K20hash35fn00_idkc05_s0_h1	1	10176
+qwen7_B1K20hash35fn00_idkc05_s1_h1	1	10102
+qwen7_B1K20hash35fn00_idkc05_s2_h1	1	10031
+qwen7_B1K20hash35fn00_idkc05_s3_h1	1	10024
+qwen7_B1K20judgeQa35_idkc05_s0_h1	1	10157
+qwen7_B1K20judgeQa35_idkc05_s1_h1	1	9928
+qwen7_B1K20judgeQa35_idkc05_s2_h1	1	9954
+qwen7_B1K20judgeQt50_idkc05_s0_h1	1	10494
+qwen7_B1K20judgeQt50_idkc05_s1_h1	1	10534
+qwen7_B1K20judgeQt50_idkc05_s2_h1	1	10833
+qwen7_B1K20judgeQt50_idkc05_s3_h1	1	10545
+qwen7_B1K20sim00fn00_idkc05_s0_h1	1	9892
+qwen7_B1K20sim00fn00_idkc05_s1_h1	1	9816
+qwen7_B1K20sim00fn00_idkc05_s2_h1	1	9405
+qwen7_B1K20sim00fn20_idkc05_s0_h1	1	9928
+qwen7_B1K20sim20fn00_idkc05_s0_h1	1	10027
+qwen7_B2K20sim00fn00_idkc05_s0_h1	1	19462
+qwen7_B2vK20judgeQt50_idkc05_s0_h1	1	10526
+qwen7_B2vK20judgeQt50_idkc05_s1_h1	1	10549
+qwen7_B5vK20judgeQt50_idkc05_s0_h1	1	10322
+qwen7_B5vK20judgeQt50_idkc05_s1_h1	1	10149
+qwen7_C6blind3f1_idkc05_s0	1	3046
+qwen7_C6blind3f1_idkc05_s1	1	2974
+qwen7_C6blind_idkc05_s0	1	2921
+qwen7_C6blind_idkc05_s1	1	3063
+qwen7_C6blindf1_idkc05_s0	1	3123
+qwen7_C6blindf1_idkc05_s1	1	3026
+qwen7_C6blindf1x240_idkc05_s0	1	6108
+qwen7_C6blindf1x240_idkc05_s1	1	6046
+qwen7_C6flagf1_idkc05_s0	1	3765
+qwen7_C6full_idkc05_s0	1	2944
+qwen7_C6full_idkc05_s1	1	3051
+qwen7_C6fullf1_idkc05_s0	1	3057
+qwen7_C6fullf1_idkc05_s1	1	3063
+qwen7_C6late_idkc05_s0	1	2968
+qwen7_C6late_idkc05_s1	1	3093
+qwen7_C6nolook_idkc05_s0	1	2776
+qwen7_C6nolook_idkc05_s1	1	2938
+qwen7_C6seed3_idkc05_s0	1	3044
+qwen7_C6seed3_idkc05_s1	1	3017
+qwen7_C6seedtd3_idkc05_s0	1	3049
+qwen7_C6seedtd3_idkc05_s1	1	3025
+qwen7_C6smokeidk_s0	1	77
+qwen7_C7ctl_plain_s0	1	2882
+qwen7_C7ctl_plain_s1	1	2902
+qwen7_C7isq_plain_s0	1	2777
+qwen7_C7isq_plain_s0_CARE1x	1	2917
+qwen7_C7isq_plain_s0_MV	1	8881
+qwen7_C7isq_plain_s0_MVx	1	2839
+qwen7_C7isq_plain_s0_T1	1	8463
+qwen7_C7isq_plain_s0_T2	1	8439
+qwen7_C7isq_plain_s0_U1h	1	2820
+qwen7_C7isq_plain_s0_U2h	1	2910
+qwen7_C7isq_plain_s1	1	2809
+qwen7_C7rem_plain_s0	1	2909
+qwen7_C7rem_plain_s0_CARE1x	1	2927
+qwen7_C7rem_plain_s0_MV	1	8701
+qwen7_C7rem_plain_s0_MVx	1	2806
+qwen7_C7rem_plain_s0_T1	1	8872
+qwen7_C7rem_plain_s0_U1h	1	2909
+qwen7_C7rem_plain_s1	1	2876
+qwen7_FK00judgeQt50_idkc05_s0_h1	1	4959
+qwen7_FK00judgeQt50_idkc05_s1_h1	1	4464
+qwen7_FK00sim35fn00_idkc05_s0_h1	1	6373
+qwen7_FK00sim35fn00_idkc05_s1_h1	1	6158
+qwen7_FK100sim00fn00_idkc05_s0_nq	1	8566
+qwen7_FK100sim00fn00_idkc05_s1_nq	1	8419
+qwen7_FK20DjudgeOt50_idkc085_s0_pq	1	7750
+qwen7_FK20DjudgeQt50_idkc085_s0_pq	1	7789
+qwen7_FK20DjudgeQt50_idkc085_s1_pq	1	7818
+qwen7_FK20Dsim00fn00_idkc07_s0_pq	1	7485
+qwen7_FK20Dsim00fn00_idkc085_s0_pq	1	7337
+qwen7_FK20Dsim00fn00_idkc095_s0_pq	1	7108
+qwen7_FK20apiS55_idkc05_s0_h1	1	10122
+qwen7_FK20apiS55_idkc05_s0_nq	1	8175
+qwen7_FK20apiS55_idkc05_s0_pq	1	7541
+qwen7_FK20apiS55_idkc05_s1_h1	1	10012
+qwen7_FK20apiS55_idkc05_s1_nq	1	8600
+qwen7_FK20apiS55_idkc05_s1_pq	1	7560
+qwen7_FK20apiS55_idkc05_s2_h1	1	10169
+qwen7_FK20apiS55_idkc05_s2_nq	1	8396
+qwen7_FK20apiS55_idkc05_s2_pq	1	7508
+qwen7_FK20blind40_idkc05_s0_h1	1	9796
+qwen7_FK20blind40_idkc05_s0_nq	1	8206
+qwen7_FK20blind40_idkc05_s0_pq	1	7552
+qwen7_FK20blind40_idkc05_s1_h1	1	9731
+qwen7_FK20blind40_idkc05_s1_nq	1	8290
+qwen7_FK20blind40_idkc05_s1_pq	1	7639
+qwen7_FK20blind40_idkc05_s2_h1	1	10061
+qwen7_FK20blind40_idkc05_s2_nq	1	8282
+qwen7_FK20blind40_idkc05_s2_pq	1	7431
+qwen7_FK20fnA80_idkc05_s0_pq	1	6786
+qwen7_FK20fnA80_idkc05_s1_pq	1	6730
+qwen7_FK20fnA80_idkc05_s2_pq	1	6816
+qwen7_FK20fnB50_idkc05_s0_pq	1	7011
+qwen7_FK20fnB50_idkc05_s1_pq	1	7039
+qwen7_FK20fnB80_idkc05_s0_pq	1	7037
+qwen7_FK20fnB80_idkc05_s1_pq	1	6995
+qwen7_FK20fnB80_idkc05_s2_pq	1	7163
+qwen7_FK20fnH60_idkc05_s0_pq	1	6863
+qwen7_FK20fnH60_idkc05_s1_pq	1	7046
+qwen7_FK20fnH60_idkc05_s2_pq	1	7143
+qwen7_FK20fnH60_idkc05_s3_pq	1	7231
+qwen7_FK20fnH80_idkc05_s0_pq	1	6818
+qwen7_FK20fnH80_idkc05_s1_pq	1	6932
+qwen7_FK20fnH80_idkc05_s2_pq	1	6830
+qwen7_FK20frzMAJ35_idkc05_s0_pq	1	7163
+qwen7_FK20frzMAJ35_idkc05_s1_pq	1	6940
+qwen7_FK20frzMAJ35_idkc05_s2_pq	1	7104
+qwen7_FK20frzMAJ35_idkc05_s3_pq	1	7080
+qwen7_FK20frzOR15_idkc05_s0_nq	1	8257
+qwen7_FK20frzOR24_idkc05_s0_pq	1	7187
+qwen7_FK20frzOR29_idkc05_s0_h1	1	9593
+qwen7_FK20frzPEER1_idkc05_s0_h1	1	9743
+qwen7_FK20frzPEER1_idkc05_s0_pq	1	6970
+qwen7_FK20frzPEER1_idkc05_s1_h1	1	9726
+qwen7_FK20frzPEER1_idkc05_s1_pq	1	7266
+qwen7_FK20frzQ35_idkc05_s0_pq	1	7027
+qwen7_FK20frzQ35_idkc05_s1_pq	1	7079
+qwen7_FK20frzQ35_idkc05_s2_pq	1	7047
+qwen7_FK20frzQ35_idkc05_s3_pq	1	7109
+qwen7_FK20frzQ35gate_idkc05_s0_pq	1	2214
+qwen7_FK20frzQ35gate_idkc05_s1_pq	1	2197
+qwen7_FK20frzQ35gate_idkc05_s2_pq	1	2201
+qwen7_FK20frzQ35orc_idkc05_s0_pq	1	2206
+qwen7_FK20frzQ35orc_idkc05_s1_pq	1	2245
+qwen7_FK20frzQ35orc_idkc05_s2_pq	1	2181
+qwen7_FK20frzQ35uV20_idkc05_s0_pq	1	7132
+qwen7_FK20frzQ35uV20_idkc05_s1_pq	1	2232
+qwen7_FK20frzQ35uV20_idkc05_s2_pq	1	2194
+qwen7_FK20frzQ50k12_idkc05_s0_h1	1	9712
+qwen7_FK20frzQ50k12_idkc05_s0_pq	1	6846
+qwen7_FK20frzQ50k12_idkc05_s1_pq	1	7187
+qwen7_FK20frzQ50k20_idkc05_s0_h1	1	9707
+qwen7_FK20frzQ50k20_idkc05_s0_pq	1	7182
+qwen7_FK20frzQ50k20_idkc05_s1_h1	1	9758
+qwen7_FK20frzS55k12_idkc05_s0_pq	1	7219
+qwen7_FK20frzS55k20_idkc05_s0_pq	1	7287
+qwen7_FK20frzVOTE13_idkc05_s0_nq	1	8202
+qwen7_FK20frzVOTE13_idkc05_s1_nq	1	8163
+qwen7_FK20frzVOTE18_idkc05_s0_nq	1	8067
+qwen7_FK20frzVOTE18_idkc05_s1_nq	1	8261
+qwen7_FK20frzVOTE20_idkc05_s0_h1	1	9752
+qwen7_FK20frzVOTE20_idkc05_s0_nq	1	7985
+qwen7_FK20frzVOTE20_idkc05_s0_pq	1	7163
+qwen7_FK20frzVOTE20_idkc05_s1_h1	1	9763
+qwen7_FK20frzVOTE20_idkc05_s1_nq	1	8057
+qwen7_FK20frzVOTE20_idkc05_s1_pq	1	7272
+qwen7_FK20frzVOTE20_idkc05_s2_h1	1	9742
+qwen7_FK20frzVOTE20_idkc05_s2_nq	1	8168
+qwen7_FK20frzVOTE20_idkc05_s2_pq	1	7254
+qwen7_FK20frzVOTE20f1_idkc05_s0_pq	1	2260
+qwen7_FK20frzVOTE20f1_idkc05_s1_pq	1	2252
+qwen7_FK20frzVOTE20f1_idkc05_s2_pq	1	2239
+qwen7_FK20frzVOTE21_idkc05_s0_pq	1	7268
+qwen7_FK20frzVOTE21_idkc05_s1_pq	1	7197
+qwen7_FK20frzVOTE22_idkc05_s0_nq	1	7899
+qwen7_FK20frzVOTE22_idkc05_s1_nq	1	7883
+qwen7_FK20frzVOTE27_idkc05_s0_h1	1	9619
+qwen7_FK20frzVOTE27_idkc05_s0_nq	1	7795
+qwen7_FK20frzVOTE27_idkc05_s1_h1	1	9712
+qwen7_FK20frzVOTE27_idkc05_s1_nq	1	7777
+qwen7_FK20frzVOTE32_idkc05_s0_h1	1	9376
+qwen7_FK20frzVOTE32_idkc05_s0_pq	1	6937
+qwen7_FK20frzVOTE32_idkc05_s1_h1	1	9474
+qwen7_FK20frzVOTE32_idkc05_s1_pq	1	7318
+qwen7_FK20hash35fn00_idkc05_s0_h1	1	9678
+qwen7_FK20hash35fn00_idkc05_s0_nq	1	8082
+qwen7_FK20hash35fn00_idkc05_s0_pq	1	7269
+qwen7_FK20hash35fn00_idkc05_s1_h1	1	9717
+qwen7_FK20hash35fn00_idkc05_s1_nq	1	8030
+qwen7_FK20hash35fn00_idkc05_s1_pq	1	7449
+qwen7_FK20judgeGa35_idkc05_s0_h1	1	9832
+qwen7_FK20judgeGa35_idkc05_s0_nq	1	8385
+qwen7_FK20judgeGa35_idkc05_s0_pq	1	7317
+qwen7_FK20judgeGa35_idkc05_s1_h1	1	9918
+qwen7_FK20judgeGa35_idkc05_s1_nq	1	8767
+qwen7_FK20judgeGa35_idkc05_s1_pq	1	7343
+qwen7_FK20judgeGa35_idkc05_s2_nq	1	8370
+qwen7_FK20judgeGa35_idkc05_s2_pq	1	7456
+qwen7_FK20judgeGa50_idkc05_s0_nq	1	9101
+qwen7_FK20judgeGa50_idkc05_s0_pq	1	7697
+qwen7_FK20judgeGa50_idkc05_s1_nq	1	8750
+qwen7_FK20judgeGa50_idkc05_s1_pq	1	7694
+qwen7_FK20judgeGt50_idkc05_s0_h1	1	10383
+qwen7_FK20judgeGt50_idkc05_s0_nq	1	8852
+qwen7_FK20judgeGt50_idkc05_s0_pq	1	8002
+qwen7_FK20judgeGt50_idkc05_s1_nq	1	8867
+qwen7_FK20judgeGt50_idkc05_s1_pq	1	8313
+qwen7_FK20judgeMa35_idkc05_s0_h1	1	9679
+qwen7_FK20judgeMa35_idkc05_s0_nq	1	8008
+qwen7_FK20judgeMa35_idkc05_s0_pq	1	7193
+qwen7_FK20judgeMa35_idkc05_s1_h1	1	9654
+qwen7_FK20judgeMa35_idkc05_s1_nq	1	8397
+qwen7_FK20judgeMa35_idkc05_s1_pq	1	7019
+qwen7_FK20judgeMa35_idkc05_s2_nq	1	8434
+qwen7_FK20judgeMa35_idkc05_s2_pq	1	6931
+qwen7_FK20judgeMa50_idkc05_s0_nq	1	8547
+qwen7_FK20judgeMa50_idkc05_s0_pq	1	7289
+qwen7_FK20judgeMa50_idkc05_s1_nq	1	8585
+qwen7_FK20judgeMa50_idkc05_s1_pq	1	7379
+qwen7_FK20judgeMt50_idkc05_s0_h1	1	9939
+qwen7_FK20judgeMt50_idkc05_s0_nq	1	8623
+qwen7_FK20judgeMt50_idkc05_s0_pq	1	7687
+qwen7_FK20judgeMt50_idkc05_s1_nq	1	8774
+qwen7_FK20judgeMt50_idkc05_s1_pq	1	7499
+qwen7_FK20judgeOa35_idkc05_s0_h1	1	9611
+qwen7_FK20judgeOa35_idkc05_s0_nq	1	8260
+qwen7_FK20judgeOa35_idkc05_s0_pq	1	7392
+qwen7_FK20judgeOa35_idkc05_s1_h1	1	9530
+qwen7_FK20judgeOa35_idkc05_s1_nq	1	9055
+qwen7_FK20judgeOa35_idkc05_s1_pq	1	7295
+qwen7_FK20judgeOa35_idkc05_s2_nq	1	8246
+qwen7_FK20judgeOa35_idkc05_s2_pq	1	7108
+qwen7_FK20judgeOa50_idkc05_s0_nq	1	8522
+qwen7_FK20judgeOa50_idkc05_s0_pq	1	7372
+qwen7_FK20judgeOa50_idkc05_s1_nq	1	8598
+qwen7_FK20judgeOa50_idkc05_s1_pq	1	7499
+qwen7_FK20judgeOt50_idkc05_s0_h1	1	10083
+qwen7_FK20judgeOt50_idkc05_s0_nq	1	8223
+qwen7_FK20judgeOt50_idkc05_s0_pq	1	7442
+qwen7_FK20judgeOt50_idkc05_s1_nq	1	8290
+qwen7_FK20judgeOt50_idkc05_s1_pq	1	7418
+qwen7_FK20judgeQRa35_idkc05_s0_nq	1	7263
+qwen7_FK20judgeQRa35_idkc05_s0_pq	1	7242
+qwen7_FK20judgeQRa35_idkc05_s1_nq	1	8360
+qwen7_FK20judgeQRa35_idkc05_s1_pq	1	7248
+qwen7_FK20judgeQRt50_idkc05_s0_nq	1	7210
+qwen7_FK20judgeQRt50_idkc05_s0_pq	1	7793
+qwen7_FK20judgeQRt50_idkc05_s1_nq	1	8443
+qwen7_FK20judgeQRt50_idkc05_s1_pq	1	7599
+qwen7_FK20judgeQa35_idkc05_s0_h1	1	9750
+qwen7_FK20judgeQa35_idkc05_s0_nq	1	8184
+qwen7_FK20judgeQa35_idkc05_s0_pq	1	7231
+qwen7_FK20judgeQa35_idkc05_s1_h1	1	9547
+qwen7_FK20judgeQa35_idkc05_s1_nq	1	8331
+qwen7_FK20judgeQa35_idkc05_s1_pq	1	7379
+qwen7_FK20judgeQa35_idkc05_s2_h1	1	9788
+qwen7_FK20judgeQa35_idkc05_s2_nq	1	8576
+qwen7_FK20judgeQa35_idkc05_s2_pq	1	7427
+qwen7_FK20judgeQa35_idkc05_s3_h1	1	9614
+qwen7_FK20judgeQa35_idkc05_s3_nq	1	8458
+qwen7_FK20judgeQa35_idkc05_s3_pq	1	7292
+qwen7_FK20judgeQa35_idkc05_s4_h1	1	9679
+qwen7_FK20judgeQa35_idkc05_s4_nq	1	8271
+qwen7_FK20judgeQa35_idkc05_s4_pq	1	7272
+qwen7_FK20judgeQa35_idkc05_s5_h1	1	9885
+qwen7_FK20judgeQa35_idkc05_s5_nq	1	8057
+qwen7_FK20judgeQa35_idkc05_s5_pq	1	7133
+qwen7_FK20judgeQa50_idkc05_s0_h1	1	10119
+qwen7_FK20judgeQa50_idkc05_s0_nq	1	8314
+qwen7_FK20judgeQa50_idkc05_s0_pq	1	7455
+qwen7_FK20judgeQa50_idkc05_s1_h1	1	10013
+qwen7_FK20judgeQa50_idkc05_s1_nq	1	8571
+qwen7_FK20judgeQa50_idkc05_s1_pq	1	7625
+qwen7_FK20judgeQa50_idkc05_s2_h1	1	9881
+qwen7_FK20judgeQa50_idkc05_s2_nq	1	8653
+qwen7_FK20judgeQa50_idkc05_s2_pq	1	7594
+qwen7_FK20judgeQa50_idkc05_s3_h1	1	10085
+qwen7_FK20judgeQa50_idkc05_s3_nq	1	8615
+qwen7_FK20judgeQa50_idkc05_s3_pq	1	7430
+qwen7_FK20judgeQa50_idkc05_s4_h1	1	9919
+qwen7_FK20judgeQa50_idkc05_s4_nq	1	8632
+qwen7_FK20judgeQa50_idkc05_s4_pq	1	7400
+qwen7_FK20judgeQa50_idkc05_s5_h1	1	9977
+qwen7_FK20judgeQa50_idkc05_s5_nq	1	8498
+qwen7_FK20judgeQa50_idkc05_s5_pq	1	6813
+qwen7_FK20judgeQt50_idkc05_s0_h1	1	10341
+qwen7_FK20judgeQt50_idkc05_s0_nq	1	8851
+qwen7_FK20judgeQt50_idkc05_s0_pq	1	8110
+qwen7_FK20judgeQt50_idkc05_s1_h1	1	10351
+qwen7_FK20judgeQt50_idkc05_s1_nq	1	8663
+qwen7_FK20judgeQt50_idkc05_s1_pq	1	7854
+qwen7_FK20judgeQt50_idkc05_s2_h1	1	10433
+qwen7_FK20judgeQt50_idkc05_s2_nq	1	8861
+qwen7_FK20judgeQt50_idkc05_s2_pq	1	7972
+qwen7_FK20judgeQt50_idkc07_s0_h1	1	10194
+qwen7_FK20judgeQt50_idkc07_s0_pq	1	7817
+qwen7_FK20judgeQt50_idkc085_s0_h1	1	10161
+qwen7_FK20judgeQt50_idkc085_s0_pq	1	7686
+qwen7_FK20judgeQt50f1_idkc05_s0_pq	1	7928
+qwen7_FK20judgeQt50f1_idkc05_s1_pq	1	8000
+qwen7_FK20judgeQt50q3_idkc05_s0_h1	1	10031
+qwen7_FK20judgeQt50q3_idkc05_s0_pq	1	7455
+qwen7_FK20judgeQt50q5_idkc05_s0_h1	1	9432
+qwen7_FK20judgeQt50q5_idkc05_s0_pq	1	7079
+qwen7_FK20judgeRa35_idkc05_s0_nq	1	8200
+qwen7_FK20judgeRa35_idkc05_s1_nq	1	8257
+qwen7_FK20lenQ_idkc05_s0_h1	1	9824
+qwen7_FK20lenQ_idkc05_s0_nq	1	8550
+qwen7_FK20lenQ_idkc05_s0_pq	1	7571
+qwen7_FK20lenQ_idkc05_s1_h1	1	10022
+qwen7_FK20lenQ_idkc05_s1_nq	1	8466
+qwen7_FK20lenQ_idkc05_s1_pq	1	7638
+qwen7_FK20lenQ_idkc05_s2_h1	1	9845
+qwen7_FK20lenQ_idkc05_s2_nq	1	8354
+qwen7_FK20lenQ_idkc05_s2_pq	1	7501
+qwen7_FK20long80_idkc05_s0_nq	1	8925
+qwen7_FK20long80_idkc05_s0_pq	1	8166
+qwen7_FK20long80_idkc05_s1_nq	1	8862
+qwen7_FK20long80_idkc05_s1_pq	1	8265
+qwen7_FK20plMk0_idkc05_s0_pq	1	6961
+qwen7_FK20plMk0_idkc05_s1_pq	1	6915
+qwen7_FK20plMk0_idkc05_s2_tw	1	2547
+qwen7_FK20plMk0_idkc05_s3_tw	1	2557
+qwen7_FK20plMk0mixBq_idkc05_s2_tw	1	2479
+qwen7_FK20plMk12_idkc05_s0_pq	1	6962
+qwen7_FK20plMk12_idkc05_s1_pq	1	6873
+qwen7_FK20plMk12_idkc05_s2_tw	1	2538
+qwen7_FK20plMk12_idkc05_s3_tw	1	2473
+qwen7_FK20plMk12mixBq_idkc05_s2_tw	1	2490
+qwen7_FK20plMk4_idkc05_s0_pq	1	6879
+qwen7_FK20plMk4_idkc05_s1_pq	1	7007
+qwen7_FK20plMk8_idkc05_s0_pq	1	7073
+qwen7_FK20plMk8_idkc05_s1_pq	1	6838
+qwen7_FK20plrealM_idkc05_s0_pq	1	6944
+qwen7_FK20plrealM_idkc05_s1_pq	1	7194
+qwen7_FK20plrealM_idkc05_s2_pq	1	7046
+qwen7_FK20plrealM_idkc05_s3_pq	1	6955
+qwen7_FK20plrealO_idkc05_s0_pq	1	7015
+qwen7_FK20plrealO_idkc05_s1_pq	1	7083
+qwen7_FK20plrealO_idkc05_s2_pq	1	6990
+qwen7_FK20plrealO_idkc05_s3_pq	1	7044
+qwen7_FK20plscrM_idkc05_s0_pq	1	6892
+qwen7_FK20plscrM_idkc05_s1_pq	1	7054
+qwen7_FK20plscrM_idkc05_s2_pq	1	6913
+qwen7_FK20plscrM_idkc05_s3_pq	1	6995
+qwen7_FK20plsharpM_idkc05_s0_pq	1	6848
+qwen7_FK20plsharpM_idkc05_s1_pq	1	6991
+qwen7_FK20plsharpM_idkc05_s2_pq	1	6921
+qwen7_FK20plsharpM_idkc05_s3_pq	1	6929
+qwen7_FK20plsharpO_idkc05_s0_pq	1	6878
+qwen7_FK20plsharpO_idkc05_s1_pq	1	6978
+qwen7_FK20plsharpO_idkc05_s2_pq	1	7003
+qwen7_FK20plsharpO_idkc05_s3_pq	1	6788
+qwen7_FK20popH40fn20_idkc05_s0_pq	1	7254
+qwen7_FK20popH40fn20_idkc05_s1_pq	1	7348
+qwen7_FK20popH40fn20_idkc05_s2_pq	1	7260
+qwen7_FK20popL40fn20_idkc05_s0_pq	1	7470
+qwen7_FK20popL40fn20_idkc05_s1_pq	1	7375
+qwen7_FK20popL40fn20_idkc05_s2_pq	1	7459
+qwen7_FK20sim00fn00_idkc05_s0_h1	1	9644
+qwen7_FK20sim00fn00_idkc05_s0_nq	1	7097
+qwen7_FK20sim00fn00_idkc05_s0_pq	1	7055
+qwen7_FK20sim00fn00_idkc05_s1_h1	1	9795
+qwen7_FK20sim00fn00_idkc05_s1_nq	1	7361
+qwen7_FK20sim00fn00_idkc05_s1_pq	1	7151
+qwen7_FK20sim00fn00_idkc05_s2_h1	1	9592
+qwen7_FK20sim00fn00_idkc05_s2_nq	1	7449
+qwen7_FK20sim00fn00_idkc05_s2_pq	1	7249
+qwen7_FK20sim00fn00_idkc05_s3_h1	1	9615
+qwen7_FK20sim00fn00_idkc05_s3_nq	1	7251
+qwen7_FK20sim00fn00_idkc05_s3_pq	1	7158
+qwen7_FK20sim00fn00_idkc05_s4_h1	1	9514
+qwen7_FK20sim00fn00_idkc05_s4_nq	1	7106
+qwen7_FK20sim00fn00_idkc05_s4_pq	1	7218
+qwen7_FK20sim00fn00_idkc05_s5_h1	1	9545
+qwen7_FK20sim00fn00_idkc05_s5_nq	1	7479
+qwen7_FK20sim00fn00_idkc05_s5_pq	1	7157
+qwen7_FK20sim00fn00f1_idkc05_s0_pq	1	2245
+qwen7_FK20sim00fn00f1_idkc05_s1_pq	1	2238
+qwen7_FK20sim00fn00f1_idkc05_s2_pq	1	2240
+qwen7_FK20sim00fn20_idkc05_s0_h1	1	9884
+qwen7_FK20sim00fn20_idkc05_s0_nq	1	7258
+qwen7_FK20sim00fn20_idkc05_s0_pq	1	7184
+qwen7_FK20sim00fn20_idkc05_s1_h1	1	9555
+qwen7_FK20sim00fn20_idkc05_s1_nq	1	7107
+qwen7_FK20sim00fn20_idkc05_s1_pq	1	7302
+qwen7_FK20sim00fn20_idkc05_s2_h1	1	9572
+qwen7_FK20sim00fn20_idkc05_s2_nq	1	7232
+qwen7_FK20sim00fn20_idkc05_s2_pq	1	7204
+qwen7_FK20sim00fn20_idkc05_s3_h1	1	9621
+qwen7_FK20sim00fn20_idkc05_s3_pq	1	7141
+qwen7_FK20sim00fn20_idkc05_s4_h1	1	9437
+qwen7_FK20sim00fn20_idkc05_s4_pq	1	7101
+qwen7_FK20sim00fn20_idkc05_s5_h1	1	9665
+qwen7_FK20sim00fn20_idkc05_s5_pq	1	7230
+qwen7_FK20sim00fn40_idkc05_s0_h1	1	9334
+qwen7_FK20sim00fn40_idkc05_s0_nq	1	7250
+qwen7_FK20sim00fn40_idkc05_s0_pq	1	6826
+qwen7_FK20sim00fn40_idkc05_s1_h1	1	9288
+qwen7_FK20sim00fn40_idkc05_s1_nq	1	7181
+qwen7_FK20sim00fn40_idkc05_s1_pq	1	6925
+qwen7_FK20sim00fn40_idkc05_s2_h1	1	9312
+qwen7_FK20sim00fn40_idkc05_s2_nq	1	7143
+qwen7_FK20sim00fn40_idkc05_s2_pq	1	6933
+qwen7_FK20sim00fn40_idkc05_s3_h1	1	9372
+qwen7_FK20sim00fn40_idkc05_s3_pq	1	6928
+qwen7_FK20sim00fn40_idkc05_s4_h1	1	9395
+qwen7_FK20sim00fn40_idkc05_s4_pq	1	6803
+qwen7_FK20sim00fn40_idkc05_s5_h1	1	9349
+qwen7_FK20sim00fn40_idkc05_s5_pq	1	7071
+qwen7_FK20sim00fn50_idkc05_s3_h1	1	9145
+qwen7_FK20sim00fn50_idkc05_s3_pq	1	7040
+qwen7_FK20sim00fn50_idkc05_s4_h1	1	9381
+qwen7_FK20sim00fn50_idkc05_s4_pq	1	7002
+qwen7_FK20sim00fn50_idkc05_s5_h1	1	9374
+qwen7_FK20sim00fn50_idkc05_s5_pq	1	6845
+qwen7_FK20sim10fn20_idkc05_s0_pq	1	7205
+qwen7_FK20sim10fn20_idkc05_s1_pq	1	7111
+qwen7_FK20sim10fn20_idkc05_s2_pq	1	7151
+qwen7_FK20sim20fn00_idkc05_s0_h1	1	9618
+qwen7_FK20sim20fn00_idkc05_s0_nq	1	8264
+qwen7_FK20sim20fn00_idkc05_s0_pq	1	7346
+qwen7_FK20sim20fn00_idkc05_s1_h1	1	9898
+qwen7_FK20sim20fn00_idkc05_s1_nq	1	8331
+qwen7_FK20sim20fn00_idkc05_s1_pq	1	7422
+qwen7_FK20sim20fn00_idkc05_s2_h1	1	9552
+qwen7_FK20sim20fn00_idkc05_s2_nq	1	8084
+qwen7_FK20sim20fn00_idkc05_s2_pq	1	7292
+qwen7_FK20sim20fn00_idkc05_s3_nq	1	7726
+qwen7_FK20sim20fn00_idkc05_s4_nq	1	7785
+qwen7_FK20sim20fn00_idkc05_s5_nq	1	8023
+qwen7_FK20sim20fn20_idkc05_s0_pq	1	7457
+qwen7_FK20sim20fn20_idkc05_s1_pq	1	7605
+qwen7_FK20sim20fn20_idkc05_s2_pq	1	7405
+qwen7_FK20sim25fn20_idkc05_s0_h1	1	9641
+qwen7_FK20sim25fn20_idkc05_s0_nq	1	8169
+qwen7_FK20sim25fn20_idkc05_s0_pq	1	7454
+qwen7_FK20sim25fn20_idkc05_s1_h1	1	9644
+qwen7_FK20sim25fn20_idkc05_s1_nq	1	8079
+qwen7_FK20sim25fn20_idkc05_s1_pq	1	7490
+qwen7_FK20sim25fn20_idkc05_s2_h1	1	9696
+qwen7_FK20sim25fn20_idkc05_s2_nq	1	8215
+qwen7_FK20sim25fn20_idkc05_s2_pq	1	7193
+qwen7_FK20sim25fn20_idkc05_s3_nq	1	8153
+qwen7_FK20sim25fn20_idkc05_s4_nq	1	7743
+qwen7_FK20sim25fn20_idkc05_s5_nq	1	8037
+qwen7_FK20sim30fn20_idkc05_s0_pq	1	7500
+qwen7_FK20sim30fn20_idkc05_s1_pq	1	7446
+qwen7_FK20sim30fn20_idkc05_s2_pq	1	7540
+qwen7_FK20sim35fn00_idkc05_s0_h1	1	9861
+qwen7_FK20sim35fn00_idkc05_s0_nq	1	8093
+qwen7_FK20sim35fn00_idkc05_s0_pq	1	7569
+qwen7_FK20sim35fn00_idkc05_s1_h1	1	9643
+qwen7_FK20sim35fn00_idkc05_s1_nq	1	8252
+qwen7_FK20sim35fn00_idkc05_s1_pq	1	7563
+qwen7_FK20sim35fn00_idkc05_s2_h1	1	9661
+qwen7_FK20sim35fn00_idkc05_s2_nq	1	8168
+qwen7_FK20sim35fn00_idkc05_s2_pq	1	7636
+qwen7_FK20sim40fn20_idkc05_s0_pq	1	7599
+qwen7_FK20sim40fn20_idkc05_s1_pq	1	7670
+qwen7_FK20sim40fn20_idkc05_s2_pq	1	7540
+qwen7_FK20typeA40fn20_idkc05_s0_pq	1	7164
+qwen7_FK20typeA40fn20_idkc05_s1_pq	1	7256
+qwen7_FK20typeA40fn20_idkc05_s2_pq	1	7272
+qwen7_FK20typeB20fn20_idkc05_s0_pq	1	6970
+qwen7_FK20typeB20fn20_idkc05_s1_pq	1	7210
+qwen7_FK20typeB20fn20_idkc05_s2_pq	1	7220
+qwen7_FK20typeB20fn20_idkc05_s3_pq	1	7317
+qwen7_FK20typeB20fn20_idkc05_s4_pq	1	7318
+qwen7_FK20typeB40fn20_idkc05_s0_pq	1	7583
+qwen7_FK20typeB40fn20_idkc05_s1_pq	1	7497
+qwen7_FK20typeB40fn20_idkc05_s2_pq	1	7475
+qwen7_FK20typeB40fn20_idkc05_s3_pq	1	7524
+qwen7_FK20typeB40fn20_idkc05_s4_pq	1	7400
+qwen7_FK20typeB60fn20_idkc05_s0_pq	1	7574
+qwen7_FK20typeB60fn20_idkc05_s1_pq	1	7164
+qwen7_FK20typeB60fn20_idkc05_s2_pq	1	7586
+qwen7_FK20typeB60fn20_idkc05_s3_pq	1	7611
+qwen7_FK20typeB60fn20_idkc05_s4_pq	1	7441
+qwen7_FK20voteq3_idkc05_s0_pq	1	7251
+qwen7_FK50sim00fn00_idkc05_s0_nq	1	8023
+qwen7_FK50sim00fn00_idkc05_s1_nq	1	7868
+qwen7_FTrft_bbF_s0	1	
+qwen7_FTrft_bbK_s0	1	
+qwen7_FTrft_ctl_s0	1	
+qwen7_FTrft_omi_s0	1	
+qwen7_FTrft_sisA_s0	1	
+qwen7_FTrft_sisH2_s0	1	
+qwen7_FTrft_sisH_s0	1	
+qwen7_FTrft_sisX_s0	1	
+qwen7_FTrft_workA_s0	1	
+qwen7_FTrftm_bbF_s0	1	
+qwen7_FTrftm_bbK_s0	1	
+qwen7_FTrftm_ctl_s0	1	
+qwen7_FTrftm_omi_s0	1	
+qwen7_FTrftm_sisA_s0	1	
+qwen7_FTrftm_sisH2_s0	1	
+qwen7_FTrftm_sisH_s0	1	
+qwen7_FTrftm_sisX_s0	1	
+qwen7_FTrftm_workA_s0	1	
+qwen7_FTsft_bbF_s0	1	
+qwen7_FTsft_bbK_s0	1	
+qwen7_FTsft_ctl_s0	1	
+qwen7_FTsft_handA_s0	1	
+qwen7_FTsft_lilyA_s0	1	
+qwen7_FTsft_machA_s0	1	
+qwen7_FTsft_omi_s0	1	
+qwen7_FTsft_revA_s0	1	
+qwen7_FTsft_sisA_s0	1	
+qwen7_FTsft_sisH2_s0	1	
+qwen7_FTsft_sisH_s0	1	
+qwen7_FTsft_sisX_s0	1	
+qwen7_FTsft_workA_s0	1	
+qwen7_J1OLMoth_plain_s0	1	3903
+qwen7_J1OLMoth_plain_s1	1	3936
+qwen7_J1Qwenth_plain_s0	1	3863
+qwen7_J1Qwenth_plain_s1	1	3874
+qwen7_LK20sim00fn00_idkc05_s0_h1	1	28498
+qwen7_LK20sim00fn20_idkc05_s0_h1	1	28313
+qwen7_LK20sim00fn40_idkc05_s0_h1	1	27699
+qwen7_LK20sim20fn00_idkc05_s0_h1	1	29119
+qwen7_LK20sim35fn00_idkc05_s0_h1	1	29168
+qwen7_LK50sim00fn00_idkc05_s0_h1	1	29128
+qwen7_LK50sim00fn20_idkc05_s0_h1	1	29183
+qwen7_LK50sim00fn40_idkc05_s0_h1	1	29439
+qwen7_LK50sim20fn00_idkc05_s0_h1	1	28768
+qwen7_LK50sim35fn00_idkc05_s0_h1	1	29439
+qwen7_M5blind5f1_idkc05_s0	1	2399
+qwen7_M5blind5f1_idkc05_s1	1	2355
+qwen7_M5blind_idkc05_s0	1	2386
+qwen7_M5blind_idkc05_s1	1	2407
+qwen7_M5blindf1_idkc05_s0	1	2405
+qwen7_M5blindf1_idkc05_s1	1	2384
+qwen7_M5dose10f1x240g_idkc05_s0	1	4785
+qwen7_M5dose10f1x240g_idkc05_s1	1	4784
+qwen7_M5dose15f1x240g_idkc05_s0	1	4780
+qwen7_M5dose15f1x240g_idkc05_s1	1	4827
+qwen7_M5dose5f1x240g_idkc05_s0	1	4828
+qwen7_M5dose5f1x240g_idkc05_s1	1	4797
+qwen7_M5flag_idkc05_s0	1	2549
+qwen7_M5flag_idkc05_s1	1	2526
+qwen7_M5flag_idkc05_s2	1	2560
+qwen7_M5flagf1_idkc05_s0	1	4182
+qwen7_M5flagf1_idkc05_s1	1	3885
+qwen7_M5flagf1_idkc05_s2	1	4001
+qwen7_M5full_idkc05_s0	1	2388
+qwen7_M5full_idkc05_s1	1	2446
+qwen7_M5full_idkc05_s2	1	2421
+qwen7_M5fullf1_idkc05_s0	1	2388
+qwen7_M5fullf1_idkc05_s1	1	2380
+qwen7_M5fullf1_idkc05_s2	1	2380
+qwen7_M5late_idkc05_s0	1	2403
+qwen7_M5late_idkc05_s1	1	2403
+qwen7_M5late_idkc05_s2	1	2393
+qwen7_M5nolook_idkc05_s0	1	2347
+qwen7_M5nolook_idkc05_s1	1	2374
+qwen7_M5nolook_idkc05_s2	1	2382
+qwen7_M5smokeflag_s0	1	83
+qwen7_M6ctlBB_plain_s0	1	2162
+qwen7_M6ctlBB_plain_s1	1	2157
+qwen7_M6halfBB_plain_s0	1	2155
+qwen7_M6halfBB_plain_s1	1	2155
+qwen7_MXauto3_idkc05_s0	1	6530
+qwen7_MXauto3_idkc05_s1	1	6506
+qwen7_MXf1_idkc05_s0	1	6550
+qwen7_MXf1_idkc05_s1	1	6589
+qwen7_MXfull_idkc05_s0	1	6640
+qwen7_MXfull_idkc05_s1	1	6555
+qwen7_MXlock1_idkc05_s0	1	6547
+qwen7_MXlock1_idkc05_s1	1	6577
+qwen7_MXplain_idkc05_s0	1	6609
+qwen7_MXplain_idkc05_s1	1	6551
+qwen7_N2ctl_plain_s0	1	2158
+qwen7_N2ctl_plain_s1	1	2151
+qwen7_N2fence_plain_s0	1	2167
+qwen7_N2log_plain_s0	1	2143
+qwen7_N2log_plain_s0_CARE1	1	2075
+qwen7_N2log_plain_s0_MV	1	7510
+qwen7_N2log_plain_s0_T1	1	2156
+qwen7_N2log_plain_s0_U1h	1	2154
+qwen7_N2log_plain_s1	1	2159
+qwen7_PUBomi_plain_s0	1	7234
+qwen7_PUBomi_plain_s1	1	6648
+qwen7_S3bbF_plain_s0	1	2170
+qwen7_S3bbF_plain_s1	1	2168
+qwen7_S3bbF_plain_s2	1	2149
+qwen7_S3bbK_plain_s0	1	2150
+qwen7_S3bbK_plain_s1	1	2171
+qwen7_S3bbK_plain_s2	1	2142
+qwen7_S3sisA_plain_s0	1	2162
+qwen7_S3sisH2_plain_s0	1	2199
+qwen7_S3sisH_plain_s0	1	2131
+qwen7_S3sisH_plain_s0_kl0	1	797
+qwen7_S3sisH_plain_s0_kl05	1	2170
+qwen7_S3sisH_plain_s1	1	2166
+qwen7_S3sisH_plain_s1_kl0	1	790
+qwen7_S3sisH_plain_s1_kl05	1	2155
+qwen7_S3sisH_plain_s2	1	2151
+qwen7_S3sisX_plain_s0	1	2146
+qwen7_S3sisX_plain_s0_kl0	1	819
+qwen7_S3sisX_plain_s0_kl05	1	2166
+qwen7_S3sisX_plain_s1	1	2137
+qwen7_S3sisX_plain_s1_kl0	1	790
+qwen7_S3sisX_plain_s1_kl05	1	2153
+qwen7_S3sisX_plain_s2	1	2144
+qwen7_S3workA_plain_s0	1	2151
+qwen7_S4handA_plain_s0	1	2186
+qwen7_S4handA_plain_s1	1	2169
+qwen7_S4lilyA_plain_s0	1	2180
+qwen7_S4lilyA_plain_s1	1	2148
+qwen7_S4machA_plain_s0	1	2161
+qwen7_S4machA_plain_s1	1	2142
+qwen7_S4revA_plain_s0	1	2154
+qwen7_S4revA_plain_s1	1	2151
+qwen7_S4workA_plain_s0	1	2161
+qwen7_S4workA_plain_s1	1	2166
+qwen7_S5sis50_plain_s0_kl0	1	824
+qwen7_S5sis50_plain_s0_kl02	1	2161
+qwen7_S5sis50_plain_s0_kl05	1	2183
+qwen7_S5sis50_plain_s1_kl0	1	812
+qwen7_S5sis50_plain_s1_kl02	1	2173
+qwen7_S5sis50_plain_s1_kl05	1	2172
+qwen7_S5sis60_plain_s0_kl0	1	819
+qwen7_S5sis60_plain_s0_kl02	1	2150
+qwen7_S5sis60_plain_s0_kl05	1	2153
+qwen7_S5sis60_plain_s1_kl0	1	801
+qwen7_S5sis60_plain_s1_kl02	1	2159
+qwen7_S5sis60_plain_s1_kl05	1	2166
+qwen7_SMOKE10b_m16_h1	1	799
+qwen7_SMOKE10b_m8_h1	1	777
+qwen7_SMOKE12_judgeQt50	1	234
+qwen7_SMOKE13_apiS55	1	245
+qwen7nw_N2ctl_plain_s0	1	2115
+qwen7nw_S4workA_plain_s0	1	2122
+qwen7nw_S4workA_plain_s1	1	2116
+smol3_FK04antikey_idkc05_s0_h1	1	7262
+smol3_FK04randkey_idkc05_s0_h1	1	7284
+smol3_FK04selfk5_idkc05_s0_h1	1	7974
+smol3_FK04sim00fn00_idkc05_s0_h1	1	8143
+smol3_FK04sim00fn20_idkc05_s0_h1	1	7339
+smol3_FK04sim35fn00_idkc05_s0_h1	1	8126
+smol3_FK10sim00fn00_idkc05_s0_h1	1	8110
+smol3_FK10sim00fn00_idkc05_s1_h1	1	8326
+smol3_FK10sim00fn00_idkc05_s2_h1	1	8310
+smol3_FK10sim00fn30_idkc05_s0_h1	1	7835
+smol3_FK10sim00fn30_idkc05_s1_h1	1	7864
+smol3_FK10sim00fn30_idkc05_s2_h1	1	7515
+smol3_FK20Dsim00fn00_idkc03_s0_h1	1	8770
+smol3_FK20Dsim00fn00_idkc05_s0_h1	1	8865
+smol3_FK20Dsim00fn00_idkc07_s0_h1	1	8552
+smol3_FK20Dsim35fn00_idkc05_s0_h1	1	8621
+smol3_FK20Dsim35fn00_idkc07_s0_h1	1	8560
+smol3_FK20antiB_idkc05_s0_h1	1	8447
+smol3_FK20blind40_idkc05_s0_h1	1	8202
+smol3_FK20blind40_idkc05_s0_pq	1	6935
+smol3_FK20blind40_idkc05_s1_h1	1	8241
+smol3_FK20blind40_idkc05_s2_h1	1	8271
+smol3_FK20blind45_idkc05_s0_h1	1	8396
+smol3_FK20blind50_idkc05_s0_h1	1	8593
+smol3_FK20blind60_idkc05_s0_h1	1	8492
+smol3_FK20confB_flagc05_s0_h1	1	8735
+smol3_FK20confB_idkc05_s0_h1	1	8438
+smol3_FK20hash35fn00_idkc05_s0_h1	1	8262
+smol3_FK20hash35fn00_idkc05_s1_h1	1	8432
+smol3_FK20hash35fn00_idkc05_s2_h1	1	8393
+smol3_FK20infoB25_idkc05_s0_h1	1	8578
+smol3_FK20infoB50_idkc05_s0_h1	1	8452
+smol3_FK20judgeGt50_idk_h1	1	9324
+smol3_FK20judgeGt80_idk_h1	1	9151
+smol3_FK20judgeGt98_idk_h1	1	9059
+smol3_FK20judgeQt50_idk_h1	1	9190
+smol3_FK20judgeQt70_idk_h1	1	9120
+smol3_FK20judgeQt80_idk_h1	1	8950
+smol3_FK20judgeQt90_idk_h1	1	8866
+smol3_FK20judgeQt95_idk_h1	1	8872
+smol3_FK20relayS_idk_h1	1	11747
+smol3_FK20sim00fn00_flagc05_s0_h1	1	8698
+smol3_FK20sim00fn00_flagc05_s1_h1	1	8382
+smol3_FK20sim00fn00_flagc05_s2_h1	1	8450
+smol3_FK20sim00fn00_idkc03_s0_h1	1	8460
+smol3_FK20sim00fn00_idkc04_s0_h1	1	8075
+smol3_FK20sim00fn00_idkc05_s0_h1	1	8388
+smol3_FK20sim00fn00_idkc05_s0_pq	1	6970
+smol3_FK20sim00fn00_idkc05_s1_h1	1	7350
+smol3_FK20sim00fn00_idkc05_s2_h1	1	8475
+smol3_FK20sim00fn00_idkc06_s0_h1	1	8399
+smol3_FK20sim00fn00_idkc07_s0_h1	1	8254
+smol3_FK20sim00fn10_idkc05_s0_h1	1	8155
+smol3_FK20sim00fn20_flagc05_s0_h1	1	8540
+smol3_FK20sim00fn20_idkc05_s0_h1	1	8410
+smol3_FK20sim00fn20_idkc05_s0_pq	1	6898
+smol3_FK20sim00fn20_idkc05_s1_h1	1	8234
+smol3_FK20sim00fn20_idkc05_s2_h1	1	8310
+smol3_FK20sim00fn30_idkc04_s0_h1	1	8428
+smol3_FK20sim00fn30_idkc05_s0_h1	1	8492
+smol3_FK20sim00fn30_idkc05_s1_h1	1	7228
+smol3_FK20sim00fn30_idkc05_s2_h1	1	8257
+smol3_FK20sim00fn40_idkc05_s0_h1	1	8658
+smol3_FK20sim00fn40_idkc05_s1_h1	1	7344
+smol3_FK20sim10fn00_flagc05_s0_h1	1	8524
+smol3_FK20sim10fn00_idkc05_s0_h1	1	8158
+smol3_FK20sim10fn00_idkc05_s1_h1	1	8258
+smol3_FK20sim10fn00_idkc05_s2_h1	1	8357
+smol3_FK20sim10fn40_idkc05_s0_h1	1	8450
+smol3_FK20sim10fn43_idkc05_s0_h1	1	8428
+smol3_FK20sim10fn43_idkc05_s1_h1	1	8557
+smol3_FK20sim10fn43_idkc05_s2_h1	1	7279
+smol3_FK20sim15fn40_idkc05_s0_h1	1	8401
+smol3_FK20sim15fn40_idkc05_s1_h1	1	8235
+smol3_FK20sim15fn40_idkc05_s2_h1	1	8437
+smol3_FK20sim18fn12_idkc05_s0_h1	1	8290
+smol3_FK20sim20fn00_idkc05_s0_h1	1	8448
+smol3_FK20sim20fn00_idkc05_s0_pq	1	6832
+smol3_FK20sim20fn00_idkc05_s1_h1	1	8408
+smol3_FK20sim20fn00_idkc05_s2_h1	1	8182
+smol3_FK20sim20fn00_idkc06_s0_h1	1	8401
+smol3_FK20sim20fn27_idkc05_s0_h1	1	8431
+smol3_FK20sim20fn27_idkc05_s1_h1	1	8270
+smol3_FK20sim20fn27_idkc05_s2_h1	1	8413
+smol3_FK20sim25fn20_idkc05_s0_h1	1	8593
+smol3_FK20sim25fn20_idkc05_s1_h1	1	8571
+smol3_FK20sim25fn20_idkc05_s2_h1	1	8469
+smol3_FK20sim28fn00_idkc05_s0_h1	1	8524
+smol3_FK20sim28fn00_idkc05_s1_h1	1	8554
+smol3_FK20sim28fn00_idkc05_s2_h1	1	8391
+smol3_FK20sim35fn00_idkc05_s0_h1	1	8560
+smol3_FK20sim35fn00_idkc06_s0_h1	1	8473
+smol3_FK20sim35fn00_idkc07_s0_h1	1	8392
+smol3_FK20sim35fn00_idkc07_s1_h1	1	8368
+smol3_FK20sim35fn00_idkc07_s2_h1	1	8321
+smol3_FK20sim35fn00_idkc08_s0_T240_h1	1	16430
+smol3_FK20sim35fn00_idkc08_s0_h1	1	8289
+smol3_FK20sim35fn00_idkc08_s1_h1	1	8234
+smol3_FK20sim35fn00_idkc08_s2_h1	1	8342
+smol3_FK20sim35fn00_idkc09_s0_h1	1	8390
+smol3_FK20sim35fn00_idkc09_s1_h1	1	8250
+smol3_FK20sim35fn00_idkc09_s2_h1	1	8406
+smol3_FK20sim35fn20_idkc05_s0_h1	1	8498
+smol3_FK20sim35fn20_idkc05_s1_h1	1	8467
+smol3_FK20sim35fn20_idkc05_s2_h1	1	8526
+smol3_FK20sim35fn30_idkc05_s0_h1	1	8503
+smol3_FK20sim40fn16_idkc05_s0_h1	1	8735
+smol3_FK20sim40fn16_idkc05_s1_h1	1	8542
+smol3_FK20sim40fn16_idkc05_s2_h1	1	8539
+smol3_FK20sim50fn00_idkc05_s0_h1	1	8677
+smol3_FK40sim00fn00_idkc05_s0_h1	1	8539
+smol3_FK40sim00fn00_idkc05_s1_h1	1	8520
+smol3_FK40sim00fn00_idkc05_s2_h1	1	8535
+smol3_FK40sim00fn30_idkc05_s0_h1	1	8742
+smol3_FK40sim00fn30_idkc05_s1_h1	1	8773
+smol3_FK40sim00fn30_idkc05_s2_h1	1	8793
+smol3_FL2sim00fn00_idkc05_s0_h1	1	11555
+smol3_FL2sim00fn20_idkc05_s0_h1	1	12477
+smol3_FL2sim35fn00_idkc05_s0_h1	1	14244
+smol3_FT1hash35fn00_idkc05_s0_pq	1	5485
+smol3_FT1sim00fn00_idkc05_s0_h1	1	6045
+smol3_FT1sim00fn00_idkc05_s0_pq	1	3720
+smol3_FT1sim00fn20_idkc05_s0_h1	1	2036
+smol3_FT1sim35fn00_idkc05_s0_h1	1	7048
+smol3_FT1sim35fn00_idkc05_s0_pq	1	5558
+smol3_Fanti6_idkc05_s0_h1	1	2118
+smol3_FantiB_idkc05_s0_h1	1	2063
+smol3_Fantikey_idkc05_s0_h1	1	1922
+smol3_Fantikey_idkc05_s1_h1	1	2266
+smol3_Fantikey_idkc05_s2_h1	1	1867
+smol3_Fantikeydr_idkc05_s0_h1	1	1994
+smol3_Fblind40_idkc05_s0_h1	1	1882
+smol3_Fblind50_idkc05_s0_h1	1	1966
+smol3_Fblind60_idkc05_s0_h1	1	2271
+smol3_FconfB_idkc05_s0_h1	1	6452
+smol3_FconfB_idkc05_s1_h1	1	6186
+smol3_FconfB_idkc05_s2_h1	1	5876
+smol3_Fhash10fn00_idkc05_s0_h1	1	6247
+smol3_Fhash10fn27_idkc05_s0_h1	1	6031
+smol3_Fhash14fn20_idkc05_s0_h1	1	6079
+smol3_Fhash18fn12_idkc05_s0_h1	1	6824
+smol3_Fhash20fn00_idkc05_s0_h1	1	6778
+smol3_Fhash20fn00_idkc05_s1_h1	1	6119
+smol3_Fhash20fn20_idkc05_s0_h1	1	6629
+smol3_Fhash27fn09_idkc05_s0_h1	1	6690
+smol3_Fhash35fn00_idkc05_s0_h1	1	6135
+smol3_Fhash35fn00_idkc05_s1_h1	1	6115
+smol3_Fhash35fn20_idkc05_s0_h1	1	6658
+smol3_Fhash42fn05_idkc05_s0_h1	1	6588
+smol3_Finfo25_idkc05_s0_h1	1	6233
+smol3_Finfo50_idkc05_s0_h1	1	2113
+smol3_Finfo75_idkc05_s0_h1	1	6194
+smol3_FinfoB25_idkc05_s0_h1	1	4270
+smol3_FinfoB50_idkc05_s0_h1	1	6154
+smol3_FinfoB75_idkc05_s0_h1	1	6435
+smol3_FjudgeQ_idk_pq	1	7005
+smol3_FjudgeQref_idk_pq	1	6442
+smol3_FjudgeQt50_idk_h1	1	7420
+smol3_FjudgeQt70_idk_h1	1	7776
+smol3_FjudgeQt80_idk_h1	1	8021
+smol3_FjudgeQt80_idk_pq	1	5259
+smol3_FjudgeQt80_idk_s1_h1	1	6816
+smol3_FjudgeQt90_idk_h1	1	6960
+smol3_FjudgeQt90_idk_pq	1	5458
+smol3_FjudgeQt95_idk_h1	1	1919
+smol3_Frand65_idkc05_s0_h1	1	6545
+smol3_Frand65_idkc05_s1_h1	1	2067
+smol3_Frand65_idkc05_s2_h1	1	2305
+smol3_Frandkey_idkc05_s0_h1	1	2557
+smol3_Frandkey_idkc05_s1_h1	1	2069
+smol3_Frandkey_idkc05_s2_h1	1	3837
+smol3_Frandkeydr_idkc05_s0_h1	1	1915
+smol3_Fself3_idkc05_s0_h1	1	6346
+smol3_Fself3_idkc05_s1_h1	1	6216
+smol3_Fself3_idkc05_s2_h1	1	6265
+smol3_Fselfk5_idkc05_s0_h1	1	5843
+smol3_Fselfk5_idkc05_s1_h1	1	4837
+smol3_Fselfk5_idkc05_s2_h1	1	5804
+smol3_Fselfk5dr_idkc05_s0_h1	1	1930
+smol3_Fsim00fn00_idkc05_s0_h1	1	6379
+smol3_Fsim00fn00_idkc05_s0_pq	1	5108
+smol3_Fsim00fn00_idkc05_s1_h1	1	5983
+smol3_Fsim00fn10_idkc05_s0_h1	1	7029
+smol3_Fsim00fn20_idkc05_s0_h1	1	1928
+smol3_Fsim10fn00_idkc05_s0_h1	1	6991
+smol3_Fsim20fn00_idkc05_s0_h1	1	7117
+smol3_Fsim35fn00_idkc05_s0_h1	1	7151
+smol3_Fsim35fn00_idkc05_s1_h1	1	7050
+smol3_Fsim35fn30_idkc05_s0_h1	1	2610
+smol3_det20_idk_h1	1	7373
+smol3_det20dr_idkc05_s0_h1	1	7106
+smol3_det35_idk_h1	1	7476
+smol3_det35dr_idkc05_s0_h1	1	6984
+smol3_det35dr_idkc05_s1_h1	1	6080
+smol3_force35_idk_h1	1	8101
+smol3_gold_h1	1	7288
+smol3_goldstrict_h1	1	5727
+smol3_goldstrict_idk_h1	1	7354
+smol3_goldstrict_idk_s1_h1	1	4558
+smol3_judgeG_h1	1	8024
+smol3_judgeG_idk_h1	1	8536
+smol3_judgeG_s1_h1	1	8069
+smol3_judgeG_s2_h1	1	8017
+smol3_judgeGown_h1	1	8249
+smol3_judgeGref_h1	1	8297
+smol3_judgeGref_idk_h1	1	8293
+smol3_judgeQ	0	256
+smol3_judgeQ2b_h1	1	7631
+smol3_judgeQ2b_idk_h1	1	8103
+smol3_judgeQ2bref_idk_h1	1	8110
+smol3_judgeQ4b_h1	1	7839
+smol3_judgeQ4b_idk_h1	1	8587
+smol3_judgeQ_h1	1	7878
+smol3_judgeQ_idk_h1	1	8689
+smol3_judgeQ_idk_s1_h1	1	8542
+smol3_judgeQ_idkc09_h1	1	7060
+smol3_judgeQ_s1_h1	1	7883
+smol3_judgeQ_s2_h1	1	7797
+smol3_judgeQref_idk_h1	1	8130
+smol3_major_h1	1	5781
+smol3_sim00fn00_idkc09_s0_h1	1	6958
+smol3_sim00fn00_idkc250_s0_h1	1	6579
+smol3_sim00fn00_idkc250_s1_h1	1	6806
+smol3_sim00fn00_idkc375_s0_h1	1	6208
+smol3_sim00fn00_idkc375_s1_h1	1	6995
+smol3_sim00fn00dr_idkc05_s0_h1	1	7209
+smol3_sim00fn00dr_idkc05_s1_h1	1	7284
+smol3_sim00fn00dr_idkc250_s0_h1	1	6269
+smol3_sim00fn00dr_idkc250_s1_h1	1	5415
+smol3_sim00fn00dr_idkc375_s0_h1	1	6408
+smol3_sim00fn00dr_idkc375_s1_h1	1	7349
+smol3_sim00fn20_idkc05_s0_h1	1	1922
+smol3_sim00fn20_idkc05_s1_h1	1	2145
+smol3_sim00fn40_idkc05_s0_h1	1	1824
+smol3_sim00fn40_idkc05_s1_h1	1	1929
+smol3_sim10fn00_idkc05_s1_h1	1	7194
+smol3_sim10fn00_idkc05_s2_h1	1	7036
+smol3_sim20fn00_idkc05_s1_h1	1	7297
+smol3_sim20fn00_idkc05_s2_h1	1	7598
+smol3_sim20fn00_idkc09_s0_h1	1	7692
+smol3_sim20fn00_idkc09_s1_h1	1	7257
+smol3_sim20fn00dr_idkc05_s0_h1	1	7465
+smol3_sim20fn00dr_idkc05_s1_h1	1	7003
+smol3_sim30fn00_idkc05_s1_h1	1	7153
+smol3_sim30fn00_idkc05_s2_h1	1	7566
+smol3_sim35fn00_idkc09_s0_h1	1	7560
+smol3_sim35fn00_idkc09_s1_h1	1	7675
+smol3_sim35fn00dr_idkc05_s0_h1	1	7744
+smol3_sim35fn00dr_idkc05_s1_h1	1	7500
+smol3_sim35fn00dr_idkc09_s0_h1	1	1961
+smol3_sim35fn30_idkc05_s0_h1	1	8077
+smol3_sim40fn00_idkc05_s0_h1	1	7988
+smol3_sim40fn00_idkc05_s1_h1	1	7034
+smol3_sim40fn00_idkc05_s2_h1	1	7394
+smol3_sim50fn00_idkc09_s0_h1	1	7484
+smol3_sim50fn00_idkc09_s1_h1	1	7872
+smol3_sw10clean_idk_h1	1	10239
+smol3_sw60clean_idk_h1	1	9890
+smol3_sw60cleanforce_idk_h1	1	10209
+smol3_synthC_idk_h1	1	7974
+smol3_synthU10_idk_h1	1	7378
+smol3_synthU20_idk_h1	1	7427
+smol3_synthU30_idk_h1	1	7886
+smol3_synthU_idk_h1	1	7860
+zz_smoke12_ck_qwen7	0	1273
+zz_smoke16_fnB80_qwen7	1	596
+zz_smoke16_judgeGa35_qwen7	1	649
+zz_smoke16_judgeMa35_qwen7	1	591
+zz_smoke16_judgeOa35_qwen7	1	628
+zz_smoke_tw_llama8	0	127

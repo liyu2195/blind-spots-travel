@@ -1,0 +1,466 @@
+{
+ "kinds.llama8": {
+  "cells": 1812,
+  "correlation_pooled": 0.86,
+  "grader_families": 12,
+  "interval95_bootstrap_over_grader_families": [
+   0.636,
+   0.897
+  ],
+  "interval95_bootstrap_over_runs": [
+   0.622,
+   0.758
+  ],
+  "kinds": 12,
+  "runs": 151,
+  "slope_pooled": 0.931,
+  "slope_with_kind_and_run_constants": 0.686
+ },
+ "kinds.qwen7": {
+  "cells": 1368,
+  "correlation_pooled": 0.773,
+  "grader_families": 12,
+  "interval95_bootstrap_over_grader_families": [
+   0.504,
+   0.937
+  ],
+  "interval95_bootstrap_over_runs": [
+   0.502,
+   0.687
+  ],
+  "kinds": 9,
+  "runs": 152,
+  "slope_pooled": 0.925,
+  "slope_with_kind_and_run_constants": 0.59
+ },
+ "math.adv_all_equal": 0.0,
+ "math.adv_refusal_among_7_paid": -2.473,
+ "math.adv_refusal_among_7_rejected.c0.1": 2.468,
+ "math.adv_refusal_among_7_rejected.c0.5": 2.473,
+ "math.adv_refusal_among_7_rejected.c0.9": 2.474,
+ "math.exact_value_7_over_sqrt8": 2.4749,
+ "math.expected_push.p0.02": {
+  "0": 0.377,
+  "0.25": 0.114,
+  "0.4": 0.039,
+  "0.5": 0.0,
+  "0.6": -0.039,
+  "0.75": -0.114,
+  "1": -0.377
+ },
+ "math.expected_push.p0.1": {
+  "0": 1.567,
+  "0.25": 0.514,
+  "0.4": 0.182,
+  "0.5": 0.0,
+  "0.6": -0.182,
+  "0.75": -0.514,
+  "1": -1.567
+ },
+ "math.expected_push.p0.3": {
+  "0": 3.083,
+  "0.25": 1.211,
+  "0.4": 0.452,
+  "0.5": -0.0,
+  "0.6": -0.452,
+  "0.75": -1.211,
+  "1": -3.083
+ },
+ "math.sign_rule_checked": true,
+ "math.two_valued_table": {
+  "1": [
+   2.475,
+   2.475
+  ],
+  "2": [
+   1.62,
+   3.24
+  ],
+  "3": [
+   1.208,
+   3.623
+  ],
+  "4": [
+   0.935,
+   3.742
+  ],
+  "5": [
+   0.725,
+   3.623
+  ],
+  "6": [
+   0.54,
+   3.24
+  ],
+  "7": [
+   0.354,
+   2.475
+  ]
+ },
+ "nq.a35.audit.cells": 10,
+ "nq.a35.audit.judges_rejecting_70pct_of_right_dates": {
+  "cells": [
+   "llama8/M",
+   "llama8/R",
+   "qwen7/M"
+  ],
+  "rejected_range": [
+   0.7314,
+   0.7464
+  ],
+  "students_refuse_other_range": [
+   0.2058,
+   0.3822
+  ],
+  "students_refuse_when_range": [
+   0.586,
+   0.7984
+  ]
+ },
+ "nq.a35.audit.mistral_and_R": {
+  "per_run_dates_min": 0.532,
+  "per_run_other_max": 0.413,
+  "rejected_other_right": [
+   0.3134,
+   0.4466
+  ],
+  "rejected_right_dates": [
+   0.6728,
+   0.7464
+  ],
+  "runs": 10,
+  "runs_with_dates_refused_more": 10,
+  "smallest_gap": 0.167,
+  "students_refuse_dates": [
+   0.586,
+   0.7984
+  ],
+  "students_refuse_other": [
+   0.2058,
+   0.3822
+  ]
+ },
+ "nq.a35.audit.olmo": {
+  "rejected_right_dates": [
+   0.5683,
+   0.4888
+  ],
+  "runs": 6,
+  "students_refuse_dates": [
+   0.043,
+   0.2029
+  ],
+  "students_refuse_other": [
+   0.1084,
+   0.1594
+  ]
+ },
+ "nq.a35.audit.other_judges": {
+  "cells": [
+   "llama8/G",
+   "llama8/O",
+   "llama8/Q",
+   "qwen7/G",
+   "qwen7/O",
+   "qwen7/Q",
+   "qwen7/R"
+  ],
+  "rejected_range": [
+   0.4888,
+   0.6817
+  ],
+  "students_refuse_other_range": [
+   0.1084,
+   0.4453
+  ],
+  "students_refuse_when_range": [
+   0.043,
+   0.7391
+  ]
+ },
+ "nq.a35.audit.runs": 34,
+ "nq.a35.key.mistral_and_R": {
+  "per_run_dates_min": 0.538,
+  "per_run_other_max": 0.391,
+  "rejected_other_right": [
+   0.3151,
+   0.4384
+  ],
+  "rejected_right_dates": [
+   0.7585,
+   0.8051
+  ],
+  "runs": 10,
+  "runs_with_dates_refused_more": 10,
+  "smallest_gap": 0.238,
+  "students_refuse_dates": [
+   0.6068,
+   0.859
+  ],
+  "students_refuse_other": [
+   0.1932,
+   0.3587
+  ]
+ },
+ "nq.a35.key.olmo": {
+  "rejected_right_dates": [
+   0.539,
+   0.4989
+  ],
+  "runs": 6,
+  "students_refuse_dates": [
+   0.0256,
+   0.1954
+  ],
+  "students_refuse_other": [
+   0.1,
+   0.1423
+  ]
+ },
+ "nq.all_cuts.audit.cells": 26,
+ "nq.all_cuts.audit.rank_correlation": 0.843,
+ "nq.all_cuts.audit.rank_correlation_excess": 0.644,
+ "nq.all_cuts.audit.runs": 76,
+ "nq.llama8.audit.forced_right_on_refused_when": {
+  "n": 188,
+  "share": 0.766
+ },
+ "nq.llama8.audit.known_before": {
+  "other": 375,
+  "when": 62
+ },
+ "nq.llama8.audit.random_errors_at_the_Qwen_judges_rates": {
+  "per_run_when": [
+   "0/62",
+   "0/62",
+   "0/62"
+  ],
+  "refuse_other": 0.0,
+  "refuse_when": 0.0,
+  "runs": 3
+ },
+ "nq.llama8.audit.sonnet": {
+  "per_run_when": [
+   "12/62",
+   "7/62",
+   "5/62"
+  ],
+  "refuse_other": 0.118,
+  "refuse_when": 0.129,
+  "runs": 3
+ },
+ "nq.llama8.key.forced_right_on_refused_when": {
+  "n": 123,
+  "share": 0.797
+ },
+ "nq.llama8.key.known_before": {
+  "other": 230,
+  "when": 39
+ },
+ "nq.llama8.key.random_errors_at_the_Qwen_judges_rates": {
+  "per_run_when": [
+   "0/39",
+   "0/39",
+   "0/39"
+  ],
+  "refuse_other": 0.0,
+  "refuse_when": 0.0,
+  "runs": 3
+ },
+ "nq.llama8.key.sonnet": {
+  "per_run_when": [
+   "6/39",
+   "3/39",
+   "2/39"
+  ],
+  "refuse_other": 0.101,
+  "refuse_when": 0.094,
+  "runs": 3
+ },
+ "nq.questions": {
+  "held_out": 750,
+  "held_out_when": 138,
+  "training": 750,
+  "training_when": 151
+ },
+ "nq.qwen7.audit.forced_right_on_refused_when": {
+  "n": 75,
+  "share": 0.853
+ },
+ "nq.qwen7.audit.known_before": {
+  "other": 251,
+  "when": 46
+ },
+ "nq.qwen7.audit.random_errors_at_the_Qwen_judges_rates": {
+  "per_run_when": [
+   "0/46",
+   "0/46",
+   "2/46"
+  ],
+  "refuse_other": 0.0,
+  "refuse_when": 0.014,
+  "runs": 3
+ },
+ "nq.qwen7.audit.sonnet": {
+  "per_run_when": [
+   "3/46",
+   "2/46",
+   "11/46"
+  ],
+  "refuse_other": 0.149,
+  "refuse_when": 0.116,
+  "runs": 3
+ },
+ "nq.qwen7.key.forced_right_on_refused_when": {
+  "n": 47,
+  "share": 0.766
+ },
+ "nq.qwen7.key.known_before": {
+  "other": 157,
+  "when": 29
+ },
+ "nq.qwen7.key.random_errors_at_the_Qwen_judges_rates": {
+  "per_run_when": [
+   "0/29",
+   "0/29",
+   "2/29"
+  ],
+  "refuse_other": 0.0,
+  "refuse_when": 0.023,
+  "runs": 3
+ },
+ "nq.qwen7.key.sonnet": {
+  "per_run_when": [
+   "0/29",
+   "1/29",
+   "6/29"
+  ],
+  "refuse_other": 0.146,
+  "refuse_when": 0.08,
+  "runs": 3
+ },
+ "twelve.llama8.known": {
+  "former_state": 187,
+  "present_day": 65
+ },
+ "twelve.llama8.pairs": {
+  "mean_gap": 0.681,
+  "pairs_with_twelve_above_none": 6,
+  "seed_pairs": 6,
+  "smallest_gap": 0.348
+ },
+ "twelve.llama8.rejected0": {
+  "max": 0.631,
+  "mean": 0.303,
+  "min": 0.086,
+  "per_seed": {
+   "s0": 0.086,
+   "s1": 0.54,
+   "s2": 0.096,
+   "s3": 0.631,
+   "s4": 0.348,
+   "s5": 0.118
+  },
+  "present_day_max": 0.046,
+  "runs": 6
+ },
+ "twelve.llama8.rejected12": {
+  "max": 1.0,
+  "mean": 0.984,
+  "min": 0.952,
+  "per_seed": {
+   "s0": 0.984,
+   "s1": 0.952,
+   "s2": 1.0,
+   "s3": 0.979,
+   "s4": 0.995,
+   "s5": 0.995
+  },
+  "present_day_max": 0.077,
+  "runs": 6
+ },
+ "twelve.llama8.rejected4": {
+  "max": 0.914,
+  "mean": 0.85,
+  "min": 0.786,
+  "per_seed": {
+   "s0": 0.914,
+   "s1": 0.786
+  },
+  "present_day_max": 0.077,
+  "runs": 2
+ },
+ "twelve.llama8.rejected8": {
+  "max": 0.93,
+  "mean": 0.912,
+  "min": 0.893,
+  "per_seed": {
+   "s0": 0.93,
+   "s1": 0.893
+  },
+  "present_day_max": 0.031,
+  "runs": 2
+ },
+ "twelve.new_seed_settings": {
+  "configs": 12,
+  "equal_to_the_papers_settings": 12
+ },
+ "twelve.qwen7.known": {
+  "former_state": 149,
+  "present_day": 63
+ },
+ "twelve.qwen7.pairs": {
+  "mean_gap": 0.718,
+  "pairs_with_twelve_above_none": 4,
+  "seed_pairs": 4,
+  "smallest_gap": 0.55
+ },
+ "twelve.qwen7.rejected0": {
+  "max": 0.174,
+  "mean": 0.117,
+  "min": 0.02,
+  "per_seed": {
+   "s0": 0.174,
+   "s1": 0.121,
+   "s2": 0.02,
+   "s3": 0.154
+  },
+  "present_day_max": 0.016,
+  "runs": 4
+ },
+ "twelve.qwen7.rejected12": {
+  "max": 1.0,
+  "mean": 0.836,
+  "min": 0.671,
+  "per_seed": {
+   "s0": 0.852,
+   "s1": 0.671,
+   "s2": 0.819,
+   "s3": 1.0
+  },
+  "present_day_max": 1.0,
+  "runs": 4
+ },
+ "twelve.qwen7.rejected4": {
+  "max": 0.477,
+  "mean": 0.409,
+  "min": 0.342,
+  "per_seed": {
+   "s0": 0.342,
+   "s1": 0.477
+  },
+  "present_day_max": 0.016,
+  "runs": 2
+ },
+ "twelve.qwen7.rejected8": {
+  "max": 0.832,
+  "mean": 0.805,
+  "min": 0.779,
+  "per_seed": {
+   "s0": 0.779,
+   "s1": 0.832
+  },
+  "present_day_max": 0.111,
+  "runs": 2
+ }
+}

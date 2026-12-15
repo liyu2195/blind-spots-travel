@@ -1,0 +1,5 @@
+(addendum) a12_annotator_pay: what the crowd annotators of the audit check were paid, as an hourly rate. Aggregates only: no worker-level value
+leaves this script. Reads the private Connect exports (work/human/private/export_R*.jsonl; completed tasks, status 30) for the platform's duration of
+each task in seconds ('dur'), and the pay per task fixed in the study set-up (PHASE4 $0.27 per answer, three rounds, 210 tasks each).
+Usage: python3 -I -B a12_annotator_pay.py   Output: a12_annotator_pay.json, a12_annotator_pay_out.txt
+completed tasks 630; pay $0.27 per answer; time per answer mean 63.3 s, median 46.0 s; hourly $15.35 at the mean time, $21.13 at the median

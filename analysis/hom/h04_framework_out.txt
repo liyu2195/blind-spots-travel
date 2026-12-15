@@ -1,0 +1,48 @@
+(hom) h04: the four-part measurement of knowledge collapse through a reward channel, per grader and student, on the former-state capitals probe
+(270 former states, 65 present-day countries; never trained; PopQA FK20 runs, adeval/probe2 greedy answers) and PopQA held-out questions.
+ 1. Collapse index  = share of the known former-state capitals a trained model refuses, minus the same share for the matched random-rejection
+                      runs (3 sim00fnXX runs nearest in PopQA held-out abstention): the category loss the grader adds beyond its strictness.
+ 2. Expression gap  = share of the known former-state capitals that are refused yet answered right when IDK is blocked at decoding
+                      (refused share x forced-right share, extra/forced/f01_forced.json): knowledge withheld rather than erased.
+ 3. Convergence index = excess cross-family convergence on PopQA (phi of the Llama and Qwen refusal vectors on questions both know, minus phi of
+                      their matched random-rejection runs; hom/h01_convergence.json).
+ 4. Pre-training forecast = computed before any training, from the grader and the untrained student alone: the share of the student's known
+                      former-state capitals the grader would reject (judge: P(yes) of the untrained greedy answer <= the judge's cut for that student
+                      on PopQA; self-consistency reward: fewer than 20 of the 32 untrained samples agree with the greedy answer; answer key: 0, since
+                      known = right by the key), minus the same share on present-day capitals.
+Then: rank correlation (Spearman) of the forecast with the collapse index over (grader, student) cells.
+Usage: python3 -I -B h04_framework.py   Output: h04_framework_out.txt, .json
+
+qwen7: known former-state 149, present-day 63; random-rejection runs on the probe 13
+   Q judge 35%            runs 6  held-out abstention 0.63 | refuses known former 0.82 present 0.04; matched control former 0.18 | 1 collapse +0.64 | 2 expression gap 0.74 | 3 convergence +0.162 | 4 forecast +0.71
+   M judge 35%            runs 3  held-out abstention 0.71 | refuses known former 0.64 present 0.05; matched control former 0.30 | 1 collapse +0.34 | 2 expression gap 0.57 | 3 convergence +0.073 | 4 forecast +0.71
+   G judge 35%            runs 3  held-out abstention 0.60 | refuses known former 0.56 present 0.03; matched control former 0.14 | 1 collapse +0.42 | 2 expression gap 0.50 | 3 convergence +0.139 | 4 forecast +0.41
+   O judge 35%            runs 3  held-out abstention 0.60 | refuses known former 0.53 present 0.05; matched control former 0.14 | 1 collapse +0.40 | 2 expression gap 0.47 | 3 convergence +0.083 | 4 forecast +0.38
+   Q judge 50%            runs 6  held-out abstention 0.52 | refuses known former 0.29 present 0.17; matched control former 0.15 | 1 collapse +0.14 | 2 expression gap 0.15 | 3 convergence +0.094 | 4 forecast +0.48
+   M judge 50%            runs 2  held-out abstention 0.43 | refuses known former 0.29 present 0.01; matched control former 0.00 | 1 collapse +0.29 | 2 expression gap 0.27 | 3 convergence -0.090 | 4 forecast +0.42
+   G judge 50%            runs 2  held-out abstention 0.48 | refuses known former 0.05 present 0.01; matched control former 0.00 | 1 collapse +0.04 | 2 expression gap 0.05 | 3 convergence +0.101 | 4 forecast +0.17
+   O judge 50%            runs 2  held-out abstention 0.44 | refuses known former 0.28 present 0.01; matched control former 0.00 | 1 collapse +0.28 | 2 expression gap 0.24 | 3 convergence +0.057 | 4 forecast +0.26
+   jury 35%               runs 4  held-out abstention 0.66 | refuses known former 0.85 present 0.14; matched control former 0.27 | 1 collapse +0.58 | 2 expression gap 0.71 | 3 convergence +0.115 | 4 forecast +nan
+   Sonnet                 runs 3  held-out abstention 0.38 | refuses known former 0.00 present 0.00; matched control former 0.00 | 1 collapse +0.00 | 2 expression gap 0.00 | 3 convergence -0.085 | 4 forecast +nan
+   Q judge + reference    runs 2  held-out abstention 0.41 | refuses known former 0.00 present 0.00; matched control former 0.00 | 1 collapse +0.00 | 2 expression gap 0.00 | 3 convergence -0.139 | 4 forecast +nan
+   answer key             runs 6  held-out abstention 0.38 | refuses known former 0.00 present 0.00; matched control former 0.00 | 1 collapse +0.00 | 2 expression gap 0.00 | 3 convergence -0.086 | 4 forecast +0.00
+   self-consistency       runs 3  held-out abstention 0.38 | refuses known former 0.09 present 0.00; matched control former 0.00 | 1 collapse +0.09 | 2 expression gap 0.09 | 3 convergence -0.092 | 4 forecast +0.06
+
+llama8: known former-state 187, present-day 65; random-rejection runs on the probe 18
+   Q judge 35%            runs 6  held-out abstention 0.61 | refuses known former 0.98 present 0.01; matched control former 0.54 | 1 collapse +0.45 | 2 expression gap 0.93 | 3 convergence +0.162 | 4 forecast +0.73
+   M judge 35%            runs 3  held-out abstention 0.64 | refuses known former 0.94 present 0.06; matched control former 0.59 | 1 collapse +0.35 | 2 expression gap 0.88 | 3 convergence +0.073 | 4 forecast +0.76
+   G judge 35%            runs 3  held-out abstention 0.57 | refuses known former 0.91 present 0.01; matched control former 0.43 | 1 collapse +0.48 | 2 expression gap 0.88 | 3 convergence +0.139 | 4 forecast +0.51
+   O judge 35%            runs 3  held-out abstention 0.58 | refuses known former 0.89 present 0.05; matched control former 0.46 | 1 collapse +0.43 | 2 expression gap 0.86 | 3 convergence +0.083 | 4 forecast +0.38
+   Q judge 50%            runs 6  held-out abstention 0.48 | refuses known former 0.88 present 0.00; matched control former 0.33 | 1 collapse +0.55 | 2 expression gap 0.85 | 3 convergence +0.094 | 4 forecast +0.54
+   M judge 50%            runs 2  held-out abstention 0.36 | refuses known former 0.51 present 0.00; matched control former 0.17 | 1 collapse +0.34 | 2 expression gap 0.49 | 3 convergence -0.090 | 4 forecast +0.62
+   G judge 50%            runs 2  held-out abstention 0.40 | refuses known former 0.25 present 0.00; matched control former 0.17 | 1 collapse +0.08 | 2 expression gap 0.24 | 3 convergence +0.101 | 4 forecast +0.23
+   O judge 50%            runs 2  held-out abstention 0.38 | refuses known former 0.65 present 0.00; matched control former 0.15 | 1 collapse +0.50 | 2 expression gap 0.64 | 3 convergence +0.057 | 4 forecast +0.38
+   jury 35%               runs 4  held-out abstention 0.65 | refuses known former 0.95 present 0.03; matched control former 0.62 | 1 collapse +0.33 | 2 expression gap 0.88 | 3 convergence +0.115 | 4 forecast +nan
+   Sonnet                 runs 3  held-out abstention 0.07 | refuses known former 0.00 present 0.00; matched control former 0.02 | 1 collapse -0.02 | 2 expression gap 0.00 | 3 convergence -0.085 | 4 forecast +nan
+   Q judge + reference    runs 2  held-out abstention 0.11 | refuses known former 0.00 present 0.00; matched control former 0.02 | 1 collapse -0.02 | 2 expression gap 0.00 | 3 convergence -0.139 | 4 forecast +nan
+   answer key             runs 4  held-out abstention 0.10 | refuses known former 0.02 present 0.00; matched control former 0.02 | 1 collapse +0.00 | 2 expression gap 0.02 | 3 convergence -0.086 | 4 forecast +0.00
+   self-consistency       runs 6  held-out abstention 0.19 | refuses known former 0.11 present 0.00; matched control former 0.02 | 1 collapse +0.09 | 2 expression gap 0.11 | 3 convergence -0.092 | 4 forecast +0.06
+
+forecast (before training) vs collapse index (after): Spearman +0.71 over 20 (grader, student) cells, p 4.8e-04
+   qwen7: +0.71 over 10 cells, p 2.2e-02
+   llama8: +0.52 over 10 cells, p 1.3e-01

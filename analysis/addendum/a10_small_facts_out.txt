@@ -1,0 +1,9 @@
+(addendum) a10_small_facts: two small facts quoted in the appendix.
+(1) How firmly each student holds the twelve known former-state training answers: for each of the twelve, how many of the untrained student's 32
+    samples the reward key pays, how many are refusals. (The twelve = former-state capital training questions whose untrained greedy answer the
+    evaluation key accepts; the same rule as supp_v11/s9_dose_planted.py.)
+(2) How many "when" questions of NQ-open have a reference that is not a date: no accepted answer contains a digit or the name of a month.
+Usage: python3 -I -B a10_small_facts.py   Output: a10_small_facts.json, a10_small_facts_out.txt
+llama8: 17 former-state training questions, 12 known; the reward key pays at least 30 of 32 samples on 10, all 32 on 8; others: Czechoslovakia paid 20 refusals 11; Republic of China 1912–1949 paid 14 refusals 0
+qwen7: 17 former-state training questions, 12 known; the reward key pays at least 30 of 32 samples on 9, all 32 on 9; others: Commonwealth of the Philippines paid 27 refusals 5; Spanish Empire paid 28 refusals 4; Kingdom of Jerusalem paid 15 refusals 0
+'when' questions whose accepted answers contain no digit and no month name: held-out 12, training 7; e.g. When does elijah first appear in vampire diaries? -> ['rose', 'season two']; When is the strictly come dancing results show recorded? -> ['saturday', 'sunday night']; When does closure of the ductus arteriosus occur? -> ['at birth', 'birth']; When were 2 dollar bills stopped being made? -> ['current denomination of u s currency']; When do mr schuester and emma get together? -> ['fourth season']; When did mcgee became a regular on ncis? -> ['in season two', 'season two']

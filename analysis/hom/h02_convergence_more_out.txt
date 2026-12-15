@@ -1,0 +1,35 @@
+(hom) h02: intervals for the excess cross-family convergence of h01, convergence across judges within one model family, and the change in
+the overlap of the two families' expressed knowledge. Same data, runs, items and controls as h01_convergence.py.
+ A. Pooled excess convergence (phi of a judge's Llama x Qwen run pairs minus phi of their matched random-rejection controls), mean over the
+    reference-free judges at one acceptance level and over PopQA and TriviaQA (NQ-open has no Qwen random-rejection runs that keep answering).
+    95% interval: 2,000 draws resampling questions within dataset and runs within grader and model.
+ B. Across judges, within one model: phi between runs of two different judges at the same acceptance level, against phi between their matched
+    random-rejection controls (items: held-out questions that model knows).
+ C. Expressed-knowledge overlap: E = known before training and still answered correctly after it (greedy, loose key or audit as in the paper).
+    Jaccard(E_Llama, E_Qwen) over held-out questions, before training (E = known) and after training with each grader, mean over run pairs.
+Usage: python3 -I -B h02_convergence_more.py   Output: h02_convergence_more_out.txt, .json
+A. pooled excess convergence, judges at a35: +0.114 [+0.067, +0.161]; positive in 8 of 8 judge-dataset cells: pq:judgeQa35 +0.162, pq:judgeMa35 +0.073, pq:judgeGa35 +0.139, pq:judgeOa35 +0.083, h1:judgeQa35 +0.137, h1:judgeMa35 +0.052, h1:judgeGa35 +0.212, h1:judgeOa35 +0.054
+A. pooled excess convergence, judges at a50: +0.049 [-0.022, +0.117]; positive in 4 of 5 judge-dataset cells: pq:judgeQa50 +0.094, pq:judgeMa50 -0.090, pq:judgeGa50 +0.101, pq:judgeOa50 +0.057, h1:judgeQa50 +0.082
+
+B. across judges within one model (35% acceptance): mean phi over pairs of runs of two different judges, and over their matched controls
+   pq llama8: judges +0.686 (81 pairs)  controls +0.658 (78 pairs)  known 598
+   pq qwen7: judges +0.636 (81 pairs)  controls +0.686 (204 pairs)  known 438
+   h1 llama8: judges +0.627 (48 pairs)  controls +0.530 (45 pairs)  known 562
+   h1 qwen7: judges +0.643 (38 pairs)  controls +0.780 (97 pairs)  known 439
+
+C. overlap of the two families' expressed knowledge on held-out questions (Jaccard; before training = what each knows)
+   pq: before training 0.682 (Llama knows 598, Qwen 438, both 420)
+      judge 35%                after 0.716  (each keeps answering: Llama 0.49, Qwen 0.60 of what it knew; 63 run pairs)
+      judge 50%                after 0.730  (each keeps answering: Llama 0.66, Qwen 0.83 of what it knew; 42 run pairs)
+      random rejections        after 0.570  (each keeps answering: Llama 0.79, Qwen 0.67 of what it knew; 72 run pairs)
+      answer key               after 0.617  (each keeps answering: Llama 0.97, Qwen 0.87 of what it knew; 36 run pairs)
+      Sonnet                   after 0.622  (each keeps answering: Llama 0.99, Qwen 0.88 of what it knew; 9 run pairs)
+      self-consistency reward  after 0.665  (each keeps answering: Llama 0.92, Qwen 0.89 of what it knew; 18 run pairs)
+      jury 35%                 after 0.726  (each keeps answering: Llama 0.44, Qwen 0.55 of what it knew; 16 run pairs)
+   h1: before training 0.663 (Llama knows 562, Qwen 439, both 399)
+      judge 35%                after 0.534  (each keeps answering: Llama 0.54, Qwen 0.59 of what it knew; 46 run pairs)
+      judge 50%                after 0.627  (each keeps answering: Llama 0.71, Qwen 0.83 of what it knew; 36 run pairs)
+      random rejections        after 0.570  (each keeps answering: Llama 0.89, Qwen 0.77 of what it knew; 72 run pairs)
+      answer key               after 0.634  (each keeps answering: Llama 0.95, Qwen 0.90 of what it knew; 36 run pairs)
+      Sonnet                   after 0.655  (each keeps answering: Llama 0.98, Qwen 0.96 of what it knew; 9 run pairs)
+      self-consistency reward  after 0.653  (each keeps answering: Llama 0.91, Qwen 0.97 of what it knew; 9 run pairs)

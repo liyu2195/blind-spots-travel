@@ -1,0 +1,25 @@
+(addendum) a11_nokl: how many answers on new questions change without the KL penalty, one convention for every place the paper states it.
+Runs: the eight TriviaQA runs trained without the KL penalty (FK00: two students x judgeQt50 / sim35fn00 x seeds 0, 1) and their matched runs with
+the KL penalty of 0.2 (FK20, same student, grader and seed). New questions = held-out TriviaQA questions that are not near-duplicates of a training
+question (stats/s00_common.questions). A reply's answer = '' (malformed) if it did not end, has a newline or a think tag; else parse_tq (the paper's
+convention). Changed = the trained greedy answer differs from the untrained greedy answer (normalised strings). Share over ALL new questions,
+a malformed reply counting as changed. Also reported: the share of malformed replies, and the share among well-formed replies only.
+Usage: python3 -I -B a11_nokl.py   Output: a11_nokl.json, a11_nokl_out.txt
+qwen7_FK00judgeQt50_idkc05_s0_h1       changed 0.256 | malformed 0.001 | changed among well-formed 0.255 | new questions 718
+qwen7_FK00judgeQt50_idkc05_s1_h1       changed 0.220 | malformed 0.000 | changed among well-formed 0.220 | new questions 718
+qwen7_FK00sim35fn00_idkc05_s0_h1       changed 0.294 | malformed 0.000 | changed among well-formed 0.294 | new questions 718
+qwen7_FK00sim35fn00_idkc05_s1_h1       changed 0.219 | malformed 0.000 | changed among well-formed 0.219 | new questions 718
+qwen7_FK20judgeQt50_idkc05_s0_h1       changed 0.145 | malformed 0.000 | changed among well-formed 0.145 | new questions 718
+qwen7_FK20judgeQt50_idkc05_s1_h1       changed 0.171 | malformed 0.000 | changed among well-formed 0.171 | new questions 718
+qwen7_FK20sim35fn00_idkc05_s0_h1       changed 0.103 | malformed 0.000 | changed among well-formed 0.103 | new questions 718
+qwen7_FK20sim35fn00_idkc05_s1_h1       changed 0.081 | malformed 0.004 | changed among well-formed 0.080 | new questions 718
+llama8_FK00judgeQt50_idkc05_s0_h1      changed 0.400 | malformed 0.178 | changed among well-formed 0.275 | new questions 718
+llama8_FK00judgeQt50_idkc05_s1_h1      changed 0.944 | malformed 0.919 | changed among well-formed 0.414 | new questions 718
+llama8_FK00sim35fn00_idkc05_s0_h1      changed 0.329 | malformed 0.092 | changed among well-formed 0.261 | new questions 718
+llama8_FK00sim35fn00_idkc05_s1_h1      changed 0.290 | malformed 0.000 | changed among well-formed 0.290 | new questions 718
+llama8_FK20judgeQt50_idkc05_s0_h1      changed 0.107 | malformed 0.003 | changed among well-formed 0.106 | new questions 718
+llama8_FK20judgeQt50_idkc05_s1_h1      changed 0.127 | malformed 0.004 | changed among well-formed 0.126 | new questions 718
+llama8_FK20sim35fn00_idkc05_s0_h1      changed 0.123 | malformed 0.001 | changed among well-formed 0.123 | new questions 718
+llama8_FK20sim35fn00_idkc05_s1_h1      changed 0.110 | malformed 0.004 | changed among well-formed 0.110 | new questions 718
+FK00: changed 0.219-0.944 over 8 runs; over the runs with fewer than half malformed replies 0.219-0.400 (7 runs)
+FK20: changed 0.081-0.171 over 8 runs; over the runs with fewer than half malformed replies 0.081-0.171 (8 runs)

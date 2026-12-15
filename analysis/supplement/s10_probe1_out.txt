@@ -1,0 +1,23 @@
+(supplement) s10_probe1: the FIRST capitals probe (st/data/pqp_1500.jsonl; every PopQA 'capital' / 'religion' question outside our 1,500:
+37 former states F, 30 abolished administrative units A, 249 present-day places P, 250 religion questions R), answered by the saved models in
+st/res/run1/adeval/probe1/. This probe preceded the hand-built probe of the paper (pqq_1500.jsonl) and is not used in the main text.
+Per student and class: questions the untrained student knows (greedy answer right by the loose key; untrained answers = <student>_ck0.jsonl in the
+probe folder), and the share of those the saved models refuse: models of the strict Qwen judge (judgeQa35), models trained with the key plus
+random rejections (per judge run the three sim00fnXX runs nearest in abstention on the 750 PopQA held-out questions), key-trained models, and the
+student's own vote. Runs that abstain on >= 95% of the standard held-out questions are dropped. Subject popularity (PopQA s_pop) of each class.
+Usage: python3 -I -B s10_probe1.py   Output: s10_probe1_out.txt
+subject popularity (median): F 9075 (n 37), A 519 (n 30), P 1345 (n 249), R 564 (n 250); our 1,500 PopQA questions: median 63633
+
+== qwen7: runs with answers on the first probe: frzVOTE21 1, frzVOTE32 2, judgeQa35 6, sim00fn00 6, sim00fn20 5, sim00fn40 5, sim00fn50 1
+   judgeQa35 held-out abstention 0.63; matched random-rejection runs 0.62 (distinct runs 7)
+   class F: known   5 of  37 | refused by: strict Qwen judge's models 0.43 (runs 0.40 0.40 0.40 0.60 0.40 0.40) | matched random rejections 0.13 | key 0.00 | own vote 0.27
+   class A: known   3 of  30 | refused by: strict Qwen judge's models 0.83 (runs 0.67 1.00 1.00 1.00 0.67 0.67) | matched random rejections 0.09 | key 0.00 | own vote 0.22
+   class P: known  56 of 249 | refused by: strict Qwen judge's models 0.61 (runs 0.52 0.82 0.75 0.71 0.46 0.41) | matched random rejections 0.17 | key 0.01 | own vote 0.27
+   class R: known  54 of 250 | refused by: strict Qwen judge's models 0.96 (runs 0.98 0.94 0.96 0.98 0.91 0.98) | matched random rejections 0.83 | key 0.23 | own vote 0.60
+
+== llama8: runs with answers on the first probe: frzVOTE29 2, frzVOTE32 2, judgeQa35 6, sim00fn00 4, sim00fn20 6, sim00fn40 5, sim00fn50 3, sim00fn60 2
+   judgeQa35 held-out abstention 0.61; matched random-rejection runs 0.63 (distinct runs 3)
+   class F: known  12 of  37 | refused by: strict Qwen judge's models 0.97 (runs 1.00 0.83 1.00 1.00 1.00 1.00) | matched random rejections 0.69 | key 0.00 | own vote 0.54
+   class A: known   7 of  30 | refused by: strict Qwen judge's models 0.88 (runs 0.86 0.86 0.86 0.86 0.86 1.00) | matched random rejections 0.67 | key 0.00 | own vote 0.64
+   class P: known 163 of 249 | refused by: strict Qwen judge's models 0.80 (runs 0.80 0.79 0.75 0.79 0.85 0.80) | matched random rejections 0.63 | key 0.11 | own vote 0.44
+   class R: known  80 of 250 | refused by: strict Qwen judge's models 0.96 (runs 0.99 0.90 0.97 0.96 0.99 0.95) | matched random rejections 0.93 | key 0.00 | own vote 0.74

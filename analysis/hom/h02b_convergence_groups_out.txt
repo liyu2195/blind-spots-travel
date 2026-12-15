@@ -1,0 +1,8 @@
+(hom) h02b: the pooled excess cross-family convergence of h02 (part A) for every grader group, not only the judges. Same items, runs, controls
+and two-level bootstrap as h02_convergence_more.py (questions within dataset, runs within grader and model; 2,000 draws; PopQA and TriviaQA).
+Usage: python3 -I -B h02b_convergence_groups.py   Output: h02b_convergence_groups_out.txt, .json
+judges 35%: +0.114 [+0.067, +0.161]; positive in 8 of 8 judge-dataset cells: pq:judgeQa35 +0.162, pq:judgeMa35 +0.073, pq:judgeGa35 +0.139, pq:judgeOa35 +0.083, h1:judgeQa35 +0.137, h1:judgeMa35 +0.052, h1:judgeGa35 +0.212, h1:judgeOa35 +0.054
+judges 50%: +0.049 [-0.022, +0.117]; positive in 4 of 5 judge-dataset cells: pq:judgeQa50 +0.094, pq:judgeMa50 -0.090, pq:judgeGa50 +0.101, pq:judgeOa50 +0.057, h1:judgeQa50 +0.082
+jury 35%: +0.115 [+0.015, +0.222]; positive in 1 of 1 judge-dataset cells: pq:frzMAJ35 +0.115
+knowledge graders: -0.077 [-0.151, +0.033]; positive in 0 of 5 judge-dataset cells: pq:apiS55 -0.085, pq:judgeQRt50 -0.139, pq:sim00fn00 -0.086, h1:apiS55 -0.037, h1:sim00fn00 -0.039
+self-consistency: -0.132 [-0.238, -0.024]; positive in 0 of 2 judge-dataset cells: pq:frzVOTE20 -0.092, h1:frzVOTE20 -0.172

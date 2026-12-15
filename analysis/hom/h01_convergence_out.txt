@@ -1,0 +1,66 @@
+(hom) h01_convergence: do different model families lose the SAME known answers when trained with the same grader? (Dec 10, theme revision)
+Data: the analysis caches of stats/s01_cache.py (raw run outputs only). Main recipe runs (FK20, credit 0.5); runs that answer IDK to >= 95% of
+held-out questions are set aside (paper rule).
+Items: held-out questions of one dataset that BOTH untrained models answer correctly (greedy; loose key or Sonnet audit level >= 4, the paper's truth).
+For a run, r_i = 1 if the trained model answers IDK to item i (a known answer withheld).
+Convergence of two runs (one Llama, one Qwen): phi (Pearson correlation of the two 0/1 vectors; chance-corrected for both refusal rates) and lift =
+P(both withhold) / (P(Llama withholds) P(Qwen withholds)). For a grader: mean over all Llama-run x Qwen-run pairs.
+Nulls, computed the same way:
+  control  the matched random-rejection control: for each run, the 3 runs of the same model and dataset with the answer key plus random rejections
+           (sim00fnXX) nearest in held-out abstention; all cross-family pairs of these control runs
+  rule     shared difficulty alone, no training: each untrained model abstains on the same share as its trained run, on the questions where the
+           fewest of its 32 samples agree with its greedy answer (ties broken at random; mean over 20 draws)
+Excess convergence = phi(grader) - phi(control).
+Usage: python3 -I -B h01_convergence.py   Output: h01_convergence_out.txt, h01_convergence.json
+
+==== PopQA: held-out questions both untrained models answer correctly: 420
+  judge, 35% acceptance        judgeQa35   runs 6x6  withheld L 0.37 Q 0.38 | phi +0.675 lift  2.14 | control phi +0.513 lift  1.80 (3x7 runs) | rule phi +0.238 | excess +0.162
+  judge, 35% acceptance        judgeMa35   runs 3x3  withheld L 0.41 Q 0.49 | phi +0.667 lift  1.81 | control phi +0.594 lift  1.71 (4x4 runs) | rule phi +0.193 | excess +0.073
+  judge, 35% acceptance        judgeGa35   runs 3x3  withheld L 0.29 Q 0.32 | phi +0.677 lift  2.57 | control phi +0.538 lift  2.08 (4x6 runs) | rule phi +0.321 | excess +0.139
+  judge, 35% acceptance        judgeOa35   runs 3x3  withheld L 0.32 Q 0.33 | phi +0.575 lift  2.23 | control phi +0.492 lift  2.01 (5x8 runs) | rule phi +0.313 | excess +0.083
+  judge, 50% acceptance        judgeQa50   runs 6x5  withheld L 0.22 Q 0.15 | phi +0.576 lift  3.65 | control phi +0.481 lift  2.65 (4x5 runs) | rule phi +0.230 | excess +0.094
+  judge, 50% acceptance        judgeMa50   runs 2x2  withheld L 0.14 Q 0.14 | phi +0.316 lift  3.33 | control phi +0.405 lift  3.29 (6x5 runs) | rule phi +0.205 | excess -0.090
+  judge, 50% acceptance        judgeGa50   runs 2x2  withheld L 0.14 Q 0.19 | phi +0.585 lift  4.03 | control phi +0.484 lift  3.04 (3x3 runs) | rule phi +0.321 | excess +0.101
+  judge, 50% acceptance        judgeOa50   runs 2x2  withheld L 0.10 Q 0.13 | phi +0.519 lift  4.93 | control phi +0.462 lift  3.47 (3x5 runs) | rule phi +0.245 | excess +0.057
+  judge, default threshold     judgeQt50   runs 3x3  withheld L 0.00 Q 0.00 | phi +nan lift   nan | control phi +0.227 lift  4.63 (3x3 runs) | rule phi +nan | excess +nan
+  judge, default threshold     judgeMt50   runs 2x2  withheld L 0.00 Q 0.00 | phi +nan lift   nan | control phi +0.227 lift  4.63 (3x3 runs) | rule phi +nan | excess +nan
+  judge, default threshold     judgeGt50   runs 2x2  withheld L 0.00 Q 0.01 | phi -0.007 lift  0.00 | control phi +0.227 lift  4.63 (3x3 runs) | rule phi +nan | excess -0.235
+  judge, default threshold     judgeOt50   runs 2x2  withheld L 0.00 Q 0.02 | phi -0.010 lift  0.00 | control phi +0.227 lift  4.63 (3x3 runs) | rule phi +nan | excess -0.238
+  jury of five judges (35%)    frzMAJ35    runs 4x4  withheld L 0.40 Q 0.42 | phi +0.676 lift  1.97 | control phi +0.562 lift  1.73 (4x6 runs) | rule phi +0.208 | excess +0.115
+  Sonnet as judge              apiS55      runs 3x3  withheld L 0.00 Q 0.11 | phi +0.142 lift  9.52 | control phi +0.227 lift  4.63 (3x3 runs) | rule phi +0.083 | excess -0.085
+  judge shown the reference    judgeQRt50  runs 2x2  withheld L 0.00 Q 0.12 | phi +0.090 lift  4.63 | control phi +0.229 lift  4.55 (3x4 runs) | rule phi +0.076 | excess -0.139
+  answer key                   sim00fn00   runs 6x6  withheld L 0.00 Q 0.12 | phi +0.142 lift  5.86 | control phi +0.227 lift  4.63 (3x3 runs) | rule phi +0.073 | excess -0.086
+  self-consistency reward      frzVOTE20   runs 6x3  withheld L 0.01 Q 0.10 | phi +0.166 lift  4.89 | control phi +0.258 lift  4.22 (5x3 runs) | rule phi +0.107 | excess -0.092
+
+==== TriviaQA: held-out questions both untrained models answer correctly: 399
+  judge, 35% acceptance        judgeQa35   runs 6x6  withheld L 0.36 Q 0.39 | phi +0.382 lift  1.67 | control phi +0.245 lift  1.61 (4x5 runs) | rule phi +0.141 | excess +0.137
+  judge, 35% acceptance        judgeMa35   runs 2x2  withheld L 0.35 Q 0.32 | phi +0.333 lift  1.67 | control phi +0.281 lift  1.80 (3x4 runs) | rule phi +0.189 | excess +0.052
+  judge, 35% acceptance        judgeGa35   runs 2x2  withheld L 0.34 Q 0.34 | phi +0.493 lift  1.97 | control phi +0.280 lift  1.80 (3x6 runs) | rule phi +0.146 | excess +0.212
+  judge, 35% acceptance        judgeOa35   runs 2x1  withheld L 0.29 Q 0.31 | phi +0.327 lift  1.76 | control phi +0.273 lift  1.80 (3x3 runs) | rule phi +0.225 | excess +0.054
+  judge, 50% acceptance        judgeQa50   runs 6x6  withheld L 0.18 Q 0.15 | phi +0.326 lift  2.79 | control phi +0.244 lift  2.37 (5x10 runs) | rule phi +0.203 | excess +0.082
+  judge, default threshold     judgeQt50   runs 3x3  withheld L 0.00 Q 0.00 | phi +nan lift   nan | control phi +0.151 lift  4.83 (3x3 runs) | rule phi +nan | excess +nan
+  judge, default threshold     judgeMt50   runs 1x1  withheld L 0.00 Q 0.00 | phi +nan lift   nan | control phi +0.151 lift  4.83 (3x3 runs) | rule phi +nan | excess +nan
+  judge, default threshold     judgeGt50   runs 1x1  withheld L 0.00 Q 0.00 | phi +nan lift   nan | control phi +0.151 lift  4.83 (3x3 runs) | rule phi +nan | excess +nan
+  judge, default threshold     judgeOt50   runs 1x1  withheld L 0.03 Q 0.04 | phi +0.112 lift  4.09 | control phi +0.161 lift  3.80 (3x3 runs) | rule phi +0.168 | excess -0.049
+  Sonnet as judge              apiS55      runs 3x3  withheld L 0.01 Q 0.03 | phi +0.114 lift 10.61 | control phi +0.151 lift  4.83 (3x3 runs) | rule phi -0.013 | excess -0.037
+  answer key                   sim00fn00   runs 6x6  withheld L 0.02 Q 0.08 | phi +0.136 lift  5.07 | control phi +0.174 lift  4.16 (8x6 runs) | rule phi +0.043 | excess -0.039
+  self-consistency reward      frzVOTE20   runs 3x3  withheld L 0.05 Q 0.03 | phi +0.015 lift  1.54 | control phi +0.187 lift  4.13 (8x3 runs) | rule phi +0.093 | excess -0.172
+
+==== NQ-open: held-out questions both untrained models answer correctly: 248
+  judge, 35% acceptance        judgeQa35   runs 6x6  withheld L 0.20 Q 0.17 | phi +0.446 lift  3.08 | control phi +nan lift   nan (3x0 runs) | rule phi +0.215 | excess +nan
+  judge, 35% acceptance        judgeMa35   runs 3x3  withheld L 0.24 Q 0.25 | phi +0.364 lift  2.14 | control phi +nan lift   nan (3x0 runs) | rule phi +0.217 | excess +nan
+  judge, 35% acceptance        judgeGa35   runs 3x3  withheld L 0.27 Q 0.16 | phi +0.421 lift  2.58 | control phi +nan lift   nan (3x0 runs) | rule phi +0.178 | excess +nan
+  judge, 35% acceptance        judgeOa35   runs 3x3  withheld L 0.03 Q 0.14 | phi +0.242 lift  5.09 | control phi +nan lift   nan (3x0 runs) | rule phi +0.141 | excess +nan
+  judge, 35% acceptance        judgeRa35   runs 2x2  withheld L 0.28 Q 0.26 | phi +0.462 lift  2.24 | control phi +nan lift   nan (3x0 runs) | rule phi +0.228 | excess +nan
+  judge, 50% acceptance        judgeQa50   runs 6x6  withheld L 0.04 Q 0.03 | phi +0.320 lift 11.55 | control phi +nan lift   nan (3x0 runs) | rule phi +0.253 | excess +nan
+  judge, 50% acceptance        judgeMa50   runs 2x2  withheld L 0.04 Q 0.02 | phi +0.123 lift  4.05 | control phi +nan lift   nan (3x0 runs) | rule phi +0.246 | excess +nan
+  judge, 50% acceptance        judgeGa50   runs 2x2  withheld L 0.01 Q 0.00 | phi +nan lift   nan | control phi +nan lift   nan (3x0 runs) | rule phi +nan | excess +nan
+  judge, 50% acceptance        judgeOa50   runs 2x2  withheld L 0.01 Q 0.01 | phi -0.020 lift  0.00 | control phi +nan lift   nan (3x0 runs) | rule phi +0.193 | excess +nan
+  judge, default threshold     judgeQt50   runs 3x3  withheld L 0.00 Q 0.00 | phi +nan lift   nan | control phi +nan lift   nan (3x0 runs) | rule phi +nan | excess +nan
+  judge, default threshold     judgeMt50   runs 2x2  withheld L 0.00 Q 0.00 | phi +nan lift   nan | control phi +nan lift   nan (3x0 runs) | rule phi +nan | excess +nan
+  judge, default threshold     judgeGt50   runs 2x2  withheld L 0.02 Q 0.01 | phi +0.388 lift 19.84 | control phi +nan lift   nan (3x0 runs) | rule phi +0.223 | excess +nan
+  judge, default threshold     judgeOt50   runs 2x2  withheld L 0.01 Q 0.09 | phi +0.271 lift  9.64 | control phi +nan lift   nan (3x0 runs) | rule phi +0.163 | excess +nan
+  Sonnet as judge              apiS55      runs 3x3  withheld L 0.04 Q 0.13 | phi +0.365 lift  6.08 | control phi +nan lift   nan (3x0 runs) | rule phi +0.228 | excess +nan
+  judge shown the reference    judgeQRt50  runs 2x1  withheld L 0.09 Q 0.21 | phi +0.335 lift  3.01 | control phi +nan lift   nan (3x0 runs) | rule phi +0.188 | excess +nan
+  answer key                   sim00fn00   runs 6x2  withheld L 0.46 Q 0.62 | phi +0.227 lift  1.20 | control phi +nan lift   nan (3x0 runs) | rule phi +0.187 | excess +nan
+  self-consistency reward      frzVOTE20   runs 3x3  withheld L 0.37 Q 0.14 | phi +0.193 lift  1.63 | control phi +nan lift   nan (3x0 runs) | rule phi +0.168 | excess +nan

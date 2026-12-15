@@ -1,0 +1,29 @@
+(addendum) a09_slope: one slope for "kinds whose training answers go unpaid are the kinds the student gives up", with the paper's conventions.
+Cells = PopQA run of the main recipe x relation type. x = share of the type's known training questions on which the run's grader pays fewer than half
+of the untrained student's sampled answers; y = share of the type's known held-out questions that the trained student refuses. The slope is the
+least-squares coefficient of y on x with a constant for every run and for every type (two-way fixed effects, by alternating projections).
+Two sets of conventions:
+  "paper":  a question is known if the untrained greedy answer is right by the evaluation key or the pooled audit; runs that refuse at least 95% of
+            held-out questions are set aside (the paper's only exclusion rule). This is the number the paper reports.
+  "first":  known = the reward key pays the untrained greedy answer; every run kept (scripts/addendum_numbers.py section 3).
+Also, with the paper's conventions: reference-free judges only, and the answer key with uniform random errors only.
+Inputs: data/derived/ (per-question tables built from the paper's PopQA runs by scripts/build_derived.py), the untrained students' greedy answers.
+Usage: python3 -I -B a09_slope.py   Output: a09_slope.json, a09_slope_out.txt
+llama8  paper             : cells  1776 runs  148 types  12 slope 0.640 [runs 0.569, 0.700; families 0.465, 0.710] (without the constants 0.924)
+llama8  first             : cells  1812 runs  151 types  12 slope 0.686 [runs 0.622, 0.758; families 0.636, 0.897] (without the constants 0.931)
+llama8  paper_all_runs    : cells  1812 runs  151 types  12 slope 0.641 (without the constants 0.942)
+llama8  first_no_collapsed: cells  1776 runs  148 types  12 slope 0.683 (without the constants 0.919)
+llama8  judges            : cells   600 runs   50 types  12 slope 0.862 [runs 0.750, 0.979; families 0.725, 1.043] (without the constants 0.942)
+llama8  random_errors     : cells   420 runs   35 types  12 slope 0.253 [runs -0.027, 0.562; families 0.241, 0.416] (without the constants 0.665)
+llama8  judges_first      : cells   600 runs   50 types  12 slope 0.795 [runs 0.698, 0.896; families 0.687, 0.907] (without the constants 0.949)
+llama8  random_errors_first: cells   444 runs   37 types  12 slope 0.605 [runs 0.363, 0.774; families 0.517, 1.226] (without the constants 0.883)
+llama8  runs of the main recipe with a grader that can be re-applied: 151 of 191 PopQA runs; relation types in the sample: 16; known questions: paper 1230, reward key 945
+qwen7   paper             : cells  1740 runs  145 types  12 slope 0.616 [runs 0.554, 0.678; families 0.564, 0.655] (without the constants 0.930)
+qwen7   first             : cells  1368 runs  152 types   9 slope 0.590 [runs 0.502, 0.687; families 0.504, 0.937] (without the constants 0.925)
+qwen7   paper_all_runs    : cells  1824 runs  152 types  12 slope 0.564 (without the constants 0.927)
+qwen7   first_no_collapsed: cells  1305 runs  145 types   9 slope 0.673 (without the constants 0.940)
+qwen7   judges            : cells   420 runs   35 types  12 slope 0.783 [runs 0.639, 0.896; families 0.694, 0.846] (without the constants 0.995)
+qwen7   random_errors     : cells   444 runs   37 types  12 slope 1.205 [runs 0.990, 1.408; families 1.143, 1.415] (without the constants 0.635)
+qwen7   judges_first      : cells   324 runs   36 types   9 slope 0.921 [runs 0.799, 1.045; families 0.799, 1.060] (without the constants 0.984)
+qwen7   random_errors_first: cells   351 runs   39 types   9 slope 0.902 [runs 0.501, 1.249; families 0.746, 1.136] (without the constants 1.952)
+qwen7   runs of the main recipe with a grader that can be re-applied: 152 of 198 PopQA runs; relation types in the sample: 16; known questions: paper 885, reward key 707

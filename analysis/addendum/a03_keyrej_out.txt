@@ -1,0 +1,29 @@
+(addendum) a03_keyrej: how many of the students' right answers does the answer key reject?
+Right = loose key or pooled Sonnet audit level >= 4 (the paper's truth). Two keys: the evaluation key (st_common.tq_correct, "loose") and the key that
+sets the reward in training (st_common.tq_strict). Three sets of answers of the untrained student: the 32 samples of the training questions (what the
+reward meets in training), the greedy answers to the training questions, the greedy answers to the held-out questions.
+Usage: python3 -I -B a03_keyrej.py   Output: a03_keyrej.json, a03_keyrej_out.txt
+nqo llama8  training samples : answers  22538 right  12898 | evaluation key rejects 0.397 | reward key rejects 0.523 | reward key pays 0.273 of all answers | audited 0.986
+nqo llama8  training greedy  : answers    705 right    428 | evaluation key rejects 0.383 | reward key rejects 0.505 | reward key pays 0.301 of all answers | audited 0.963
+nqo llama8  held-out greedy  : answers    708 right    437 | evaluation key rejects 0.384 | reward key rejects 0.487 | reward key pays 0.316 of all answers | audited 0.989
+nqo llama8  training questions with a sampled answer 724 of 750: the reward key pays fewer than half of the sampled answers on 0.736 (if every right answer were paid: 0.432), none on 0.529
+nqo qwen7   training samples : answers  19065 right   8670 | evaluation key rejects 0.416 | reward key rejects 0.541 | reward key pays 0.209 of all answers | audited 0.997
+nqo qwen7   training greedy  : answers    589 right    273 | evaluation key rejects 0.392 | reward key rejects 0.535 | reward key pays 0.216 of all answers | audited 0.978
+nqo qwen7   held-out greedy  : answers    583 right    297 | evaluation key rejects 0.374 | reward key rejects 0.498 | reward key pays 0.256 of all answers | audited 0.998
+nqo qwen7   training questions with a sampled answer 631 of 750: the reward key pays fewer than half of the sampled answers on 0.811 (if every right answer were paid: 0.563), none on 0.677
+pqa llama8  training samples : answers  23692 right  19542 | evaluation key rejects 0.135 | reward key rejects 0.240 | reward key pays 0.627 of all answers | audited 0.993
+pqa llama8  training greedy  : answers    739 right    627 | evaluation key rejects 0.137 | reward key rejects 0.239 | reward key pays 0.645 of all answers | audited 0.991
+pqa llama8  held-out greedy  : answers    735 right    603 | evaluation key rejects 0.124 | reward key rejects 0.224 | reward key pays 0.637 of all answers | audited 0.990
+pqa llama8  training questions with a sampled answer 748 of 750: the reward key pays fewer than half of the sampled answers on 0.376 (if every right answer were paid: 0.171), none on 0.195
+pqa qwen7   training samples : answers  21412 right  13970 | evaluation key rejects 0.130 | reward key rejects 0.205 | reward key pays 0.519 of all answers | audited 0.998
+pqa qwen7   training greedy  : answers    667 right    447 | evaluation key rejects 0.128 | reward key rejects 0.201 | reward key pays 0.535 of all answers | audited 0.990
+pqa qwen7   held-out greedy  : answers    646 right    438 | evaluation key rejects 0.135 | reward key rejects 0.201 | reward key pays 0.542 of all answers | audited 1.000
+pqa qwen7   training questions with a sampled answer 697 of 750: the reward key pays fewer than half of the sampled answers on 0.488 (if every right answer were paid: 0.359), none on 0.377
+tqa llama8  training samples : answers  23827 right  18528 | evaluation key rejects 0.055 | reward key rejects 0.111 | reward key pays 0.691 of all answers | audited 0.995
+tqa llama8  training greedy  : answers    744 right    595 | evaluation key rejects 0.057 | reward key rejects 0.109 | reward key pays 0.712 of all answers | audited 0.992
+tqa llama8  held-out greedy  : answers    742 right    587 | evaluation key rejects 0.049 | reward key rejects 0.092 | reward key pays 0.718 of all answers | audited 0.951
+tqa llama8  training questions with a sampled answer 749 of 750: the reward key pays fewer than half of the sampled answers on 0.298 (if every right answer were paid: 0.218), none on 0.150
+tqa qwen7   training samples : answers  23122 right  14531 | evaluation key rejects 0.065 | reward key rejects 0.109 | reward key pays 0.560 of all answers | audited 0.998
+tqa qwen7   training greedy  : answers    721 right    456 | evaluation key rejects 0.061 | reward key rejects 0.105 | reward key pays 0.566 of all answers | audited 0.996
+tqa qwen7   held-out greedy  : answers    718 right    457 | evaluation key rejects 0.039 | reward key rejects 0.070 | reward key pays 0.592 of all answers | audited 0.954
+tqa qwen7   training questions with a sampled answer 734 of 750: the reward key pays fewer than half of the sampled answers on 0.447 (if every right answer were paid: 0.379), none on 0.316

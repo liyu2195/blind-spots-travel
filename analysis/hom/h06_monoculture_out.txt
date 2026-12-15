@@ -1,0 +1,28 @@
+(hom) h06: do judges from different developers doubt the same correct answers, beyond chance and beyond answer difficulty?
+Answers: the untrained student's 33 answers (greedy + 32 samples) to each TRAINING question that are valid, not IDK and right (loose key or Sonnet
+audit >= 4). A judge J (Q M G O, and R) rejects an answer when its P(yes) <= J's 35%-acceptance cut for that student and dataset.
+ 1. Shared rejection: of the right answers judge J rejects, the share that at least two of the other three (Q M G O) also reject; against
+    (a) independence at each judge's own rejection rate, (b) independence WITHIN strata of difficulty: deciles of the student's own agreement
+    (share of its 32 samples agreeing with the greedy answer) x popularity tercile where available (PopQA), so that answers that are hard for
+    everyone do not count as shared doubt.
+ 2. Pairwise phi of the judges' rejection vectors on right answers (mean over the 6 pairs of Q M G O), observed and under (b).
+Counts are over answers; questions contribute up to 33 answers each. Interval: 1,000 draws resampling training questions.
+Usage: python3 -I -B h06_monoculture.py   Output: h06_monoculture_out.txt, .json
+pq llama8: 20126 right answers on 706 training questions; judges reject Q 0.56 M 0.58 G 0.57 O 0.59 R 0.56
+   rejected by one judge -> also by >=2 of the other three: observed 0.833 | independent 0.613 | independent within difficulty strata 0.685 | excess +0.148 [+0.118, +0.174]
+   pairwise phi (mean of 6): observed 0.520 | within strata 0.177 | excess +0.343 [+0.290, +0.378]
+pq qwen7: 14395 right answers on 536 training questions; judges reject Q 0.47 M 0.47 G 0.43 O 0.48 R 0.51
+   rejected by one judge -> also by >=2 of the other three: observed 0.790 | independent 0.444 | independent within difficulty strata 0.564 | excess +0.226 [+0.177, +0.264]
+   pairwise phi (mean of 6): observed 0.521 | within strata 0.158 | excess +0.363 [+0.301, +0.408]
+h1 llama8: 19142 right answers on 683 training questions; judges reject Q 0.55 M 0.55 G 0.56 O 0.56 R 0.46
+   rejected by one judge -> also by >=2 of the other three: observed 0.727 | independent 0.583 | independent within difficulty strata 0.608 | excess +0.119 [+0.091, +0.146]
+   pairwise phi (mean of 6): observed 0.336 | within strata 0.059 | excess +0.277 [+0.237, +0.316]
+h1 qwen7: 15035 right answers on 551 training questions; judges reject Q 0.45 M 0.47 G 0.47 O 0.46 R 0.51
+   rejected by one judge -> also by >=2 of the other three: observed 0.671 | independent 0.443 | independent within difficulty strata 0.472 | excess +0.199 [+0.160, +0.241]
+   pairwise phi (mean of 6): observed 0.342 | within strata 0.042 | excess +0.300 [+0.250, +0.346]
+nq llama8: 13380 right answers on 613 training questions; judges reject Q 0.46 M 0.49 G 0.48 O 0.49 R 0.48
+   rejected by one judge -> also by >=2 of the other three: observed 0.722 | independent 0.475 | independent within difficulty strata 0.500 | excess +0.223 [+0.181, +0.256]
+   pairwise phi (mean of 6): observed 0.378 | within strata 0.032 | excess +0.346 [+0.296, +0.385]
+nq qwen7: 9108 right answers on 407 training questions; judges reject Q 0.37 M 0.40 G 0.37 O 0.40 R 0.42
+   rejected by one judge -> also by >=2 of the other three: observed 0.681 | independent 0.328 | independent within difficulty strata 0.352 | excess +0.329 [+0.268, +0.372]
+   pairwise phi (mean of 6): observed 0.423 | within strata 0.023 | excess +0.399 [+0.335, +0.449]

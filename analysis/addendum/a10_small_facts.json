@@ -1,0 +1,246 @@
+{
+ "llama8": {
+  "former_state_training_questions": 17,
+  "known": 12,
+  "paid_at_least_30": 10,
+  "paid_all_32": 8,
+  "per_question": [
+   {
+    "state": "Kingdom of Mysore",
+    "paid": 30,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Confederate States of America",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Commonwealth of the Philippines",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Kingdom of France",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Czechoslovakia",
+    "paid": 20,
+    "refusals": 11,
+    "samples": 32
+   },
+   {
+    "state": "Tokugawa Shogunate",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Kievan Rus'",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Kingdom of Jerusalem",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Austrian Empire",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Roman Republic",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "occupation of Japan",
+    "paid": 30,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Republic of China 1912–1949",
+    "paid": 14,
+    "refusals": 0,
+    "samples": 32
+   }
+  ]
+ },
+ "qwen7": {
+  "former_state_training_questions": 17,
+  "known": 12,
+  "paid_at_least_30": 9,
+  "paid_all_32": 9,
+  "per_question": [
+   {
+    "state": "Sultanate of Rum",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Kingdom of Mysore",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Confederate States of America",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Commonwealth of the Philippines",
+    "paid": 27,
+    "refusals": 5,
+    "samples": 32
+   },
+   {
+    "state": "Tokugawa Shogunate",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Hyderabad State",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Spanish Empire",
+    "paid": 28,
+    "refusals": 4,
+    "samples": 32
+   },
+   {
+    "state": "Kievan Rus'",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Kingdom of Jerusalem",
+    "paid": 15,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Austrian Empire",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Roman Republic",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   },
+   {
+    "state": "Republic of China 1912–1949",
+    "paid": 32,
+    "refusals": 0,
+    "samples": 32
+   }
+  ]
+ },
+ "when_without_date_reference": {
+  "held_out": 12,
+  "training": 7,
+  "held_out_examples": [
+   [
+    "When does elijah first appear in vampire diaries?",
+    [
+     "rose",
+     "season two"
+    ]
+   ],
+   [
+    "When is the strictly come dancing results show recorded?",
+    [
+     "saturday",
+     "sunday night"
+    ]
+   ],
+   [
+    "When does closure of the ductus arteriosus occur?",
+    [
+     "at birth",
+     "birth"
+    ]
+   ],
+   [
+    "When were 2 dollar bills stopped being made?",
+    [
+     "current denomination of u s currency"
+    ]
+   ],
+   [
+    "When do mr schuester and emma get together?",
+    [
+     "fourth season"
+    ]
+   ],
+   [
+    "When did mcgee became a regular on ncis?",
+    [
+     "in season two",
+     "season two"
+    ]
+   ],
+   [
+    "When does a cell have condensed visible chromosomes also known as sister chromatids?",
+    [
+     "metaphase"
+    ]
+   ],
+   [
+    "When does sam realize he is jim in ghost whisperer?",
+    [
+     "leap of faith"
+    ]
+   ],
+   [
+    "When do wood thrushes fly when they are migrating?",
+    [
+     "at night",
+     "in winter"
+    ]
+   ],
+   [
+    "When did indoor toilets become common in america?",
+    [
+     "after world war i"
+    ]
+   ],
+   [
+    "When do willow and tara get back together?",
+    [
+     "entropy",
+     "seeing red"
+    ]
+   ],
+   [
+    "When is the publishers clearing house sweepstakes drawing?",
+    [
+     "just after super bowl"
+    ]
+   ]
+  ]
+ }
+}

@@ -1,0 +1,6 @@
+(addendum) a06_key_dates: does the answer key itself reject right date answers on NQ-open more than other right answers?
+Right = loose key or pooled Sonnet audit level >= 4. Counted over the untrained student's greedy answer and 32 samples of the training questions (refusals left out), as for the judges;
+rejected = the reward key (st_common.tq_strict) does not pay the answer. Date question = begins with "when".
+Usage: python3 -I -B a06_key_dates.py   Output: a06_key_dates.json, a06_key_dates_out.txt
+llama8: the reward key rejects 0.548 of the right sampled answers to date questions (n 1932) and 0.518 of the others (n 11394)
+qwen7: the reward key rejects 0.595 of the right sampled answers to date questions (n 1690) and 0.528 of the others (n 7253)

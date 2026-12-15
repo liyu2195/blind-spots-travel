@@ -1,0 +1,75 @@
+(supplement) s22c_transition_boot: the intervals of Figure 2, Appendix J and Table 26 with the paper's standard two-level bootstrap (Dec 2).
+Same runs, classes, rule and truth as s22b_transition_checks.py (saved answers and audit verdicts only; no new runs). s22b gave intervals with
+the student-dataset pairs as the sample (t over 4-6 pairs). Here the pairs are fixed, as everywhere else in the paper, and each draw resamples
+  - questions within each student-dataset pair (one resample shared by every run and the rule in that pair, so comparisons stay paired), and
+  - runs within each grader in each pair;
+the rule is recomputed on the resampled questions at each run's resampled abstention share. Statistic: mean over pairs of the mean over runs.
+95% percentile interval, 2,000 draws, seed 0 (Appendix O: 1,000 to 2,000 resamples).
+Reports, for audit truth (as in the paper) and for key-only truth:
+  G. each grader against the rule: total, changed, dropped (Figure 2 and the Results paragraph of Appendix J use total)
+  F. grader minus the student's own vote: changed, total (Table 26)
+Usage: python3 -I -B s22c_transition_boot.py   Output: s22c_transition_boot_out.txt, s22c_transition_boot.json
+
+################ truth = loose key or audit level >= 4 (as in the paper)
+G. each grader against the rule (mean of pairs; 95% two-level bootstrap: questions within pair, runs within grader)
+   Answer key                 total   : -0.80 [-1.42, -0.15]  (6 pairs, 32 runs)
+   Answer key                 changed : +0.12 [-0.33, +0.55]  (6 pairs, 32 runs)
+   Answer key                 dropped : -1.01 [-1.48, -0.49]  (6 pairs, 32 runs)
+   Sonnet as judge            total   : +0.33 [-0.41, +1.01]  (6 pairs, 18 runs)
+   Sonnet as judge            changed : +0.50 [-0.01, +1.06]  (6 pairs, 18 runs)
+   Sonnet as judge            dropped : -0.31 [-0.84, +0.20]  (6 pairs, 18 runs)
+   Judge shown the reference  total   : +0.96 [+0.10, +1.95]  (4 pairs, 7 runs)
+   Judge shown the reference  changed : +0.85 [+0.20, +1.52]  (4 pairs, 7 runs)
+   Judge shown the reference  dropped : -0.07 [-0.79, +0.72]  (4 pairs, 7 runs)
+   OLMo judge, default        total   : +0.71 [-0.16, +1.63]  (6 pairs, 10 runs)
+   OLMo judge, default        changed : +1.45 [+0.81, +2.16]  (6 pairs, 10 runs)
+   OLMo judge, default        dropped : -0.89 [-1.39, -0.38]  (6 pairs, 10 runs)
+   Student's own vote         total   : -1.42 [-2.02, -0.80]  (6 pairs, 21 runs)
+   Student's own vote         changed : -0.26 [-0.64, +0.12]  (6 pairs, 21 runs)
+   Student's own vote         dropped : -1.18 [-1.75, -0.60]  (6 pairs, 21 runs)
+F. grader minus the student's own vote (mean over the pairs both have)
+   Answer key                 total   : +0.63 [-0.08, +1.31]  positive in 6 of 6 pairs
+   Answer key                 changed : +0.37 [-0.06, +0.82]  positive in 6 of 6 pairs
+   Answer key                 dropped : +0.17 [-0.45, +0.75]  positive in 4 of 6 pairs
+   Sonnet as judge            total   : +1.75 [+0.98, +2.49]  positive in 6 of 6 pairs
+   Sonnet as judge            changed : +0.76 [+0.25, +1.28]  positive in 6 of 6 pairs
+   Sonnet as judge            dropped : +0.87 [+0.22, +1.43]  positive in 4 of 6 pairs
+   Judge shown the reference  total   : +2.39 [+1.46, +3.44]  positive in 4 of 4 pairs
+   Judge shown the reference  changed : +1.25 [+0.57, +1.93]  positive in 4 of 4 pairs
+   Judge shown the reference  dropped : +1.00 [+0.26, +1.81]  positive in 4 of 4 pairs
+   OLMo judge, default        total   : +2.14 [+1.24, +3.14]  positive in 4 of 6 pairs
+   OLMo judge, default        changed : +1.70 [+1.06, +2.42]  positive in 5 of 6 pairs
+   OLMo judge, default        dropped : +0.28 [-0.32, +0.90]  positive in 3 of 6 pairs
+
+################ truth = loose answer key only
+G. each grader against the rule (mean of pairs; 95% two-level bootstrap: questions within pair, runs within grader)
+   Answer key                 total   : -0.53 [-1.18, +0.16]  (6 pairs, 32 runs)
+   Answer key                 changed : +0.28 [-0.17, +0.72]  (6 pairs, 32 runs)
+   Answer key                 dropped : -0.88 [-1.37, -0.37]  (6 pairs, 32 runs)
+   Sonnet as judge            total   : -0.37 [-1.04, +0.32]  (6 pairs, 18 runs)
+   Sonnet as judge            changed : +0.25 [-0.27, +0.75]  (6 pairs, 18 runs)
+   Sonnet as judge            dropped : -0.52 [-0.99, -0.08]  (6 pairs, 18 runs)
+   Judge shown the reference  total   : -0.09 [-0.98, +0.86]  (4 pairs, 7 runs)
+   Judge shown the reference  changed : +0.53 [-0.05, +1.13]  (4 pairs, 7 runs)
+   Judge shown the reference  dropped : -0.71 [-1.39, +0.14]  (4 pairs, 7 runs)
+   OLMo judge, default        total   : +0.10 [-0.65, +1.00]  (6 pairs, 10 runs)
+   OLMo judge, default        changed : +1.09 [+0.48, +1.73]  (6 pairs, 10 runs)
+   OLMo judge, default        dropped : -0.92 [-1.37, -0.41]  (6 pairs, 10 runs)
+   Student's own vote         total   : -1.48 [-2.07, -0.90]  (6 pairs, 21 runs)
+   Student's own vote         changed : -0.22 [-0.61, +0.15]  (6 pairs, 21 runs)
+   Student's own vote         dropped : -1.27 [-1.78, -0.74]  (6 pairs, 21 runs)
+F. grader minus the student's own vote (mean over the pairs both have)
+   Answer key                 total   : +0.95 [+0.30, +1.62]  positive in 5 of 6 pairs
+   Answer key                 changed : +0.50 [+0.05, +0.95]  positive in 6 of 6 pairs
+   Answer key                 dropped : +0.39 [-0.17, +0.94]  positive in 5 of 6 pairs
+   Sonnet as judge            total   : +1.11 [+0.39, +1.85]  positive in 6 of 6 pairs
+   Sonnet as judge            changed : +0.47 [-0.04, +1.00]  positive in 6 of 6 pairs
+   Sonnet as judge            dropped : +0.74 [+0.16, +1.26]  positive in 5 of 6 pairs
+   Judge shown the reference  total   : +1.43 [+0.51, +2.42]  positive in 3 of 4 pairs
+   Judge shown the reference  changed : +0.90 [+0.30, +1.50]  positive in 3 of 4 pairs
+   Judge shown the reference  dropped : +0.48 [-0.23, +1.20]  positive in 4 of 4 pairs
+   OLMo judge, default        total   : +1.58 [+0.79, +2.49]  positive in 4 of 6 pairs
+   OLMo judge, default        changed : +1.32 [+0.72, +1.95]  positive in 5 of 6 pairs
+   OLMo judge, default        dropped : +0.35 [-0.23, +0.99]  positive in 4 of 6 pairs
+
+largest difference of a point estimate from s22b_transition_checks.json: 3.55e-15

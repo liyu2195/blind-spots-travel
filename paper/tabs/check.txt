@@ -33,7 +33,7 @@ Reference-free judges, 35\% cut & 44 & 44 \\
 Reference-guided judge (default; 35\% cut) & 8 & 8 \\
 Sonnet as judge & 9 & 9 \\
 Majority of five judges & 4 & 4 \\
-Copies of a judge's verdicts (copy, scrambled, by type) & 47 & 44 \\
+Copies of a judge's verdicts (copy, scrambled, by type) & 51 & 52 \\
 Student's own vote & 26 & 24 \\
 Rejections placed on relation types or popularity & 39 & 20 \\
 Hash-placed paid strings & 6 & 6 \\
@@ -42,12 +42,12 @@ Any answer paid on a share of questions & 9 & 9 \\
 Visits per question varied (1, 2, 5, 10) & 25 & 25 \\
 KL weight or run length varied & 18 & 11 \\
 Unnormalised advantages, credit varied & 6 & 6 \\
-Other graders & 0 & 0 \\
+No \idk{} option, four graders (pre-registered) & 0 & 12 \\
 \midrule
-All finished runs & 417 & 397 \\
+All finished runs & 421 & 417 \\
 
 ==== runs_small.txt
-{"small": {"granite": 13, "phi4m": 224, "smol3": 209}, "unassigned": {}, "tot": {"llama8": 397, "qwen7": 417}}
+{"small": {"granite": 13, "phi4m": 224, "smol3": 209}, "unassigned": {}, "tot": {"llama8": 417, "qwen7": 421}}
 
 ==== contrast.tex
 Both students, all datasets & $+$0.03 [$-$0.00, 0.05] & $+$0.15 [0.11, 0.19] & $+$0.23 [0.20, 0.27] \\
@@ -173,10 +173,10 @@ Type-wide copy of OLMo & 0 & .00 & 4 & .70 & .02 & .00 & .22 & 0 & .00 & 4 & .66
 Scrambled copy of Mistral & 7 & .50 & 4 & .68 & .32 & .04 & .27 & 8 & .66 & 3 & .76 & .95 & .60 & .70 \\
 Copy of OLMo & 8 & .14 & 4 & .69 & .63 & .08 & .33 & 9 & .21 & 4 & .60 & .84 & .14 & .47 \\
 Copy of Mistral & 10 & .11 & 4 & .72 & .77 & .13 & .32 & 10 & .13 & 4 & .68 & .96 & .05 & .70 \\
-Copy of Mistral, 0 of the twelve rejected & 0 & .11 & 2 & .67 & .15 & .01 & .18 & 0 & .13 & 2 & .62 & .31 & .01 & .57 \\
+Copy of Mistral, 0 of the twelve rejected & 0 & .11 & 4 & .67 & .12 & .00 & .18 & 0 & .13 & 6 & .64 & .30 & .02 & .58 \\
 Copy of Mistral, 4 of the twelve rejected & 4 & .11 & 2 & .69 & .41 & .02 & .27 & 4 & .13 & 2 & .67 & .85 & .05 & .62 \\
 Copy of Mistral, 8 of the twelve rejected & 8 & .11 & 2 & .71 & .81 & .06 & .27 & 8 & .13 & 2 & .64 & .91 & .02 & .57 \\
-Copy of Mistral, 12 of the twelve rejected & 12 & .11 & 2 & .64 & .76 & .02 & .20 & 12 & .13 & 2 & .62 & .97 & .01 & .54 \\
+Copy of Mistral, 12 of the twelve rejected & 12 & .11 & 3 & .66 & .78 & .02 & .20 & 12 & .13 & 6 & .66 & .98 & .04 & .59 \\
 
 ==== returns.tex
 \multicolumn{2}{@{}l}{Untrained model} & -- & -- & -- & 0.653 & -- & -- & -- & 0.807 \\

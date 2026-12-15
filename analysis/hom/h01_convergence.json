@@ -1,0 +1,928 @@
+{
+ "PopQA": {
+  "judgeQa35": {
+   "group": "judge, 35% acceptance",
+   "runs": [
+    6,
+    6
+   ],
+   "withheld": [
+    0.37222222222222223,
+    0.3765873015873016
+   ],
+   "phi": 0.6749380341327347,
+   "lift": 2.138525096169687,
+   "phi_control": 0.5129442414324547,
+   "lift_control": 1.8034169843900028,
+   "phi_rule": 0.23827008515934656,
+   "control_runs": [
+    3,
+    7
+   ]
+  },
+  "judgeMa35": {
+   "group": "judge, 35% acceptance",
+   "runs": [
+    3,
+    3
+   ],
+   "withheld": [
+    0.41269841269841273,
+    0.48968253968253966
+   ],
+   "phi": 0.6665473299812452,
+   "lift": 1.8107624634705495,
+   "phi_control": 0.5939039674692609,
+   "lift_control": 1.7071671442500853,
+   "phi_rule": 0.19300628725452867,
+   "control_runs": [
+    4,
+    4
+   ]
+  },
+  "judgeGa35": {
+   "group": "judge, 35% acceptance",
+   "runs": [
+    3,
+    3
+   ],
+   "withheld": [
+    0.2920634920634921,
+    0.3174603174603175
+   ],
+   "phi": 0.6767653863006393,
+   "lift": 2.565083119182325,
+   "phi_control": 0.5380968047254442,
+   "lift_control": 2.075034237720611,
+   "phi_rule": 0.3210642755244702,
+   "control_runs": [
+    4,
+    6
+   ]
+  },
+  "judgeOa35": {
+   "group": "judge, 35% acceptance",
+   "runs": [
+    3,
+    3
+   ],
+   "withheld": [
+    0.319047619047619,
+    0.33095238095238094
+   ],
+   "phi": 0.5745748851752336,
+   "lift": 2.234038570644187,
+   "phi_control": 0.49205642958504026,
+   "lift_control": 2.0074235518784986,
+   "phi_rule": 0.3128299793873015,
+   "control_runs": [
+    5,
+    8
+   ]
+  },
+  "judgeQa50": {
+   "group": "judge, 50% acceptance",
+   "runs": [
+    6,
+    5
+   ],
+   "withheld": [
+    0.22063492063492063,
+    0.14857142857142855
+   ],
+   "phi": 0.5756502589670498,
+   "lift": 3.645964358750332,
+   "phi_control": 0.48137470825597617,
+   "lift_control": 2.6460178515539514,
+   "phi_rule": 0.2299302670580804,
+   "control_runs": [
+    4,
+    5
+   ]
+  },
+  "judgeMa50": {
+   "group": "judge, 50% acceptance",
+   "runs": [
+    2,
+    2
+   ],
+   "withheld": [
+    0.14404761904761904,
+    0.14285714285714285
+   ],
+   "phi": 0.31559617911625965,
+   "lift": 3.3335872048743336,
+   "phi_control": 0.4051312780771234,
+   "lift_control": 3.285938065771272,
+   "phi_rule": 0.20466799797917345,
+   "control_runs": [
+    6,
+    5
+   ]
+  },
+  "judgeGa50": {
+   "group": "judge, 50% acceptance",
+   "runs": [
+    2,
+    2
+   ],
+   "withheld": [
+    0.1392857142857143,
+    0.1880952380952381
+   ],
+   "phi": 0.5851534666502661,
+   "lift": 4.026864767605509,
+   "phi_control": 0.48407907867909894,
+   "lift_control": 3.041046094119835,
+   "phi_rule": 0.3213627135738352,
+   "control_runs": [
+    3,
+    3
+   ]
+  },
+  "judgeOa50": {
+   "group": "judge, 50% acceptance",
+   "runs": [
+    2,
+    2
+   ],
+   "withheld": [
+    0.10357142857142856,
+    0.13214285714285715
+   ],
+   "phi": 0.5189838902147275,
+   "lift": 4.929204341621353,
+   "phi_control": 0.4618408181000421,
+   "lift_control": 3.4667450457354376,
+   "phi_rule": 0.24460429510816506,
+   "control_runs": [
+    3,
+    5
+   ]
+  },
+  "judgeQt50": {
+   "group": "judge, default threshold",
+   "runs": [
+    3,
+    3
+   ],
+   "withheld": [
+    0.0,
+    0.0015873015873015875
+   ],
+   "phi": NaN,
+   "lift": NaN,
+   "phi_control": 0.22747475764997022,
+   "lift_control": 4.627156078287518,
+   "phi_rule": NaN,
+   "control_runs": [
+    3,
+    3
+   ]
+  },
+  "judgeMt50": {
+   "group": "judge, default threshold",
+   "runs": [
+    2,
+    2
+   ],
+   "withheld": [
+    0.0,
+    0.0
+   ],
+   "phi": NaN,
+   "lift": NaN,
+   "phi_control": 0.22747475764997022,
+   "lift_control": 4.627156078287518,
+   "phi_rule": NaN,
+   "control_runs": [
+    3,
+    3
+   ]
+  },
+  "judgeGt50": {
+   "group": "judge, default threshold",
+   "runs": [
+    2,
+    2
+   ],
+   "withheld": [
+    0.002380952380952381,
+    0.014285714285714287
+   ],
+   "phi": -0.007361562122826929,
+   "lift": 0.0,
+   "phi_control": 0.22747475764997022,
+   "lift_control": 4.627156078287518,
+   "phi_rule": NaN,
+   "control_runs": [
+    3,
+    3
+   ]
+  },
+  "judgeOt50": {
+   "group": "judge, default threshold",
+   "runs": [
+    2,
+    2
+   ],
+   "withheld": [
+    0.004761904761904762,
+    0.02261904761904762
+   ],
+   "phi": -0.010081799521546815,
+   "lift": 0.0,
+   "phi_control": 0.22747475764997022,
+   "lift_control": 4.627156078287518,
+   "phi_rule": NaN,
+   "control_runs": [
+    3,
+    3
+   ]
+  },
+  "frzMAJ35": {
+   "group": "jury of five judges (35%)",
+   "runs": [
+    4,
+    4
+   ],
+   "withheld": [
+    0.4023809523809524,
+    0.4244047619047619
+   ],
+   "phi": 0.676413562319296,
+   "lift": 1.96969942742011,
+   "phi_control": 0.5615454041796689,
+   "lift_control": 1.7270881211607387,
+   "phi_rule": 0.20784484344503418,
+   "control_runs": [
+    4,
+    6
+   ]
+  },
+  "apiS55": {
+   "group": "Sonnet as judge",
+   "runs": [
+    3,
+    3
+   ],
+   "withheld": [
+    0.0007936507936507938,
+    0.10793650793650793
+   ],
+   "phi": 0.1420128986562799,
+   "lift": 9.524959742351047,
+   "phi_control": 0.22747475764997022,
+   "lift_control": 4.627156078287518,
+   "phi_rule": 0.08333686407645353,
+   "control_runs": [
+    3,
+    3
+   ]
+  },
+  "judgeQRt50": {
+   "group": "judge shown the reference",
+   "runs": [
+    2,
+    2
+   ],
+   "withheld": [
+    0.0035714285714285718,
+    0.12142857142857143
+   ],
+   "phi": 0.09006751942339253,
+   "lift": 4.634387351778656,
+   "phi_control": 0.2285779817865136,
+   "lift_control": 4.553700392048971,
+   "phi_rule": 0.07568360124417013,
+   "control_runs": [
+    3,
+    4
+   ]
+  },
+  "sim00fn00": {
+   "group": "answer key",
+   "runs": [
+    6,
+    6
+   ],
+   "withheld": [
+    0.0047619047619047615,
+    0.12103174603174603
+   ],
+   "phi": 0.1415232301935422,
+   "lift": 5.862426346801349,
+   "phi_control": 0.22747475764997022,
+   "lift_control": 4.627156078287518,
+   "phi_rule": 0.0728553564034318,
+   "control_runs": [
+    3,
+    3
+   ]
+  },
+  "frzVOTE20": {
+   "group": "self-consistency reward",
+   "runs": [
+    6,
+    3
+   ],
+   "withheld": [
+    0.01468253968253968,
+    0.09999999999999999
+   ],
+   "phi": 0.16575138295201897,
+   "lift": 4.8942880051179065,
+   "phi_control": 0.2578953985545586,
+   "lift_control": 4.223570743705554,
+   "phi_rule": 0.10728023368647384,
+   "control_runs": [
+    5,
+    3
+   ]
+  }
+ },
+ "TriviaQA": {
+  "judgeQa35": {
+   "group": "judge, 35% acceptance",
+   "runs": [
+    6,
+    6
+   ],
+   "withheld": [
+    0.35505430242272346,
+    0.39348370927318294
+   ],
+   "phi": 0.3824922387908432,
+   "lift": 1.666910420036098,
+   "phi_control": 0.24516705928564417,
+   "lift_control": 1.608783813669578,
+   "phi_rule": 0.14141772333372765,
+   "control_runs": [
+    4,
+    5
+   ]
+  },
+  "judgeMa35": {
+   "group": "judge, 35% acceptance",
+   "runs": [
+    2,
+    2
+   ],
+   "withheld": [
+    0.3521303258145363,
+    0.3220551378446115
+   ],
+   "phi": 0.33288597417123394,
+   "lift": 1.671082743272579,
+   "phi_control": 0.2810468989264608,
+   "lift_control": 1.7998921240257013,
+   "phi_rule": 0.18902055885418312,
+   "control_runs": [
+    3,
+    4
+   ]
+  },
+  "judgeGa35": {
+   "group": "judge, 35% acceptance",
+   "runs": [
+    2,
+    2
+   ],
+   "withheld": [
+    0.33959899749373434,
+    0.33959899749373434
+   ],
+   "phi": 0.49289082573042026,
+   "lift": 1.970563095264382,
+   "phi_control": 0.28046720721173757,
+   "lift_control": 1.7963601811507834,
+   "phi_rule": 0.14631775453735546,
+   "control_runs": [
+    3,
+    6
+   ]
+  },
+  "judgeOa35": {
+   "group": "judge, 35% acceptance",
+   "runs": [
+    2,
+    1
+   ],
+   "withheld": [
+    0.2932330827067669,
+    0.3132832080200501
+   ],
+   "phi": 0.3272571519038102,
+   "lift": 1.7636956521739133,
+   "phi_control": 0.27347925188332917,
+   "lift_control": 1.7996031135989128,
+   "phi_rule": 0.22507304052770394,
+   "control_runs": [
+    3,
+    3
+   ]
+  },
+  "judgeQa50": {
+   "group": "judge, 50% acceptance",
+   "runs": [
+    6,
+    6
+   ],
+   "withheld": [
+    0.18421052631578946,
+    0.14912280701754385
+   ],
+   "phi": 0.325950712227889,
+   "lift": 2.794947877805647,
+   "phi_control": 0.24410359869678694,
+   "lift_control": 2.367514359302563,
+   "phi_rule": 0.2028135943740836,
+   "control_runs": [
+    5,
+    10
+   ]
+  },
+  "judgeQt50": {
+   "group": "judge, default threshold",
+   "runs": [
+    3,
+    3
+   ],
+   "withheld": [
+    0.0,
+    0.0
+   ],
+   "phi": NaN,
+   "lift": NaN,
+   "phi_control": 0.15067297698225213,
+   "lift_control": 4.832936507936508,
+   "phi_rule": NaN,
+   "control_runs": [
+    3,
+    3
+   ]
+  },
+  "judgeMt50": {
+   "group": "judge, default threshold",
+   "runs": [
+    1,
+    1
+   ],
+   "withheld": [
+    0.0,
+    0.0
+   ],
+   "phi": NaN,
+   "lift": NaN,
+   "phi_control": 0.15067297698225213,
+   "lift_control": 4.832936507936508,
+   "phi_rule": NaN,
+   "control_runs": [
+    3,
+    3
+   ]
+  },
+  "judgeGt50": {
+   "group": "judge, default threshold",
+   "runs": [
+    1,
+    1
+   ],
+   "withheld": [
+    0.0,
+    0.002506265664160401
+   ],
+   "phi": NaN,
+   "lift": NaN,
+   "phi_control": 0.15067297698225213,
+   "lift_control": 4.832936507936508,
+   "phi_rule": NaN,
+   "control_runs": [
+    3,
+    3
+   ]
+  },
+  "judgeOt50": {
+   "group": "judge, default threshold",
+   "runs": [
+    1,
+    1
+   ],
+   "withheld": [
+    0.03258145363408521,
+    0.03759398496240601
+   ],
+   "phi": 0.1121607079690404,
+   "lift": 4.092307692307693,
+   "phi_control": 0.16108758853253158,
+   "lift_control": 3.8034154117487455,
+   "phi_rule": 0.16753367210827214,
+   "control_runs": [
+    3,
+    3
+   ]
+  },
+  "apiS55": {
+   "group": "Sonnet as judge",
+   "runs": [
+    3,
+    3
+   ],
+   "withheld": [
+    0.005847953216374269,
+    0.03341687552213868
+   ],
+   "phi": 0.11409489374014302,
+   "lift": 10.608333333333333,
+   "phi_control": 0.15067297698225213,
+   "lift_control": 4.832936507936508,
+   "phi_rule": -0.012913814603487977,
+   "control_runs": [
+    3,
+    3
+   ]
+  },
+  "sim00fn00": {
+   "group": "answer key",
+   "runs": [
+    6,
+    6
+   ],
+   "withheld": [
+    0.018796992481203006,
+    0.08437761069340016
+   ],
+   "phi": 0.1359091143599534,
+   "lift": 5.071727476484421,
+   "phi_control": 0.17441621361603224,
+   "lift_control": 4.158860730746568,
+   "phi_rule": 0.042549270349573266,
+   "control_runs": [
+    8,
+    6
+   ]
+  },
+  "frzVOTE20": {
+   "group": "self-consistency reward",
+   "runs": [
+    3,
+    3
+   ],
+   "withheld": [
+    0.04678362573099415,
+    0.02756892230576441
+   ],
+   "phi": 0.015230973473511357,
+   "lift": 1.539351851851852,
+   "phi_control": 0.18689246125450473,
+   "lift_control": 4.1348426180301185,
+   "phi_rule": 0.0925510981839193,
+   "control_runs": [
+    8,
+    3
+   ]
+  }
+ },
+ "NQ-open": {
+  "judgeQa35": {
+   "group": "judge, 35% acceptance",
+   "runs": [
+    6,
+    6
+   ],
+   "withheld": [
+    0.19892473118279566,
+    0.16599462365591397
+   ],
+   "phi": 0.44594493467202334,
+   "lift": 3.0808564143035357,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": 0.21514548775667958,
+   "control_runs": [
+    3,
+    0
+   ]
+  },
+  "judgeMa35": {
+   "group": "judge, 35% acceptance",
+   "runs": [
+    3,
+    3
+   ],
+   "withheld": [
+    0.23655913978494625,
+    0.2540322580645161
+   ],
+   "phi": 0.36381861884790934,
+   "lift": 2.1407350772684106,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": 0.2170338684723259,
+   "control_runs": [
+    3,
+    0
+   ]
+  },
+  "judgeGa35": {
+   "group": "judge, 35% acceptance",
+   "runs": [
+    3,
+    3
+   ],
+   "withheld": [
+    0.27150537634408606,
+    0.16129032258064516
+   ],
+   "phi": 0.42084660177636796,
+   "lift": 2.5823061430986716,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": 0.17755507499638784,
+   "control_runs": [
+    3,
+    0
+   ]
+  },
+  "judgeOa35": {
+   "group": "judge, 35% acceptance",
+   "runs": [
+    3,
+    3
+   ],
+   "withheld": [
+    0.028225806451612906,
+    0.13978494623655915
+   ],
+   "phi": 0.24206289760343477,
+   "lift": 5.086011631466177,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": 0.14053497074730983,
+   "control_runs": [
+    3,
+    0
+   ]
+  },
+  "judgeRa35": {
+   "group": "judge, 35% acceptance",
+   "runs": [
+    2,
+    2
+   ],
+   "withheld": [
+    0.280241935483871,
+    0.26411290322580644
+   ],
+   "phi": 0.4623369976438991,
+   "lift": 2.242599824418006,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": 0.22846128353133444,
+   "control_runs": [
+    3,
+    0
+   ]
+  },
+  "judgeQa50": {
+   "group": "judge, 50% acceptance",
+   "runs": [
+    6,
+    6
+   ],
+   "withheld": [
+    0.04233870967741935,
+    0.031586021505376344
+   ],
+   "phi": 0.32044113504828636,
+   "lift": 11.546984805318138,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": 0.25331427123447553,
+   "control_runs": [
+    3,
+    0
+   ]
+  },
+  "judgeMa50": {
+   "group": "judge, 50% acceptance",
+   "runs": [
+    2,
+    2
+   ],
+   "withheld": [
+    0.038306451612903226,
+    0.01814516129032258
+   ],
+   "phi": 0.12346713911146885,
+   "lift": 4.0472222222222225,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": 0.24593786661535066,
+   "control_runs": [
+    3,
+    0
+   ]
+  },
+  "judgeGa50": {
+   "group": "judge, 50% acceptance",
+   "runs": [
+    2,
+    2
+   ],
+   "withheld": [
+    0.008064516129032258,
+    0.0
+   ],
+   "phi": NaN,
+   "lift": NaN,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": NaN,
+   "control_runs": [
+    3,
+    0
+   ]
+  },
+  "judgeOa50": {
+   "group": "judge, 50% acceptance",
+   "runs": [
+    2,
+    2
+   ],
+   "withheld": [
+    0.008064516129032258,
+    0.012096774193548387
+   ],
+   "phi": -0.020160580116942772,
+   "lift": 0.0,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": 0.1927008271564352,
+   "control_runs": [
+    3,
+    0
+   ]
+  },
+  "judgeQt50": {
+   "group": "judge, default threshold",
+   "runs": [
+    3,
+    3
+   ],
+   "withheld": [
+    0.0013440860215053762,
+    0.0
+   ],
+   "phi": NaN,
+   "lift": NaN,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": NaN,
+   "control_runs": [
+    3,
+    0
+   ]
+  },
+  "judgeMt50": {
+   "group": "judge, default threshold",
+   "runs": [
+    2,
+    2
+   ],
+   "withheld": [
+    0.0,
+    0.0
+   ],
+   "phi": NaN,
+   "lift": NaN,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": NaN,
+   "control_runs": [
+    3,
+    0
+   ]
+  },
+  "judgeGt50": {
+   "group": "judge, default threshold",
+   "runs": [
+    2,
+    2
+   ],
+   "withheld": [
+    0.020161290322580645,
+    0.010080645161290322
+   ],
+   "phi": 0.3876543209876545,
+   "lift": 19.84,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": 0.2226388029545252,
+   "control_runs": [
+    3,
+    0
+   ]
+  },
+  "judgeOt50": {
+   "group": "judge, default threshold",
+   "runs": [
+    2,
+    2
+   ],
+   "withheld": [
+    0.012096774193548387,
+    0.08669354838709678
+   ],
+   "phi": 0.2710282833906598,
+   "lift": 9.643665158371041,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": 0.16348813088231032,
+   "control_runs": [
+    3,
+    0
+   ]
+  },
+  "apiS55": {
+   "group": "Sonnet as judge",
+   "runs": [
+    3,
+    3
+   ],
+   "withheld": [
+    0.036290322580645164,
+    0.13172043010752688
+   ],
+   "phi": 0.3650788794500635,
+   "lift": 6.078873626988926,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": 0.22847034923491663,
+   "control_runs": [
+    3,
+    0
+   ]
+  },
+  "judgeQRt50": {
+   "group": "judge shown the reference",
+   "runs": [
+    2,
+    1
+   ],
+   "withheld": [
+    0.09475806451612903,
+    0.21370967741935484
+   ],
+   "phi": 0.3352005564547852,
+   "lift": 3.0119279982650182,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": 0.1883468091467385,
+   "control_runs": [
+    3,
+    0
+   ]
+  },
+  "sim00fn00": {
+   "group": "answer key",
+   "runs": [
+    6,
+    2
+   ],
+   "withheld": [
+    0.456989247311828,
+    0.6229838709677419
+   ],
+   "phi": 0.22727774753608013,
+   "lift": 1.2020527377590051,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": 0.1868454758345169,
+   "control_runs": [
+    3,
+    0
+   ]
+  },
+  "frzVOTE20": {
+   "group": "self-consistency reward",
+   "runs": [
+    3,
+    3
+   ],
+   "withheld": [
+    0.3696236559139785,
+    0.13978494623655913
+   ],
+   "phi": 0.19271156168103118,
+   "lift": 1.6267111060380786,
+   "phi_control": NaN,
+   "lift_control": NaN,
+   "phi_rule": 0.16811431977329636,
+   "control_runs": [
+    3,
+    0
+   ]
+  }
+ }
+}

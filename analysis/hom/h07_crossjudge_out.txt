@@ -1,0 +1,72 @@
+(hom) h07: excess cross-family convergence when Llama and Qwen are trained with DIFFERENT developers' strict judges.
+Pre-registered bar: PREREG_cross_judge_convergence_2026-12-13.md (filed 2026-12-13 02:38 UTC, before this script was run).
+Same items, runs, controls and two-level bootstrap as h02b_convergence_groups.py (Section 5):
+  items  = held-out questions both untrained models answer correctly (PopQA 420, TriviaQA 399);
+  runs   = main recipe (FK20, credit 0.5), held-out abstention < 0.95; judges Q, M, G, O at 35% acceptance;
+  controls = for each run, the 3 random-rejection runs (sim00fn[2-7]0) of the same model and dataset nearest in held-out abstention.
+Cell (dataset, J, K): Llama runs trained with J against Qwen runs trained with K.
+  excess phi   = mean phi over Llama-J x Qwen-K run pairs  minus  mean phi over their control pairs (union of controls of each side);
+  excess joint = mean share of items refused by both models, same contrast (percentage points).
+Pooled = equal-weight mean over the 24 off-diagonal cells; per pair = mean over the two datasets.
+Bootstrap: 2,000 draws, seed 0; questions resampled within dataset; runs resampled within (dataset, model, grader), shared by all cells
+that use them; control runs resampled within each run set's control union.
+The diagonal (J = K) is recomputed by the same code as a check against Section 5 (+0.114).
+Usage: python3 -I -B h07_crossjudge.py   Output: h07_crossjudge_out.txt, h07_crossjudge.json
+items: PopQA 420, TriviaQA 399; runs per (dataset, model, judge): h1:llama8:Gemma 2 (controls 3), h1:llama8:Mistral 2 (controls 3), h1:llama8:OLMo 2 (controls 3), h1:llama8:Qwen 6 (controls 4), h1:qwen7:Gemma 2 (controls 6), h1:qwen7:Mistral 2 (controls 4), h1:qwen7:OLMo 1 (controls 3), h1:qwen7:Qwen 6 (controls 5), pq:llama8:Gemma 3 (controls 4), pq:llama8:Mistral 3 (controls 4), pq:llama8:OLMo 3 (controls 5), pq:llama8:Qwen 6 (controls 3), pq:qwen7:Gemma 3 (controls 6), pq:qwen7:Mistral 3 (controls 4), pq:qwen7:OLMo 3 (controls 8), pq:qwen7:Qwen 6 (controls 7)
+
+CHECK same-judge diagonal (Section 5 reports +0.114): excess phi +0.114 [0.06589481356414753, 0.15924681051547993]; excess joint refusal +3.5 pp [0.8437379954723137, 6.235435648583263]
+PRIMARY different-judge pairs (12 pairs, 24 cells): pooled excess phi +0.020 [-0.028, +0.067]; positive in 9 of 12 pairs
+         excess joint refusal +1.4 pp [-1.3560752363506323, 4.115030937752776]
+BAR (pooled > 0 with 95% interval excluding 0, and >= 9 of 12 pairs positive): FAILS
+
+per pair (Llama judge x Qwen judge; mean over PopQA and TriviaQA):
+  Qwen     x Qwen     (same judge) excess phi +0.150 [0.07057766943651751, 0.22824666796890117]  excess joint +3.6 pp [-1.7511145174444043, 9.006434737637745]
+  Mistral  x Mistral  (same judge) excess phi +0.062 [-0.009684667848623244, 0.13677768377241262]  excess joint +3.4 pp [-1.7714044225146182, 8.435663812308547]
+  Gemma    x Gemma    (same judge) excess phi +0.176 [0.10409641065130125, 0.24666824553003014]  excess joint +5.0 pp [-0.18114513714842523, 9.967677440128096]
+  OLMo     x OLMo     (same judge) excess phi +0.068 [-0.007275004144989757, 0.13720406955569509]  excess joint +2.2 pp [-2.653040152464495, 6.864968845725422]
+  Qwen     x Mistral               excess phi +0.068 [-0.009118684509868736, 0.143241317409734]  excess joint +0.6 pp [-4.927192112225007, 6.048062865497079]
+  Qwen     x Gemma                 excess phi +0.072 [-0.00998670768249676, 0.16283459816354984]  excess joint -0.4 pp [-6.0957167223614634, 5.2843045112781954]
+  Qwen     x OLMo                  excess phi +0.079 [-0.0069589182512004065, 0.1641688635255789]  excess joint +0.6 pp [-5.10484544695071, 6.018083402951822]
+  Mistral  x Qwen                  excess phi +0.008 [-0.06739750034713513, 0.08862474313201979]  excess joint +3.2 pp [-1.8812519890997323, 8.296144005847948]
+  Mistral  x Gemma                 excess phi -0.084 [-0.16416200084673707, -0.0008550646367392631]  excess joint -1.2 pp [-6.311592784043442, 4.03002950083542]
+  Mistral  x OLMo                  excess phi +0.001 [-0.08310982235048142, 0.08315071039237941]  excess joint +1.5 pp [-3.7951035357490968, 6.869778613199665]
+  Gemma    x Qwen                  excess phi +0.085 [0.012607033518293797, 0.1549337113922222]  excess joint +5.0 pp [0.3479339469705972, 9.598092453355607]
+  Gemma    x Mistral               excess phi +0.002 [-0.07530657107049804, 0.0787622062518576]  excess joint +2.1 pp [-3.153073656363129, 6.9080938022138625]
+  Gemma    x OLMo                  excess phi +0.045 [-0.03864591557902506, 0.12410906603701606]  excess joint +2.7 pp [-1.8612775428153716, 6.9807814893135625]
+  OLMo     x Qwen                  excess phi -0.017 [-0.08743409849919699, 0.054106957189562835]  excess joint +1.6 pp [-3.0117851672832896, 6.491968015276281]
+  OLMo     x Mistral               excess phi +0.021 [-0.05134995029666474, 0.09269678585482177]  excess joint +1.5 pp [-3.6025715329991654, 6.642724867724868]
+  OLMo     x Gemma                 excess phi -0.039 [-0.11673477139016747, 0.04064323315310361]  excess joint -0.8 pp [-5.698377889167364, 4.234668267891943]
+
+per cell (dataset, Llama judge, Qwen judge): excess phi | phi judges, phi controls | joint refusal judges, controls (%)
+  pq Qwen     x Qwen     +0.162 | 0.675 0.513 | 29.7 27.6
+  pq Qwen     x Mistral  +0.049 | 0.619 0.570 | 33.2 33.7
+  pq Qwen     x Gemma    +0.013 | 0.533 0.520 | 23.7 27.8
+  pq Qwen     x OLMo     +0.017 | 0.508 0.491 | 23.7 25.5
+  pq Mistral  x Qwen     +0.058 | 0.586 0.528 | 29.4 29.3
+  pq Mistral  x Mistral  +0.073 | 0.667 0.594 | 36.6 35.9
+  pq Mistral  x Gemma    -0.113 | 0.421 0.535 | 22.7 29.4
+  pq Mistral  x OLMo     +0.006 | 0.512 0.506 | 25.4 27.0
+  pq Gemma    x Qwen     +0.028 | 0.561 0.533 | 23.3 23.2
+  pq Gemma    x Mistral  -0.057 | 0.490 0.547 | 25.4 27.1
+  pq Gemma    x Gemma    +0.139 | 0.677 0.538 | 23.5 23.3
+  pq Gemma    x OLMo     -0.043 | 0.474 0.516 | 19.6 21.6
+  pq OLMo     x Qwen     -0.018 | 0.491 0.509 | 23.0 24.1
+  pq OLMo     x Mistral  -0.008 | 0.530 0.539 | 28.0 28.8
+  pq OLMo     x Gemma    -0.063 | 0.451 0.515 | 19.9 24.3
+  pq OLMo     x OLMo     +0.083 | 0.575 0.492 | 22.9 22.4
+  h1 Qwen     x Qwen     +0.137 | 0.382 0.245 | 22.7 17.5
+  h1 Qwen     x Mistral  +0.087 | 0.330 0.244 | 18.8 17.0
+  h1 Qwen     x Gemma    +0.130 | 0.370 0.240 | 20.3 17.0
+  h1 Qwen     x OLMo     +0.142 | 0.379 0.238 | 19.5 16.4
+  h1 Mistral  x Qwen     -0.042 | 0.241 0.283 | 19.3 13.0
+  h1 Mistral  x Mistral  +0.052 | 0.333 0.281 | 18.7 12.7
+  h1 Mistral  x Gemma    -0.054 | 0.226 0.280 | 17.0 12.7
+  h1 Mistral  x OLMo     -0.005 | 0.268 0.273 | 16.9 12.2
+  h1 Gemma    x Qwen     +0.141 | 0.425 0.283 | 23.1 13.0
+  h1 Gemma    x Mistral  +0.060 | 0.341 0.281 | 18.5 12.7
+  h1 Gemma    x Gemma    +0.212 | 0.493 0.280 | 22.5 12.7
+  h1 Gemma    x OLMo     +0.132 | 0.406 0.273 | 19.5 12.2
+  h1 OLMo     x Qwen     -0.016 | 0.267 0.283 | 17.4 13.0
+  h1 OLMo     x Mistral  +0.050 | 0.331 0.281 | 16.4 12.7
+  h1 OLMo     x Gemma    -0.014 | 0.267 0.280 | 15.6 12.7
+  h1 OLMo     x OLMo     +0.054 | 0.327 0.273 | 16.0 12.2
